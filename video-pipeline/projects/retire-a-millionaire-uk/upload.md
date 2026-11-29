@@ -52,3 +52,17 @@ thumbnails/one-sheet-c.png: "£329 / a month = £1 million"
 
 - End screen: put "Is £1 Million Enough" and one more video over the two boxes (the last 12 seconds).
 - The voice says "329 quid a month" at 2:01.
+
+## Shorts (shorts-sheet/)
+
+All five use the same description:
+
+£329 a month from 25, at 7% a year to age 67. Not a promise, and not advice. Full video: The Cheapest Way to Retire a Millionaire in the UK. #UKinvesting #pension #shorts
+
+1. 01-1-million-for-329.mp4 (26 s): £329 a month to retire a millionaire (UK)
+2. 02-wait-ten-years.mp4 (20 s): 10 years late: £329 a month becomes £700
+3. 03-123-is-free.mp4 (28 s): £35,000 salary? £123 of your pension is free
+4. 04-fees-cost-254000.mp4 (20 s): 1% in fees costs you £254,000
+5. 05-bust-at-22.mp4 (46 s): I went bust at 22. Where I am at 27
+
+Order to post (retention reviewer's ranking): 3, 5, 2, 4, 1.
