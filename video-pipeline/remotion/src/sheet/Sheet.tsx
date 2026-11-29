@@ -134,15 +134,15 @@ const camera = (t: number): Pose => {
 type LabelT = {x: number; y: number; t: number; text: string; fn?: (t: number) => string; size?: number; color?: string; font?: string; weight?: number; italic?: boolean; dx?: number; dy?: number; align?: 'left' | 'right' | 'center'; until?: number; bg?: boolean};
 
 // a label keeps its size on screen whatever the camera does, and stays pinned to its mark on the sheet
-const Label: React.FC<{l: LabelT; t: number; cam: Pose; w: number; h: number}> = ({l, t, cam, w, h}) => {
+const Label: React.FC<{l: LabelT; t: number; cam: Pose; w: number; h: number; ls?: number}> = ({l, t, cam, w, h, ls = 1}) => {
   if (t < l.t || (l.until !== undefined && t > l.until + 0.3)) return null;
-  const sx = (l.x - cam.cx) * cam.s + w / 2 + (l.dx ?? 0);
-  const sy = (l.y - cam.cy) * cam.s + h / 2 + (l.dy ?? 0);
+  const sx = (l.x - cam.cx) * cam.s + w / 2 + (l.dx ?? 0) * ls;
+  const sy = (l.y - cam.cy) * cam.s + h / 2 + (l.dy ?? 0) * ls;
   if (sx < -900 || sx > w + 900 || sy < -200 || sy > h + 200) return null;
   const a = out((t - l.t) / 0.3) * (l.until !== undefined ? 1 - span(t, l.until, l.until + 0.3) : 1);
   const tx = l.align === 'right' ? '-100%' : l.align === 'center' ? '-50%' : '0';
   return (
-    <div style={{position: 'absolute', left: sx, top: sy, transform: `translate(${tx}, -50%) scale(${0.9 + 0.1 * pop(t, l.t)})`, transformOrigin: l.align === 'right' ? 'right center' : l.align === 'center' ? 'center' : 'left center', opacity: a, whiteSpace: 'nowrap', fontFamily: l.font ?? TXT, fontWeight: l.weight ?? 700, fontStyle: l.italic ? 'italic' : 'normal', fontSize: l.size ?? 52, color: l.color ?? INK, lineHeight: 1, letterSpacing: (l.font ?? TXT) === NUM ? -1 : 0, background: l.bg ? PAPER : 'transparent', padding: l.bg ? '6px 14px' : 0, borderRadius: 8}}>
+    <div style={{position: 'absolute', left: sx, top: sy, transform: `translate(${tx}, -50%) scale(${0.9 + 0.1 * pop(t, l.t)})`, transformOrigin: l.align === 'right' ? 'right center' : l.align === 'center' ? 'center' : 'left center', opacity: a, whiteSpace: 'nowrap', fontFamily: l.font ?? TXT, fontWeight: l.weight ?? 700, fontStyle: l.italic ? 'italic' : 'normal', fontSize: (l.size ?? 52) * ls, color: l.color ?? INK, lineHeight: 1, letterSpacing: (l.font ?? TXT) === NUM ? -1 : 0, background: l.bg ? PAPER : 'transparent', padding: l.bg ? '6px 14px' : 0, borderRadius: 8}}>
       {l.fn ? l.fn(t) : l.text}
     </div>
   );
@@ -255,7 +255,7 @@ const ISA = {x: 650, y: 366, w: 1400, h: 788};
 const SP = {x: 4900, y: 180, w: 1400, h: 788};
 const PHONE = {x: 2250, y: 740, w: 640, h: 877};
 
-export const Sheet: React.FC<{W?: number; H?: number}> = ({W: W0, H: H0}) => {
+export const Sheet: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H: H0, ls = 1}) => {
   const frame = useCurrentFrame();
   const cfg = useVideoConfig();
   const fps = cfg.fps;
@@ -759,11 +759,11 @@ export const Sheet: React.FC<{W?: number; H?: number}> = ({W: W0, H: H0}) => {
         <Guy key={i} g={gy} t={t} cam={cam} W={w} H={h} />
       ))}
       {ages.map((a) => (
-        <Label key={a} l={{x: X(a), y: 2200, t: -1, text: String(a), font: NUM, weight: 700, size: 34, align: 'center', dy: Math.max(62, 34 * cam.s + 36), color: INK}} t={t} cam={cam} w={w} h={h} />
+        <Label key={a} l={{x: X(a), y: 2200, t: -1, text: String(a), font: NUM, weight: 700, size: 34, align: 'center', dy: Math.max(62, 34 * cam.s + 36), color: INK}} t={t} cam={cam} w={w} h={h} ls={ls} />
       ))}
       {t > 108 && t < 121 ? [70, 75, 80, 85, 90].map((a) => <Label key={a} l={{x: X(a), y: 2200, t: 108.4, until: 120.8, text: String(a), font: NUM, weight: 700, size: 26, align: 'center', dy: 58}} t={t} cam={cam} w={w} h={h} />) : null}
       {L.map((l, i) => (
-        <Label key={i} l={l} t={t} cam={cam} w={w} h={h} />
+        <Label key={i} l={l} t={t} cam={cam} w={w} h={h} ls={ls} />
       ))}
     </AbsoluteFill>
   );
