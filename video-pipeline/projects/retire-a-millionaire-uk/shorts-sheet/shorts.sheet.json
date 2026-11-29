@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "01-1-million-for-329",
+  "from": 0.15,
+  "to": 26.0,
+  "title": "£1 million for £329 a month",
+  "green": "£329"
+ },
+ {
+  "slug": "02-wait-ten-years",
+  "from": 52.7,
+  "to": 73.0,
+  "title": "Wait 10 years and the bill doubles",
+  "green": "doubles"
+ },
+ {
+  "slug": "03-123-is-free",
+  "from": 128.2,
+  "to": 156.3,
+  "title": "£123 of your pension is free money",
+  "green": "free"
+ },
+ {
+  "slug": "04-fees-cost-254000",
+  "from": 264.7,
+  "to": 285.2,
+  "title": "1% in fees costs you £254,000",
+  "green": "£254,000"
+ },
+ {
+  "slug": "05-bust-at-22",
+  "from": 356.2,
+  "to": 402.4,
+  "title": "I went bust at 22. Here is where I am now",
+  "green": "now"
+ }
+]

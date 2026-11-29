@@ -255,9 +255,12 @@ const ISA = {x: 650, y: 366, w: 1400, h: 788};
 const SP = {x: 4900, y: 180, w: 1400, h: 788};
 const PHONE = {x: 2250, y: 740, w: 640, h: 877};
 
-export const Sheet: React.FC = () => {
+export const Sheet: React.FC<{W?: number; H?: number}> = ({W: W0, H: H0}) => {
   const frame = useCurrentFrame();
-  const {fps, width: w, height: h} = useVideoConfig();
+  const cfg = useVideoConfig();
+  const fps = cfg.fps;
+  const w = W0 ?? cfg.width; // a Short lays the sheet into an upright frame at its own size
+  const h = H0 ?? cfg.height;
   const t = frame / fps;
   const cam = camera(t);
   const tr = `translate(${w / 2 - cam.cx * cam.s}, ${h / 2 - cam.cy * cam.s}) scale(${cam.s})`;
