@@ -29,6 +29,7 @@ one change at a time where possible, so a result can be read.
 | I Bought the Best Stock Every Year Since 2000 (chasing-winners) | 5:58 | 2026-11-01 | 236 views, 51 engaged (to 28 Nov) | 1:30, 25.2%; 51% at 0:36, 33% to 2:30, 18% at 4:45 | 3 footage scenes of 23 (Jeffrey noticed); 4 Shorts; numbers at the 7-day review |
 | Is £1 Million Enough to Retire in the UK? (retire-1-million-uk) | 13:32 | 2026-11-04 | 797 views, 175 engaged, 2:28 and 18.2% (to 28 Nov); 514 views, 2.6k impressions, 4.0% CTR (4 days, Studio); still climbing | 1:46, 13.1%; 39% at 0:30, then flat ~20% to the end | 99% home feed; 82 engaged of 445 views on day 2 (muted autoplay); ElevenLabs clone of Jeffrey's voice; hourglass + hopeful young man thumbnail; best start of any long video |
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
+| The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 13 views, 5 likes (21 hours) | at the 7 December review | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
 
 ## Lessons so far
 - Weekly review, 2026-11-02 (Jeffrey's Studio screenshots; vidIQ at 0 credits until 27 Nov, so no retention
@@ -667,3 +668,12 @@ period. Search is small but it is the audience that stays; the feed is large and
 - One change for the next video: none to make before it goes out. "The Cheapest Way to Retire a Millionaire" is in
   the channel's lane, opens on its number with no title card and has no recap run; publish it and read its curve at
   day 7 against these two.
+
+## Weekly review, 2026-11-30 (vidIQ, 5 credits; 120 of 150 left until 27 December)
+
+- Two days after the last review, so only the counts were pulled. **retire-a-millionaire-uk went out on 29 November
+  at 21:48 UTC**: 13 views and 5 likes in its first 21 hours. Too early for a retention curve (the routine reads a
+  video from day 2); it is read at the 7 December review, day 8, against chasing-winners (25.2%) and Nvidia (34.9%).
+- Nothing else moved: the retirement video 803 to 806 views, Nvidia still 18.
+- Its five Shorts are made (projects/retire-a-millionaire-uk/shorts-sheet) and none is on the channel yet.
+- No new rule and no test to mark.
