@@ -394,6 +394,14 @@ people in 16 days; its Shorts did 21 and 32 views against 500 to 900 for the sal
 video's topic stays inside that lane unless Jeffrey chooses otherwise, and a news story goes out as a Short first:
 it gets a long video only if the Short travels.
 
+## The title's promise starts by 1:00 (retire-a-millionaire-uk, day 3)
+
+The one-sheet retirement video kept 53% to 0:30 and then lost half of them between 0:44 and 2:50, through five
+explanations in a row (the 7% assumption, three starting ages, growth, the first and last £100,000, what a million
+pays). From 2:08, where "the cheapest way" actually starts, nobody left until the end screen. So the section that
+pays off the title begins inside the first minute, and the groundwork goes after it or inside it, never in a block
+before it.
+
 ## Length: 8 to 9 minutes
 
 Every long video over 10 minutes has averaged about 13% watched; every one under 8 has averaged 30% or more (three

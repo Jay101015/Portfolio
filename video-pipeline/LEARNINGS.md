@@ -29,7 +29,7 @@ one change at a time where possible, so a result can be read.
 | I Bought the Best Stock Every Year Since 2000 (chasing-winners) | 5:58 | 2026-11-01 | 236 views, 51 engaged (to 28 Nov) | 1:30, 25.2%; 51% at 0:36, 33% to 2:30, 18% at 4:45 | 3 footage scenes of 23 (Jeffrey noticed); 4 Shorts; numbers at the 7-day review |
 | Is £1 Million Enough to Retire in the UK? (retire-1-million-uk) | 13:32 | 2026-11-04 | 797 views, 175 engaged, 2:28 and 18.2% (to 28 Nov); 514 views, 2.6k impressions, 4.0% CTR (4 days, Studio); still climbing | 1:46, 13.1%; 39% at 0:30, then flat ~20% to the end | 99% home feed; 82 engaged of 445 views on day 2 (muted autoplay); ElevenLabs clone of Jeffrey's voice; hourglass + hopeful young man thumbnail; best start of any long video |
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
-| The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 13 views, 5 likes (21 hours) | at the 7 December review | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
+| The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
 
 ## Lessons so far
 - Weekly review, 2026-11-02 (Jeffrey's Studio screenshots; vidIQ at 0 credits until 27 Nov, so no retention
@@ -677,3 +677,22 @@ period. Search is small but it is the audience that stays; the feed is large and
 - Nothing else moved: the retirement video 803 to 806 views, Nvidia still 18.
 - Its five Shorts are made (projects/retire-a-millionaire-uk/shorts-sheet) and none is on the channel yet.
 - No new rule and no test to mark.
+
+## retire-a-millionaire-uk, day 3 (Jeffrey's Studio screenshots, 2 December 2026)
+
+- 1.2k impressions, 8.0% click-through, 97.7% from browse (the home feed). Impressions climbed in two steps and
+  were still rising at day 3.
+- Retention: 53% still watching at 0:30, which Studio calls above typical; 45% at 0:44; then a slide to about 22%
+  by 2:50; flat at about 20% from there to 6:50; about 10% at the end.
+- What worked: the packaging and the opening. 8.0% is the best click-through of any long video at this reach (the
+  retirement video held 4.0% at 2.6k, the house video 4.8%), on the one-sheet thumbnail and a title that is the
+  promise. 53% at 0:30 against 39% for the retirement video: the number on frame one, said in the first sentence,
+  and no title card. Once viewers reach "who pays" (2:08) nobody leaves until the end screen, through fees, the
+  market drop, inflation and his own section: the back half has no recap slide and holds.
+- What did not: 0:44 to 2:50. Half of those still there at 0:44 go during the "number" chapter: the 7% assumption,
+  the three ages, growth against what goes in, the first and last £100,000, what a million pays. Five explanations
+  in a row before the thing the title promised (the cheap part) starts at 2:08.
+- Rule it changes (EDITOR.md, "The title's promise starts by 1:00"): the section that pays off the title begins
+  inside the first minute; the groundwork goes after it or inside it, not before.
+- Tests: the one-sheet look and "no title card, no recap run" both held up on their first outing. One video is one
+  video: confirm on the next.
