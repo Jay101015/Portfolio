@@ -29,7 +29,7 @@ one change at a time where possible, so a result can be read.
 | I Bought the Best Stock Every Year Since 2000 (chasing-winners) | 5:58 | 2026-11-01 | 236 views, 51 engaged (to 28 Nov) | 1:30, 25.2%; 51% at 0:36, 33% to 2:30, 18% at 4:45 | 3 footage scenes of 23 (Jeffrey noticed); 4 Shorts; numbers at the 7-day review |
 | Is £1 Million Enough to Retire in the UK? (retire-1-million-uk) | 13:32 | 2026-11-04 | 797 views, 175 engaged, 2:28 and 18.2% (to 28 Nov); 514 views, 2.6k impressions, 4.0% CTR (4 days, Studio); still climbing | 1:46, 13.1%; 39% at 0:30, then flat ~20% to the end | 99% home feed; 82 engaged of 445 views on day 2 (muted autoplay); ElevenLabs clone of Jeffrey's voice; hourglass + hopeful young man thumbnail; best start of any long video |
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
-| The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
+| The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 538 views, 169 engaged, 3 comments (day 8); 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
 
 ## Lessons so far
 - Weekly review, 2026-11-02 (Jeffrey's Studio screenshots; vidIQ at 0 credits until 27 Nov, so no retention
@@ -696,3 +696,28 @@ period. Search is small but it is the audience that stays; the feed is large and
   inside the first minute; the groundwork goes after it or inside it, not before.
 - Tests: the one-sheet look and "no title card, no recap run" both held up on their first outing. One video is one
   video: confirm on the next.
+
+## Weekly review, 2026-12-07 (vidIQ, 15 credits; 105 of 150 left until 27 December)
+
+- **retire-a-millionaire-uk, day 8: 538 views, 169 engaged, 6 likes, 3 comments.** 517 of the views are the home
+  and subscriptions feed, 5 from search. The fastest start of any long video: the last retirement video had 514 at
+  day 4 on twice the impressions, this one got there on an 8.0% click-through.
+- Retention at day 8 (169 engaged viewers), against the sheet's own times: 98% at the start, 85% at 0:17, 50% at
+  0:43, 39% at 0:56, 31% at 1:48, 24% at 2:44, then 21 to 22% all the way to 5:29, 18 to 19% to 6:47, 9% at the
+  end. About 27% of the video watched on average: above chasing-winners (25.2%), below Nvidia (34.9%, 17 viewers).
+  - What worked: the same as at day 3 with ten times the viewers. From 2:44 (who pays, the match, start lower,
+    the ISA, 35 or 45, the State Pension, fees, the drop, the checklist, today's money, his own line) the curve
+    loses three points in four minutes. The one-sheet back half is the flattest stretch on the channel.
+  - What did not: two steps down, not one. 0:17 to 0:43 loses 35 points: the camera ride and the lottery line,
+    "a direct debit and a lot of patience", and the four-promise teaser. Then 0:56 to 2:44 loses another 15 through
+    the five explanations before "who pays".
+  - Where viewers left, in the sheet's sections: 0:13-0:26 (ride up the line, lottery balls, the direct debits)
+    and 0:26-0:41 (the teaser pins); then 0:52-2:08 (three ages, growth, the first and last £100,000, £40,000 a year).
+  - Rule it changes: none new. It confirms last week's "the title's promise starts by 1:00" and the standing "one
+    teaser line, not four promises" (the retention reviewer said so at script stage; the voice was already made).
+- Tests: no title card and no recap run, CONFIRMED on this video (flat from 2:44 to the end screen). One-sheet look:
+  best click-through and best opening so far; one video, so OPEN until the next.
+- The five Shorts are still not on the channel.
+- One change for the next video: write it so the first 45 seconds are the answer and one teaser line, and the
+  title's promise starts by 1:00. Have the script reviewed before the voice is made, since that is where both
+  drops were called and could not be fixed.
