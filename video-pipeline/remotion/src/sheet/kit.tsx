@@ -46,7 +46,7 @@ export const camera = (keys: Key[], t: number): Pose => {
 };
 
 // ---- labels ----
-export type LabelT = {x: number; y: number; t: number; text: string; fn?: (t: number) => string; size?: number; color?: string; font?: string; weight?: number; italic?: boolean; dx?: number; dy?: number; align?: 'left' | 'right' | 'center'; until?: number; bg?: boolean; strike?: number};
+export type LabelT = {x: number; y: number; t: number; text: string; fn?: (t: number) => string; size?: number; color?: string; font?: string; weight?: number; italic?: boolean; dx?: number; dy?: number; align?: 'left' | 'right' | 'center'; until?: number; bg?: boolean; strike?: number; strikeColor?: string};
 export const Label: React.FC<{l: LabelT; t: number; cam: Pose; w: number; h: number; ls?: number}> = ({l, t, cam, w, h, ls = 1}) => {
   if (t < l.t || (l.until !== undefined && t > l.until + 0.3)) return null;
   const sx = (l.x - cam.cx) * cam.s + w / 2 + (l.dx ?? 0) * ls;
@@ -58,7 +58,7 @@ export const Label: React.FC<{l: LabelT; t: number; cam: Pose; w: number; h: num
   return (
     <div style={{position: 'absolute', left: sx, top: sy, transform: `translate(${tx}, -50%) scale(${0.9 + 0.1 * pop(t, l.t)})`, transformOrigin: l.align === 'right' ? 'right center' : l.align === 'center' ? 'center' : 'left center', opacity: a, whiteSpace: 'nowrap', fontFamily: l.font ?? TXT, fontWeight: l.weight ?? 700, fontStyle: l.italic ? 'italic' : 'normal', fontSize: (l.size ?? 52) * ls, color: l.color ?? INK, lineHeight: 1, letterSpacing: (l.font ?? TXT) === NUM ? -1 : 0, background: l.bg ? PAPER : 'transparent', padding: l.bg ? '6px 14px' : 0, borderRadius: 8}}>
       {l.fn ? l.fn(t) : l.text}
-      {struck > 0 ? <div style={{position: 'absolute', left: '-3%', top: '52%', width: `${106 * struck}%`, height: Math.max(5, (l.size ?? 52) * ls * 0.09), background: RED, borderRadius: 4}} /> : null}
+      {struck > 0 ? <div style={{position: 'absolute', left: '-3%', top: '52%', width: `${106 * struck}%`, height: Math.max(5, (l.size ?? 52) * ls * 0.09), background: l.strikeColor ?? RED, borderRadius: 4}} /> : null}
     </div>
   );
 };
