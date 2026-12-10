@@ -8,6 +8,7 @@ import {ArtPreview, ArtStill, artSeconds} from './paper/art';
 import {Sheet} from './sheet/Sheet';
 import {SheetThumb} from './sheet/SheetThumb';
 import {SheetShort} from './sheet/SheetShort';
+import {Road} from './sheet/Road';
 import type {Storyboard} from './types';
 
 const FPS = 30;
@@ -20,6 +21,7 @@ export const Root: React.FC = () => {
       <Composition id="Vertical" component={Video} width={1080} height={1920} fps={FPS} durationInFrames={FPS * demoStoryboard.durationSec} defaultProps={demoStoryboard} calculateMetadata={meta} />
       <Composition id="Sheet" component={Sheet} width={1920} height={1080} fps={FPS} durationInFrames={Math.round(FPS * 432)} />
       <Composition id="SheetShort" component={SheetShort} width={1080} height={1920} fps={FPS} durationInFrames={FPS * 20} defaultProps={{from: 0, to: 20, title: ['Short'], words: []}} calculateMetadata={({props}) => ({durationInFrames: Math.round(((props as {to: number}).to - (props as {from: number}).from) * FPS)})} />
+      <Composition id="Road" component={Road} width={1920} height={1080} fps={FPS} durationInFrames={Math.round(FPS * 352)} />
       <Composition id="SheetThumb" component={SheetThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{big: '£1 MILLION', small: 'for £329 a month', pose: 'arms-up'}} />
       <Composition id="Portrait" component={Portrait} width={1000} height={820} fps={FPS} durationInFrames={FPS * 4} defaultProps={{avatar: {}, pose: 'idle', mouth: 0, viseme: 0}} />
       <Composition id="ArtPreview" component={ArtPreview} width={480} height={480} fps={24} durationInFrames={24 * 5} defaultProps={{name: 'piggy'}} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(artSeconds((props as {name: string}).name) * 24)})} />
