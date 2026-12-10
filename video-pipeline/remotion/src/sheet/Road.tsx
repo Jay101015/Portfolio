@@ -39,7 +39,7 @@ const KEYS: Key[] = [
   {t: at('a few weeks ago', 2) - 0.5, d: 1.5, cx: 2760, cy: 1050, s: 0.9}, // back to this one
   {t: at('the mistake was') - 0.3, d: 1.5, cx: 3350, cy: 1050, s: 0.6}, // both charts
   {t: at('this time I tried') - 0.2, d: 1.4, cx: 2760, cy: 1050, s: 0.9},
-  {t: at('the size') - 0.6, d: 1.6, cx: 1940, cy: 1930, s: 2.6}, // the sliver of road that is crypto
+  {t: at('the size') - 0.6, d: 1.6, cx: 1300, cy: 1900, s: 0.95}, // the sliver of road that is crypto
   {t: at('would you have sold') - 0.5, d: 1.3, cx: 2700, cy: 1050, s: 0.95},
   {t: at('protected by maths') - 1.0, d: 1.6, cx: 2900, cy: 300, s: 0.8}, // up to the lock
   {t: at('to be fair') - 0.4, d: 1.6, cx: 3000, cy: 1200, s: 1.1},
@@ -61,14 +61,14 @@ const KEYS: Key[] = [
 const GUYS: GuyT[] = [
   {x: 2300, y: 1600, h: 400, from: 0, until: at('nineteen and a half grand') - 1.0, poses: [[0, 'worried'], [at('did nothing'), 'shrug']]},
   {x: 230, y: RY, h: 380, from: at('nineteen and a half grand'), until: at('last time') - 0.7, poses: [[0, 'stand-3q'], [at('covers everything'), 'point-board'], [at('room to spare'), 'thumbs-up']]},
-  {x: 4720, y: 1600, h: 400, from: at('last time') + 0.9, until: at('a few weeks ago', 2) - 0.6, flip: true, poses: [[0, 'explain'], [at('eleven grand'), 'phone-excited'], [at('go ten'), 'shocked'], [at('sold out'), 'facepalm']]},
+  {x: 4880, y: 1600, h: 400, from: at('last time') + 0.9, until: at('a few weeks ago', 2) - 0.6, flip: true, poses: [[0, 'explain'], [at('eleven grand'), 'phone-excited'], [at('go ten'), 'shocked'], [at('sold out'), 'facepalm']]},
   {x: 2300, y: 1600, h: 400, from: at('opened the app'), until: at('the mistake was') - 0.4, poses: [[0, 'worried'], [at("didn't buy"), 'stop'], [at('just left it'), 'sit'], [at('not that'), 'shrug']]},
   {x: 2300, y: 1600, h: 400, from: at('this time I tried') + 1.0, until: at('the size') - 0.7, poses: [[0, 'ponder'], [at('ethereum up'), 'phone-chart-up'], [at('got used to'), 'shrug']]},
-  {x: 2175, y: RY, h: 150, from: at('the size') + 0.9, until: at('would you have sold') - 0.6, flip: true, poses: [[0, 'explain'], [at('six hundred and sixty-five', 2), 'point-board'], [at('zero tomorrow'), 'empty-pockets'], [at('afford to lose'), 'but-finger'], [at('first time'), 'thumbs-up']]},
+  {x: 2215, y: RY, h: 300, from: at('the size') + 0.9, until: at('would you have sold') - 0.6, flip: true, poses: [[0, 'explain'], [at('six hundred and sixty-five', 2), 'point-board'], [at('zero tomorrow'), 'empty-pockets'], [at('afford to lose'), 'but-finger'], [at('first time'), 'thumbs-up']]},
   {x: 2300, y: 1600, h: 400, from: at('would you have sold') + 0.4, until: at('protected by maths') - 1.1, poses: [[0, 'welcome'], [at('why is it down'), 'thinking'], [at('november'), 'point-board'], [at('cnbc'), 'bill-shock']]},
   {x: 2060, y: 420, h: 420, from: at('protected by maths'), until: at('to be fair') - 0.5, ground: true, poses: [[0, 'explain'], [at('nsa'), 'but-finger'], [at('got scared'), 'worried'], [at('crack that maths'), 'shocked'], [at('sell first'), 'money-flies']]},
-  {x: 2300, y: 1600, h: 400, from: at('to be fair') + 1.0, until: at("that's crypto") - 0.4, poses: [[0, 'explain'], [at("don't know"), 'shrug'], [at('fear'), 'thinking']]},
-  {x: 320, y: 3240, h: 420, from: at("that's crypto") + 1.4, until: at('five hundred and forty-five') - 1.1, poses: [[0, 'explain'], [at('two thirds'), 'count-fingers'], [at('three thousand one hundred and eight'), 'calculator'], [at('twelve and a half percent'), 'bill-shock'], [at('nvidia'), 'magnifier'], [at('not selling'), 'stop'], [at('all of my money'), 'worried']]},
+  {x: 2170, y: 1600, h: 400, from: at('to be fair') + 1.0, until: at("that's crypto") - 0.4, poses: [[0, 'explain'], [at("don't know"), 'shrug'], [at('fear'), 'thinking']]},
+  {x: 320, y: 3240, h: 420, from: at("that's crypto") + 1.4, until: at('five hundred and forty-five') - 1.1, ground: true, poses: [[0, 'explain'], [at('two thirds'), 'count-fingers'], [at('three thousand one hundred and eight'), 'calculator'], [at('twelve and a half percent'), 'bill-shock'], [at('nvidia'), 'magnifier'], [at('not selling'), 'stop'], [at('all of my money'), 'worried']]},
   {x: 1130, y: RY, h: 430, from: at('five hundred and forty-five') + 0.4, until: at('harder month') - 0.5, poses: [[0, 'explain'], [at('one grand into savings'), 'hand-over'], [at('sixteen grand'), 'thumbs-up'], [at('nothing into investments'), 'empty-pockets']]},
   {x: 1800, y: 1500, h: 420, from: at("girlfriend's birthday"), until: at('the house') - 0.7, flip: true, ground: true, poses: [[0, 'explain'], [at('six hundred pounds'), 'count-notes'], [at('whether to tell you'), 'ponder'], [at('kept the savings'), 'thumbs-up']]},
   {x: 1420, y: RY, h: 420, from: at('the house') + 0.6, until: at('waterfall') - 1.7, poses: [[0, 'point-board'], [at('wait a month'), 'shrug']]},
@@ -78,7 +78,7 @@ const GUYS: GuyT[] = [
   {x: 8300, y: RY, h: 1500, from: at('a hundred grand', 1) + 0.4, until: at('the engine') - 1.7, flip: true, poses: [[0, 'stand-3q'], [at('five thousand'), 'bill-shock']]},
   {x: 380, y: RY, h: 380, from: at('the engine') - 0.2, until: at("that's the month") - 0.5, poses: [[0, 'explain'], [at('the habit'), 'idea'], [at('not too worried'), 'relieved'], [at('saved nothing'), 'worried']]},
   {x: 3900, y: RY, h: 760, from: at("that's the month") + 1.0, until: at('financial advisor') - 1.3, poses: [[0, 'count-fingers'], [at('a grand saved'), 'thumbs-up'], [at('next month'), 'point-board']]},
-  {x: 4950, y: 1390, h: 760, from: at('financial advisor') + 0.9, until: 400, ground: true, poses: [[0, 'explain'], [at('see you'), 'welcome']]},
+  {x: 4950, y: 1390, h: 760, from: at('financial advisor') + 0.9, until: 400, ground: true, poses: [[0, 'explain'], [at('see you'), 'welcome'], [345, 'point-board']]},
 ];
 
 const PHONE_C = {x: 3290, y: 560, w: 330, h: 300};
@@ -127,6 +127,8 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     N(NOW, RY, tRoad + 0.6, '£19,600', {fn: (tt) => money(count(tt, tRoad + 0.6, 1.0, 19600)), size: 130, align: 'right', dx: 20, dy: -120, until: at('last time') - 0.7}),
     T(NOW + 80, RY + RH / 2, at('to a hundred') - 0.2, '£100,000 this way  →', {size: 54, dx: 0, dy: 80, until: at('last time') - 0.7}),
     T(500, RY - 330, tDrop + 0.2, 'one thing', {size: 46, color: GREEN, align: 'center', dy: -150, until: at('last time') - 0.7}),
+    N(500, RY - 230, tDrop + 0.15, '?', {size: 96, color: GREEN, align: 'center', until: at('last time') - 0.7}),
+    T(765, RY - 200, at('covers everything') + 0.2, 'covers', {size: 44, align: 'center', until: at('last time') - 0.7}),
     N(985, RY - 330, at('everything') + 0.1, '£545', {size: 90, color: RED, align: 'center', dy: -150, until: at('last time') - 0.7}),
     T(985, RY - 330, at('everything') + 0.3, "what I'm down", {size: 44, color: RED, align: 'center', dy: -80, until: at('last time') - 0.7}),
     // ---- 0:17 last time ----
@@ -173,31 +175,33 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     T(LX + 520, LY + 150, at('hard maths') - 0.4, 'getting good at hard maths', {size: 44, dy: 140, until: at('to be fair') - 0.5}),
     N(LX, LY + 110, at('in question'), '?', {size: 220, align: 'center', color: INK, until: at('to be fair') - 0.5}),
     T(LX, LY + 330, at('impossible') - 0.2, 'supposed to be impossible', {size: 46, align: 'center', dy: 118, until: at('to be fair') - 0.5}),
-    N(2060, 420, at('sell first'), 'sell first, ask later', {size: 60, align: 'center', dy: 70, until: at('to be fair') - 0.5}),
-    N(LX + 60, 850, at('protected by maths') + 1.2, 'my crypto: £1,031 → £665', {size: 56, color: RED, align: 'center', until: at('to be fair') - 0.5}),
-    T(cx(0.98), 1480, at('immediate threat') - 0.6, 'officials: not an immediate threat', {size: 58, align: 'right', until: at("that's crypto") - 0.4}),
+    N(LX + 60, 810, at('sell first'), 'sell first, ask later', {size: 56, align: 'center', dy: 72, until: at('to be fair') - 0.5}),
+    N(LX + 60, 810, at('protected by maths') + 1.2, 'my crypto: £1,031 → £665', {size: 56, color: RED, align: 'center', until: at('to be fair') - 0.5}),
+    T(cx(0.98), 1480, at('immediate threat') - 0.6, 'officials: not an immediate threat', {size: 50, align: 'right', until: at("that's crypto") - 0.4}),
+    T(cx(0.9), cy(742), at('calmed') - 0.1, 'panic calmed', {size: 44, color: GREEN, align: 'center', dy: -70, until: at("that's crypto") - 0.4}),
     T(cx(1), cy(665), at('bounced'), 'bounced a bit', {size: 46, color: GREEN, dx: 30, dy: -40, until: at("that's crypto") - 0.4}),
     N(cx(0.6), 1300, at('fear'), 'fear', {size: 150, color: INK, align: 'center', until: at("that's crypto") - 0.4}),
     T(cx(0.6), 1300, at('my two coins'), 'the coins: unchanged', {size: 50, align: 'center', dy: 110, until: at("that's crypto") - 0.4}),
     // ---- 2:54 the stocks ----
     N(500, 2370, at('two thirds') - 0.2, 'the money', {size: 50, align: 'right', dx: -24, until: tS - 0.2}),
-    N(500 + 330, 2370, at('two thirds'), '⅔', {size: 96, align: 'center', color: INK, until: tS - 0.2}),
+    N(500 + 330, 2370, at('two thirds'), '2/3', {size: 80, align: 'center', color: INK, until: tS - 0.2}),
     N(500, 2510, at('a fifth') - 0.5, 'the loss', {size: 50, align: 'right', dx: -24, color: RED, until: tS - 0.2}),
-    N(500 + 95, 2510, at('a fifth'), '⅕', {size: 96, align: 'center', color: RED, until: tS - 0.2}),
+    N(500 + 95, 2510, at('a fifth'), '1/5', {size: 80, align: 'center', color: INK, until: tS - 0.2}),
     T(500, 2370, at('two thirds') + 0.6, 'one of my two investments', {size: 44, dy: -100, until: tS - 0.2}),
     N(700, 3240 - 1935 * 0.45, at('s and p five hundred fund'), 'S&P 500 fund', {size: 56, align: 'center', dy: -116, until: at('five hundred and forty-five') - 1.1}),
     N(1250, 3240 - 995 * 0.45, at('basket of ai stocks'), 'AI basket', {size: 56, align: 'center', dy: -176, until: at('five hundred and forty-five') - 1.1}),
-    N(1440, 2390, at('three thousand one hundred and eight'), '£3,108 in', {size: 76, dx: 0, until: at('nineteen hundred pounds') - 0.3}),
-    N(1440, 2390, at('two thousand nine hundred and thirty'), '£2,930 now', {size: 76, dx: 0, dy: 90, until: at('nineteen hundred pounds') - 0.3}),
-    N(1440, 2390, at('a hundred and eighty'), 'about −£180', {size: 90, color: RED, dx: 0, dy: 190, until: at('nineteen hundred pounds') - 0.3}),
-    T(1440, 2390, at('just under six percent'), 'just under 6%', {size: 44, color: RED, dx: 0, dy: 262, until: at('nineteen hundred pounds') - 0.3}),
+    N(1490, 2300, at('three thousand one hundred and eight'), '£3,108 in', {size: 76, dx: 0, until: at('nineteen hundred pounds') - 0.3}),
+    N(1490, 2300, at('two thousand nine hundred and thirty'), '£2,930 now', {size: 76, dx: 0, dy: 90, until: at('nineteen hundred pounds') - 0.3}),
+    N(1490, 2300, at('a hundred and eighty'), 'about −£180', {size: 90, color: RED, dx: 0, dy: 190, until: at('nineteen hundred pounds') - 0.3}),
+    T(1490, 2300, at('just under six percent'), 'just under 6%', {size: 44, color: RED, dx: 0, dy: 262, until: at('nineteen hundred pounds') - 0.3}),
     N(700, 3240 - 1935 * 0.45, at('nineteen hundred pounds'), '£1,935', {size: 70, align: 'center', dy: -54, until: at('five hundred and forty-five') - 1.1}),
     N(810, 3240 - 1935 * 0.45, at('thirty-five pounds'), '−£35', {size: 84, color: RED, dx: 16, dy: 30, until: at('five hundred and forty-five') - 1.1}),
     T(810, 3240 - 1935 * 0.45, at('less than two percent'), 'under 2%', {size: 42, color: RED, dx: 18, dy: 94, until: at('five hundred and forty-five') - 1.1}),
     N(1250, 3240 - 995 * 0.45, at('about a grand'), '£995', {size: 70, align: 'center', dy: -112, until: at('five hundred and forty-five') - 1.1}),
     N(1360, 3240 - 995 * 0.45, at('a hundred and forty-four'), '−£144', {size: 84, color: RED, dx: 16, dy: -20, until: at('five hundred and forty-five') - 1.1}),
     T(1360, 3240 - 995 * 0.45, at('twelve and a half percent'), '12.5% down', {size: 42, color: RED, dx: 18, dy: 44, until: at('five hundred and forty-five') - 1.1}),
-    T(1150, 3240 - (995 * 0.45 * 8.5) / 15, at('nvidia'), 'Nvidia: 1 of 15', {size: 38, align: 'right', dx: -18, until: at('five hundred and forty-five') - 1.1}),
+    T(1350, 3240 - (995 * 0.45 * 8.5) / 15, at('nvidia'), '← Nvidia: 1 of 15', {size: 38, dx: 16, until: at('five hundred and forty-five') - 1.1}),
+    T(1920, 3240 - 995 * 0.45 - 1935 * 0.45, at('all of my money') + 0.2, 'all in AI', {size: 42, color: GREY, align: 'center', dy: -40, until: at('five hundred and forty-five') - 1.1}),
     T(1000, 3240, at('no single stock'), 'no single stock can sink it', {size: 46, align: 'center', dy: 60, until: at('five hundred and forty-five') - 1.1}),
     // ---- 3:48 payday ----
     N(2115, RY - 190, at('five hundred and forty-five'), '−£545', {size: 100, color: RED, align: 'center', dy: -110, until: at('harder month') - 0.5}),
@@ -219,6 +223,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     T(1415, 1350, at('and the investing') + 0.1, 'investing', {size: 40, align: 'center', dy: 96, until: at('the house') - 0.7}),
     N(2240, RY - 230, at('the house') + 0.3, 'the house', {size: 84, align: 'right', dx: -36, until: at('waterfall') - 1.7}),
     T(2240, RY - 230, at('in front of me'), 'the thing in front of me', {size: 44, align: 'right', dx: -38, dy: 70, until: at('waterfall') - 1.7}),
+    N(PHOTO.x + PHOTO.w, 900, at('thinking about ethereum') + 0.5, 'Ethereum +22%', {size: 60, color: GREY, dx: 50, strike: at('thinking about ethereum') + 1.1, strikeColor: INK, until: at('nearly double') - 2.3}),
     // ---- 4:41 why saving wins ----
     N(1500, RY - 300, at('nearly double') - 1.6, '£1,000 saved', {size: 96, color: GREEN, align: 'right', dx: -30, dy: 30, until: at('four grand invested') - 1.7}),
     N(1500, RY - 300, at('what I\'m down', 1) , '£545 down', {size: 96, color: RED, dx: 190, dy: 30, until: at('four grand invested') - 1.7}),
@@ -241,12 +246,12 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     N(NOW, RY, at('about nineteen and a half grand', 2), '£19,600', {size: 130, align: 'right', dx: 10, dy: -100, until: at('financial advisor') - 1.3}),
     T(cx(0.8), cy(800), at('down a third'), 'crypto: a third off its high', {size: 48, color: RED, align: 'center', dy: -170, until: at('financial advisor') - 1.3, bg: true}),
     T(PHOTO.x + PHOTO.w / 2, PHOTO.y, at('a holiday'), 'a holiday, a birthday', {size: 48, align: 'center', dy: -50, until: at('financial advisor') - 1.3}),
-    T(500, RY + RH, at('a grand saved'), '+£1,000 saved', {size: 60, color: GREEN, align: 'center', dy: 70, until: at('financial advisor') - 1.3}),
+    T(760, RY + RH, at('a grand saved'), '+£1,000 saved', {size: 60, color: GREEN, align: 'center', dy: 70, until: at('financial advisor') - 1.3}),
     T(NOW + 100, RY + RH / 2, at('next month'), 'next month: investing again  →', {size: 52, dx: 0, dy: 110, until: at('financial advisor') - 1.3}),
     T(END.x, END.y - 575, at('financial advisor') + 1.0, 'The Everyday Investor', {size: 46, align: 'center'}),
     N(END.x, END.y - 430, at('financial advisor') + 1.0, 'Road to £100K', {size: 110, align: 'center'}),
     T(PHONE_C.x + PHONE_C.w / 2, PHONE_C.y, at('opened the app') + 0.3, 'my app, 10 Dec 2026', {size: 30, color: GREY, align: 'center', dy: -34, weight: 600, until: at('the mistake was') - 0.5}),
-    T(END.x, END.y - 320, at('financial advisor') + 1.4, "Not financial advice: it's what I'm doing with my own money", {size: 40, align: 'center', weight: 600, color: GREY}),
+    T(END.x, END.y - 320, at('financial advisor') + 1.4, "Not financial advice: it's what I'm doing with my own money", {size: 40, align: 'center', dy: 16, weight: 600, color: GREY}),
     T(END.x, END.y + 440, at('see you') - 0.4, 'Episode 3 next month', {size: 56, align: 'center'}),
   ];
 
@@ -335,7 +340,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
           {/* ---- last time: three grand to eleven, then down ---- */}
           {t > tUp - 0.2 ? (
             <g opacity={vis(t, tUp, at('this time I tried') - 0.1) * 0.999 + (t > at('this time I tried') ? 0.28 : 0)}>
-              <line x1={lx(0) - 40} y1={1600} x2={lx(1) + 380} y2={1600} stroke={INK} strokeWidth={px(4)} strokeLinecap="round" />
+              <line x1={lx(0) - 40} y1={1600} x2={lx(1) + 540} y2={1600} stroke={INK} strokeWidth={px(4)} strokeLinecap="round" />
               <Draw d={upD} p={lastP} w={px(7)} color={GREY} />
               {stepsShown > 0 ? <path d={stepPath} fill="none" stroke={RED} strokeWidth={px(8)} strokeLinejoin="round" strokeLinecap="round" /> : null}
               {steps.map(([u, v], i) => (i < stepsShown ? <circle key={i} cx={lx(u)} cy={ly(v)} r={px(10) * pop(t, stepT[i])} fill={RED} /> : null))}
@@ -386,14 +391,14 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
               </g>
               {/* the two columns, to scale, each with its bite */}
               <g opacity={vis(t, tS, 1e9)}>
-                <line x1={180} y1={3240} x2={1960} y2={3240} stroke={INK} strokeWidth={px(4)} strokeLinecap="round" />
+                <line x1={180} y1={3240} x2={2060} y2={3240} stroke={INK} strokeWidth={px(4)} strokeLinecap="round" />
                 <rect x={600} y={3240 - colS * span(t, at('s and p five hundred fund'), at('s and p five hundred fund') + 0.7)} width={200} height={colS * span(t, at('s and p five hundred fund'), at('s and p five hundred fund') + 0.7)} fill={SOFT} stroke={INK} strokeWidth={px(5)} />
                 <rect x={AX} y={3240 - colA * span(t, at('basket of ai stocks'), at('basket of ai stocks') + 0.7)} width={200} height={colA * span(t, at('basket of ai stocks'), at('basket of ai stocks') + 0.7)} fill={GREENLT} stroke={INK} strokeWidth={px(5)} />
                 {t > at('thirty-five pounds') - 0.3 ? <rect x={600} y={3240 - colS - 16} width={200} height={16 * span(t, at('thirty-five pounds') - 0.3, at('thirty-five pounds') + 0.3)} fill={RED} /> : null}
                 {t > at('a hundred and forty-four') - 0.3 ? <rect x={AX} y={3240 - colA - 65} width={200} height={65 * span(t, at('a hundred and forty-four') - 0.3, at('a hundred and forty-four') + 0.3)} fill={RED} /> : null}
                 {slices > 0 ? Array.from({length: 14}, (_, i) => <line key={i} x1={AX} y1={3240 - (colA * (i + 1)) / 15} x2={AX + 200 * slices} y2={3240 - (colA * (i + 1)) / 15} stroke={INK} strokeWidth={px(2.5)} />) : null}
                 {slices > 0.9 ? <rect x={AX} y={3240 - (colA * 9) / 15} width={200} height={colA / 15} fill={MARK} stroke={INK} strokeWidth={px(3)} /> : null}
-                {t > at('all of my money') ? <rect x={1700} y={3240 - colA - colS} width={200} height={colA + colS} fill="none" stroke={RED} strokeWidth={px(4)} strokeDasharray={`${px(12)} ${px(9)}`} opacity={vis(t, at('all of my money'), 1e9)} /> : null}
+                {t > at('all of my money') ? <rect x={1820} y={3240 - colA - colS} width={200} height={colA + colS} fill="none" stroke={RED} strokeWidth={px(4)} strokeDasharray={`${px(12)} ${px(9)}`} opacity={vis(t, at('all of my money'), 1e9)} /> : null}
               </g>
             </g>
           ) : null}
@@ -464,7 +469,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
 
           <Pin x={cx(0.8)} y={cy(790)} t={t} at={at('down a third')} until={at('financial advisor') - 1.3} n="1" s={cam.s} />
           <Pin x={PHOTO.x + PHOTO.w / 2} y={PHOTO.y + PHOTO.h} t={t} at={at('a holiday')} until={at('financial advisor') - 1.3} n="2" s={cam.s} />
-          <Pin x={500} y={RY} t={t} at={at('a grand saved')} until={at('financial advisor') - 1.3} n="3" s={cam.s} />
+          <Pin x={760} y={RY} t={t} at={at('a grand saved')} until={at('financial advisor') - 1.3} n="3" s={cam.s} />
         </g>
       </svg>
 
@@ -495,9 +500,9 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
         <Label key={i} l={l} t={t} cam={cam} w={w} h={h} ls={ls} />
       ))}
       {/* the ticker strip: where the three pots stand, the one being talked about lit */}
-      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: STRIP, background: '#111827', borderTop: '2px solid #1f2a3d', display: 'flex', alignItems: 'center', gap: 44, paddingLeft: 70, whiteSpace: 'nowrap', fontFamily: NUM, fontSize: 34, fontWeight: 500, color: GREY, opacity: 1 - span(t, at('financial advisor') - 1.2, at('financial advisor'))}}>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: STRIP, background: '#111827', borderTop: '2px solid #1f2a3d', display: 'flex', alignItems: 'center', gap: 44, paddingLeft: 70, whiteSpace: 'nowrap', fontFamily: NUM, fontSize: 34, fontWeight: 500, color: GREY, }}>
         <span style={{letterSpacing: 2}}>ROAD TO £100K · EP 2</span>
-        {([['SAVINGS', '£16,000', t >= tPay, t > tPay - 0.5 && t < at('harder month')], ['ISA', '£2,930', false, t > at("that's crypto") && t < at('five hundred and forty-five')], ['CRYPTO', '£665', false, t < at("that's crypto") && !(t > at('nineteen and a half grand') - 1 && t < at('last time'))]] as [string, string, boolean, boolean][]).map(([k, v, up, on]) => (
+        {([['SAVINGS', t < tPay ? '· · ·' : '£16,000', t >= tPay, t > tPay - 0.5 && t < at('harder month')], ['ISA', '£2,930', false, t > at("that's crypto") && t < at('five hundred and forty-five')], ['CRYPTO', '£665', false, t < at("that's crypto") && !(t > at('nineteen and a half grand') - 1 && t < at('last time'))]] as [string, string, boolean, boolean][]).map(([k, v, up, on]) => (
           <span key={k} style={{padding: '8px 18px', borderRadius: 10, background: on ? '#1c2638' : 'transparent', color: on ? INK : GREY}}>
             {k} <b style={{color: k === 'SAVINGS' ? GREEN : RED, fontWeight: 700}}>{v} {up ? '▲' : k === 'SAVINGS' ? '' : '▼'}</b>
           </span>

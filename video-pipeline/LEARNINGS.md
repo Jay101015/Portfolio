@@ -721,3 +721,22 @@ period. Search is small but it is the audience that stays; the feed is large and
 - One change for the next video: write it so the first 45 seconds are the answer and one teaser line, and the
   title's promise starts by 1:00. Have the script reviewed before the voice is made, since that is where both
   drops were called and could not be fixed.
+
+## road-to-100k-ep2: build and review (10 Dec 2026)
+
+- Built first as a cream "one sheet" like the retirement video. Jeffrey, before seeing it: "I do not like this video
+  style", then "I don't like the look of it". Shown three sample frames of the same moment, he picked the dark
+  "trading screen" look (near-black, glowing chart, Space Grotesk, ticker strip). Lesson: when he rejects a look,
+  show two or three sample frames of one moment and let him pick by eye before rebuilding anything.
+- The dark look is kitDark.tsx beside kit.tsx (same pieces, dark palette, glow on red and green lines, the white-filled
+  poses in public/poses/solid). Road.tsx is the episode. His recordings and photo stay in private/ and
+  remotion/public/road/ (both git-ignored): never `git add -A` this project.
+- Review: editor 5, animator 5, retention 7, director 6.5 (round 1, cream); editor 7, animator 7, retention 7.5,
+  director 7.5 (round 2, dark).
+- Round one was almost all layout: labels over the character, the character cut by the frame, a phone clip running out
+  (black), figures on screen not matching the spoken ones ("12.6%" against "twelve and a half"), red on things that
+  are not losses. Check these on stills before spending a review round.
+- Predicted by retention: about 45% at 0:30, about 28% average view; leaks at 0:06 to 0:17, 1:46 to 2:53 (the NSA and
+  AI explainer), 3:53 (the pay-off), 5:22 ("so that's the month").
+- Next recording: the comment question goes at the end, not 1:40; keep a news explainer to 30 s; say the figures the
+  app shows; the voice is 5:40, under the 8-minute mid-roll line.
