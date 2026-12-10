@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import '../fonts';
-import {Draw, Flag, GREEN, GREENLT, GREY, Guy, GuyT, INK, Key, Label, LabelT, MARK, N, NUM, PAPER, Pin, RED, REDLT, SOFT, T, Tape, camera, count, finder, money, out, pop, span, vis} from './kit';
+import {BG, Draw, Flag, GREEN, GREENLT, GREY, Guy, GuyT, INK, Key, Label, LabelT, MARK, N, NUM, PAPER, Pin, RED, REDLT, SOFT, T, Tape, camera, count, finder, money, out, pop, span, vis} from './kitDark';
 import words from '../../../projects/road-to-100k-ep2/words.json';
 
 // Road to £100K, episode 2, as one sheet: the road itself (a bar from £0 to £100,000, filled to where he stands),
@@ -97,9 +97,11 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
   const cfg = useVideoConfig();
   const fps = cfg.fps;
   const w = W0 ?? cfg.width;
-  const h = H0 ?? cfg.height;
   const t = frame / fps;
-  const cam = camera(KEYS, t);
+  const STRIP = 84;
+  const h = (H0 ?? cfg.height) - STRIP;
+  const cam0 = camera(KEYS, t);
+  const cam = {...cam0, s: cam0.s * (h / (H0 ?? cfg.height))}; // the strip takes 84 px: keep the same height of sheet in view
   const tr = `translate(${w / 2 - cam.cx * cam.s}, ${h / 2 - cam.cy * cam.s}) scale(${cam.s})`;
   const px = (n: number) => n / cam.s;
 
@@ -117,7 +119,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
 
   const L: LabelT[] = [
     // ---- 0:00 the number ----
-    N(1440, 780, -1, '35%', {size: 300, color: RED, until: at('nineteen and a half grand') - 1.0}),
+    N(1440, 780, -1, '−35%', {size: 270, color: RED, until: at('nineteen and a half grand') - 1.0}),
     N(1450, 780, -1, 'my crypto', {size: 76, dy: -205, until: at('nineteen and a half grand') - 1.0}),
     N(1450, 780, -1, 'down from its high', {size: 60, color: RED, dy: 190, until: at('nineteen and a half grand') - 1.0}),
     N(1450, 780, -1, 'and I did', {size: 110, dy: 330, until: at('nineteen and a half grand') - 1.0}),
@@ -130,7 +132,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     // ---- 0:17 last time ----
     T(lx(0), ly(3000), at('just after covid'), 'just after Covid', {size: 46, dy: 70, until: at('a few weeks ago', 2) - 0.6}),
     N(lx(0), ly(3000), at('three grand') - 0.25, '£3,000', {size: 80, align: 'right', dx: -24, until: at('a few weeks ago', 2) - 0.6}),
-    N(lx(0.52), ly(11000), at('eleven grand'), '£11,000', {fn: (tt) => money(count(tt, at('eleven grand'), 0.7, 11000)), size: 130, align: 'center', dy: -90, until: at('a few weeks ago', 2) - 0.6}),
+    N(lx(0.52), ly(11000), at('eleven grand'), '£11,000', {fn: (tt) => money(count(tt, at('eleven grand'), 0.7, 11000)), size: 110, align: 'center', dy: -66, until: at('a few weeks ago', 2) - 0.6}),
     ...steps.map(([u, v, s], i): LabelT => N(lx(u), ly(v), at(['go ten', 'eight', 'six', 'four and a half'][i]), s, {size: 76, dx: 34, dy: -30, color: i === 3 ? RED : INK, until: at('a few weeks ago', 2) - 0.6})),
     N(lx(0.94), ly(4500), at('sold out'), 'sold', {size: 110, color: RED, align: 'center', dy: 120, until: at('a few weeks ago', 2) - 0.6}),
     T(lx(0.94), ly(4500), at('pure emotion'), 'out of pure emotion', {size: 46, color: RED, align: 'center', dy: 200, until: at('a few weeks ago', 2) - 0.6}),
@@ -156,8 +158,8 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     T(1780, RY + RH, at('been tested'), 'tested for the first time', {size: 46, align: 'center', dy: 190, until: at('would you have sold') - 0.6, color: GREEN}),
     N(cx(0.5), 1100, at('would you have sold'), 'Would you have sold?', {size: 170, align: 'center', until: at('why is it down') - 0.3, bg: true}),
     // ---- 1:46 why it fell ----
-    N(cx(0.62), cy(1000), at('november'), 'November', {size: 76, align: 'center', dy: -130, until: at('protected by maths') - 1.1, bg: true}),
-    T(cx(0.62), cy(1000), at('rest of the market'), 'with the rest of the market', {size: 42, align: 'center', dy: -60, until: at('protected by maths') - 1.1, bg: true}),
+    N(cx(0.62), cy(1000), at('november'), 'November', {size: 66, align: 'center', dy: -100, until: at('protected by maths') - 1.1, bg: true}),
+    T(cx(0.62), cy(1000), at('rest of the market'), 'with the rest of the market', {size: 38, align: 'center', dy: -46, until: at('protected by maths') - 1.1, bg: true}),
     N(cx(0.96), cy(742), at('december'), 'December', {size: 76, align: 'center', dy: 110, until: at('protected by maths') - 1.1, bg: true}),
     T(cx(0.86), cy(742), at('sold off') - 0.2, 'the whole market sold off', {size: 44, color: RED, align: 'center', dy: 190, until: at('protected by maths') - 1.1, bg: true}),
     T(cx(0.66), 1380, at('cnbc'), 'CNBC and the finance press:', {size: 50, align: 'center', until: at('protected by maths') - 1.1}),
@@ -215,8 +217,8 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     T(1170, 1350, at('the savings', 1) , 'savings', {size: 40, align: 'center', dy: 96, until: at('the house') - 0.7}),
     N(1415, 1350, at('and the investing'), '£0', {size: 56, color: GREY, align: 'center', dy: 44, until: at('the house') - 0.7}),
     T(1415, 1350, at('and the investing') + 0.1, 'investing', {size: 40, align: 'center', dy: 96, until: at('the house') - 0.7}),
-    N(2600, RY - 230, at('the house') + 0.3, 'the house', {size: 84, dx: 36, until: at('waterfall') - 1.7}),
-    T(2600, RY - 230, at('in front of me'), 'the thing in front of me', {size: 44, dx: 38, dy: 70, until: at('waterfall') - 1.7}),
+    N(2240, RY - 230, at('the house') + 0.3, 'the house', {size: 84, align: 'right', dx: -36, until: at('waterfall') - 1.7}),
+    T(2240, RY - 230, at('in front of me'), 'the thing in front of me', {size: 44, align: 'right', dx: -38, dy: 70, until: at('waterfall') - 1.7}),
     // ---- 4:41 why saving wins ----
     N(1500, RY - 300, at('nearly double') - 1.6, '£1,000 saved', {size: 96, color: GREEN, align: 'right', dx: -30, dy: 30, until: at('four grand invested') - 1.7}),
     N(1500, RY - 300, at('what I\'m down', 1) , '£545 down', {size: 96, color: RED, dx: 190, dy: 30, until: at('four grand invested') - 1.7}),
@@ -229,7 +231,7 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
     N(2000, RY, at('twenty grand invested'), '£20,000 invested', {size: 60, align: 'center', dy: -150, until: at('a hundred grand', 1) - 1.0}),
     N(1960, RY + RH + 250, at("it's a thousand"), '−£1,000', {size: 84, color: RED, align: 'right', dx: -30, until: at('a hundred grand', 1) - 1.0}),
     T(2150, RY + RH + 560, at('the same as'), 'the same as a whole month of saving', {size: 44, align: 'center', dy: 40, until: at('a hundred grand', 1) - 1.0}),
-    N(10000, RY, at('a hundred grand', 1) + 0.4, '£100,000', {size: 84, align: 'right', dx: -40, dy: -350, until: at('the engine') - 1.7}),
+    N(10000, RY, at('a hundred grand', 1) + 0.4, '£100,000', {size: 80, align: 'right', dx: -40, dy: -318, until: at('the engine') - 1.7}),
     N(9960, RY + 1300, at('five thousand'), '−£5,000', {size: 130, color: RED, align: 'right', dx: -50, until: at('the engine') - 1.7}),
     T(9960, RY + 1300, at('no payday'), 'no payday of mine covers that', {size: 50, align: 'right', dx: -50, dy: 100, until: at('the engine') - 1.7}),
     N(1150, RY, at('the engine'), 'saving: the engine', {size: 84, color: INK, align: 'center', dy: -90, until: at("that's the month") - 0.5}),
@@ -267,14 +269,25 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
   const slices = span(t, at('nvidia') - 0.5, at('nvidia') + 0.6);
 
   return (
-    <AbsoluteFill style={{background: PAPER}}>
-      <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
+    <AbsoluteFill style={{background: BG}}>
+      <svg width={w} height={h} style={{position: 'absolute', left: 0, top: 0}}>
         <defs>
           <pattern id="rhatch" width={16} height={16} patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
             <line x1={0} y1={0} x2={0} y2={16} stroke={INK} strokeWidth={3} opacity={0.18} />
           </pattern>
+          <linearGradient id="cfill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor={RED} stopOpacity={0.26} />
+            <stop offset="1" stopColor={RED} stopOpacity={0.02} />
+          </linearGradient>
         </defs>
         <g transform={tr}>
+          {/* the terminal's grid, fixed to the sheet so the travel shows */}
+          {cam.s > 0.3 ? (
+            <g stroke="#141c2b" strokeWidth={px(2)}>
+              {Array.from({length: Math.ceil(w / cam.s / 250) + 2}, (_, i) => { const x = (Math.floor((cam.cx - w / 2 / cam.s) / 250) + i) * 250; return <line key={`v${i}`} x1={x} x2={x} y1={cam.cy - h / cam.s} y2={cam.cy + h / cam.s} />; })}
+              {Array.from({length: Math.ceil(h / cam.s / 250) + 2}, (_, i) => { const y = (Math.floor((cam.cy - h / 2 / cam.s) / 250) + i) * 250; return <line key={`h${i}`} y1={y} y2={y} x1={cam.cx - w / cam.s} x2={cam.cx + w / cam.s} />; })}
+            </g>
+          ) : null}
           {/* ---- the road: £0 to £100,000 ---- */}
           <rect x={0} y={RY} width={10000} height={RH} fill="url(#rhatch)" stroke={INK} strokeWidth={px(3)} strokeDasharray={`${px(14)} ${px(10)}`} opacity={0.7} />
           {[2500, 5000, 7500, 10000].map((x, i) => (
@@ -282,15 +295,15 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
               <Flag x={x} y={RY} t={t + i} px={px} color={x === 10000 ? MARK : SOFT} k={x === 10000 ? 1.2 : 0.7} />
             </g>
           ))}
-          <rect x={0} y={RY} width={Math.min(SAV, NOW * fill)} height={RH} fill="#2f4170" stroke={INK} strokeWidth={px(4)} />
+          <rect x={0} y={RY} width={Math.min(SAV, NOW * fill)} height={RH} fill="#3d6bff" stroke={INK} strokeWidth={px(4)} />
           {NOW * fill > SAV ? <rect x={SAV} y={RY} width={Math.min(ISAX, NOW * fill) - SAV} height={RH} fill={GREEN} stroke={INK} strokeWidth={px(4)} /> : null}
           {NOW * fill > ISAX ? <rect x={ISAX} y={RY} width={(NOW * fill - ISAX) * Math.max(0, Math.min(1, sliver))} height={RH} fill={MARK} stroke={INK} strokeWidth={px(4)} /> : null}
           {NOW * fill > ISAX ? <rect x={ISAX} y={RY} width={NOW - ISAX} height={RH} fill="none" stroke={INK} strokeWidth={px(4)} /> : null}
           {fill > 0.95 ? (
             <g opacity={vis(t, tRoad + 1.4, at('last time') - 0.7) + vis(t, at('five hundred and forty-five') - 0.4, at('harder month') - 0.5) + vis(t, at('the engine') - 0.6, at('financial advisor') - 1.3)}>
-              <text x={SAV / 2} y={RY + RH - 14} textAnchor="middle" fontFamily={NUM} fontWeight={900} fontSize={44} fill="#fff">savings</text>
-              <text x={(SAV + ISAX) / 2} y={RY - 16} textAnchor="middle" fontFamily={NUM} fontWeight={900} fontSize={36} fill={GREEN}>stocks</text>
-              <text x={(ISAX + NOW) / 2 + 60} y={RY - 16} textAnchor="middle" fontFamily={NUM} fontWeight={900} fontSize={36} fill={INK}>crypto</text>
+              <text x={SAV / 2} y={RY + RH - 14} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={44} fill="#fff">savings</text>
+              <text x={(SAV + ISAX) / 2} y={RY - 16} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={36} fill={GREEN}>stocks</text>
+              <text x={(ISAX + NOW) / 2 + 60} y={RY - 16} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={36} fill={INK}>crypto</text>
             </g>
           ) : null}
 
@@ -305,9 +318,9 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
 
           {/* ---- this year's crypto chart ---- */}
           <g opacity={(1 - vis(t, at('nineteen and a half grand') - 0.2, at('last time') - 1.0) * 0.75) * (1 - 0.88 * vis(t, at('protected by maths') - 0.8, at('to be fair') - 0.4))}>
-            <path d={`${chartD} L${cx(1)},1600 L${cx(0)},1600 Z`} fill="#dfe6f3" opacity={0.7} />
+            <path d={`${chartD} L${cx(1)},1600 L${cx(0)},1600 Z`} fill="url(#cfill)" />
             <line x1={cx(0) - 40} y1={1600} x2={cx(1) + 40} y2={1600} stroke={INK} strokeWidth={px(4)} strokeLinecap="round" />
-            <path d={chartD} fill="none" stroke={INK} strokeWidth={px(7)} strokeLinejoin="round" strokeLinecap="round" />
+            <path d={chartD} fill="none" stroke="#6f80a3" strokeWidth={px(6)} strokeLinejoin="round" strokeLinecap="round" />
             <Draw d={dropD} p={t < 3 ? span(t, 0.1, 1.5) : 1} w={px(9)} color={RED} />
             <circle cx={cx(0.5)} cy={cy(1031)} r={px(11)} fill={INK} />
             <circle cx={cx(1)} cy={cy(665)} r={px(11)} fill={RED} />
@@ -340,10 +353,10 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
           {lock > 0 && t < at("that's crypto") ? (
             <g opacity={vis(t, at('protected by maths') - 0.2, at('to be fair') - 0.3)}>
               <Draw d={`M${LX - 130},${LY} L${LX - 130},${LY - 170} A130,130 0 0 1 ${LX + 130},${LY - 170} L${LX + 130},${LY}`} p={lock * 1.4} w={px(22)} />
-              <rect x={LX - 210} y={LY} width={420} height={330} rx={36} fill={MARK} stroke={INK} strokeWidth={px(8)} opacity={Math.min(1, lock * 2)} />
-              <circle cx={LX} cy={LY + 140} r={34} fill={INK} opacity={Math.min(1, lock * 2)} />
-              <rect x={LX - 12} y={LY + 150} width={24} height={90} fill={INK} opacity={Math.min(1, lock * 2)} />
-              {crack > 0 ? <Draw d={`M${LX + 210},${LY + 40} l-90,60 l50,40 l-110,70 l60,50 l-100,70`} p={crack} w={px(9)} color={INK} /> : null}
+              <rect x={LX - 210} y={LY} width={420} height={330} rx={36} fill={MARK} stroke={MARK} strokeWidth={px(8)} opacity={Math.min(1, lock * 2)} />
+              <circle cx={LX} cy={LY + 140} r={34} fill={BG} opacity={Math.min(1, lock * 2)} />
+              <rect x={LX - 12} y={LY + 150} width={24} height={90} fill={BG} opacity={Math.min(1, lock * 2)} />
+              {crack > 0 ? <Draw d={`M${LX + 210},${LY + 40} l-90,60 l50,40 l-110,70 l60,50 l-100,70`} p={crack} w={px(9)} color={BG} /> : null}
               {t > at('ai models') ? <Draw d={`M${LX + 500},${LY + 190} L${LX + 240},${LY + 170}`} p={span(t, at('ai models') + 0.3, at('hard maths'))} w={px(7)} color={INK} /> : null}
               {/* every wallet has the same lock */}
               {t > at('every wallet') - 0.4 ? Array.from({length: 7}, (_, i) => {
@@ -351,9 +364,9 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
                 const q = t > at('in question') + i * 0.05;
                 return (
                   <g key={i} transform={`translate(${LX - 420 + i * 160}, 700) scale(${k})`}>
-                    <path d="M-22,0 L-22,-26 A22,22 0 0 1 22,-26 L22,0" fill="none" stroke={INK} strokeWidth={8} />
-                    <rect x={-36} y={0} width={72} height={58} rx={8} fill={q ? PAPER : MARK} stroke={INK} strokeWidth={5} />
-                    {q ? <text x={0} y={46} textAnchor="middle" fontFamily={NUM} fontWeight={900} fontSize={50} fill={INK}>?</text> : null}
+                    <path d="M-22,0 L-22,-26 A22,22 0 0 1 22,-26 L22,0" fill="none" stroke={MARK} strokeWidth={8} />
+                    <rect x={-36} y={0} width={72} height={58} rx={8} fill={q ? PAPER : MARK} stroke={MARK} strokeWidth={5} />
+                    {q ? <text x={0} y={46} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={50} fill={MARK}>?</text> : null}
                   </g>
                 );
               }) : null}
@@ -392,9 +405,9 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
               {t > tPay - 0.2 ? <rect x={1500} y={RY - 320 + 120 * (1 - 0) - 0 + (t > at('sixteen grand') ? 0 : -260 * (1 - out((t - tPay) / 0.6)))} width={100} height={200} fill={GREENLT} stroke={GREEN} strokeWidth={px(5)} /> : null}
               {t > at('the day I got paid') - 0.5 ? (
                 <g opacity={out((t - at('the day I got paid') + 0.5) / 0.3)}>
-                  <rect x={1270} y={RY - 320} width={160} height={150} rx={10} fill="#fff" stroke={INK} strokeWidth={px(4)} />
-                  <rect x={1270} y={RY - 320} width={160} height={44} rx={10} fill={INK} />
-                  <text x={1350} y={RY - 289} textAnchor="middle" fontFamily={NUM} fontWeight={900} fontSize={28} fill="#fff">PAYDAY</text>
+                  <rect x={1270} y={RY - 320} width={160} height={150} rx={10} fill={SOFT} stroke={INK} strokeWidth={px(4)} />
+                  <rect x={1270} y={RY - 320} width={160} height={44} rx={10} fill={MARK} />
+                  <text x={1350} y={RY - 289} textAnchor="middle" fontFamily={NUM} fontWeight={700} fontSize={28} fill={BG}>PAYDAY</text>
                   <Draw d={`M1310,${RY - 225} l28,30 l56,-64`} p={span(t, at('the day I got paid'), at('the day I got paid') + 0.5)} w={px(8)} color={GREEN} />
                   <Draw d={`M1436,${RY - 245} L1490,${RY - 245}`} p={span(t, at('the day I got paid') + 0.3, at('the day I got paid') + 0.7)} w={px(6)} color={GREEN} />
                 </g>
@@ -481,6 +494,16 @@ export const Road: React.FC<{W?: number; H?: number; ls?: number}> = ({W: W0, H:
       {L.map((l, i) => (
         <Label key={i} l={l} t={t} cam={cam} w={w} h={h} ls={ls} />
       ))}
+      {/* the ticker strip: where the three pots stand, the one being talked about lit */}
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: STRIP, background: '#111827', borderTop: '2px solid #1f2a3d', display: 'flex', alignItems: 'center', gap: 44, paddingLeft: 70, whiteSpace: 'nowrap', fontFamily: NUM, fontSize: 34, fontWeight: 500, color: GREY, opacity: 1 - span(t, at('financial advisor') - 1.2, at('financial advisor'))}}>
+        <span style={{letterSpacing: 2}}>ROAD TO £100K · EP 2</span>
+        {([['SAVINGS', '£16,000', t >= tPay, t > tPay - 0.5 && t < at('harder month')], ['ISA', '£2,930', false, t > at("that's crypto") && t < at('five hundred and forty-five')], ['CRYPTO', '£665', false, t < at("that's crypto") && !(t > at('nineteen and a half grand') - 1 && t < at('last time'))]] as [string, string, boolean, boolean][]).map(([k, v, up, on]) => (
+          <span key={k} style={{padding: '8px 18px', borderRadius: 10, background: on ? '#1c2638' : 'transparent', color: on ? INK : GREY}}>
+            {k} <b style={{color: k === 'SAVINGS' ? GREEN : RED, fontWeight: 700}}>{v} {up ? '▲' : k === 'SAVINGS' ? '' : '▼'}</b>
+          </span>
+        ))}
+        <span style={{marginLeft: 'auto', paddingRight: 70}}>TOTAL <b style={{color: INK, fontWeight: 700}}>£19,600</b></span>
+      </div>
     </AbsoluteFill>
   );
 };
