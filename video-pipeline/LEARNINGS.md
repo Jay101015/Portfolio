@@ -740,3 +740,12 @@ period. Search is small but it is the audience that stays; the feed is large and
   AI explainer), 3:53 (the pay-off), 5:22 ("so that's the month").
 - Next recording: the comment question goes at the end, not 1:40; keep a news explainer to 30 s; say the figures the
   app shows; the voice is 5:40, under the 8-minute mid-roll line.
+
+## Channel check, 11 Dec 2026 (Jeffrey: "I feel like the channel has plateau")
+
+- Daily views, 24 Oct to 8 Dec (vidIQ): the channel has no baseline. Each upload gets a 2 to 4 day home-feed test, then
+  1 to 10 views a day until the next one. Bursts: 28 to 30 Oct about 3,200 views; 1 to 2 Nov about 900; 5 to 8 Nov
+  about 840; 30 Nov to 2 Dec about 540. Nothing was published between 12 and 29 Nov, or since 29 Nov.
+- About 12 subscribers gained in the whole period, from roughly 6,000 views.
+- Read: not a plateau but a gap in uploads plus no search or suggested traffic to hold views between them. Levers, in
+  order: a fixed weekly upload, the Shorts that are made but unposted, titles people search for, the first 30 seconds.
