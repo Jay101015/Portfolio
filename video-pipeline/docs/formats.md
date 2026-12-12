@@ -44,7 +44,7 @@ chapter device or opening. Shorts follow the same rule across a set: no two Shor
 | afford-a-home-uk | explainer with chapters | salary ladder | Takeaway cards | stat | personal reveal |
 | 200-1000-10000-where-id-put-it | three-tier walkthrough | three amounts | Takeaway cards | question | recap |
 | retire-a-millionaire-uk | one number taken apart (£329 a month) | the monthly figure and who pays it | none: GOV.UK pages, his fund chart, one office set piece | the number, first frame | his own figures, then the checklist |
-| road-to-100k-ep2 | monthly diary: one decision (did nothing) and its cost | his crypto chart, then the road to £100K | none: his app recordings and one photo, dark trading-screen look | the number, first frame | payday beats the market at his size, then next month |
+| road-to-100k-ep2 | monthly diary: one decision (did nothing) and its cost | his crypto chart, then the road to £100K | none: his real app screens fill the frame, marker strokes and handwriting on top, hard cuts, no character (third look; cream sheet and dark trading screen both rejected) | the number, first frame | payday beats the market at his size, then next month |
 
 Next up, **top-10-percent-uk** (written, not recorded): currently the same explainer spine with Takeaway 1-5. Rework
 before recording, e.g. as **the ladder**: the income ladder from 50% to 1% is the map and the signature device (a

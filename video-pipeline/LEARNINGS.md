@@ -749,3 +749,22 @@ period. Search is small but it is the audience that stays; the feed is large and
 - About 12 subscribers gained in the whole period, from roughly 6,000 views.
 - Read: not a plateau but a gap in uploads plus no search or suggested traffic to hold views between them. Levers, in
   order: a fixed weekly upload, the Shorts that are made but unposted, titles people search for, the first 30 seconds.
+
+## Road to £100K ep. 2, third look: real screen + marker (12 Dec 2026)
+
+- Jeffrey on the dark trading-screen build: "not fully impressed". A rewritten script was the wrong fix ("It's not the
+  script it's the video"): when he says a video is weak, ask whether it is the words or the picture before rewriting.
+- Three generated motion-graphics samples of the opening: "looks like ai slop". A fourth sample with his own app
+  recording as the whole picture and marker strokes on top: "This is better". Generated graphics read as AI however
+  well made; his real screens do not. New bar from him: 8 from every reviewer.
+- The look (remotion/src/sheet/markKit.tsx, roadShots.ts, RoadMarked.tsx): every shot is one real picture filling the
+  frame (a still or clip of his app, his photo) or a dark page of handwriting; marks are placed in the picture's own
+  pixels; hard cuts; handwriting letter by letter; lines boil; marks wipe off. No character, no sound effects.
+- Reviewer rules from the sample: freeze the app before marking it (a rolling balance under a ring looks wrong); cover
+  any app figure that contradicts the voice (a green "+24% 3M" under "down 35%"); a figure appears only when it is
+  said; never shrink the real screen into a small phone beside generated bars.
+- Build habit that saved hours: render one still per shot from a single bundle (about 30 s for 59 shots), tile them,
+  and fix placement on the tiles before any full render. A video inside a shot must sit in a Sequence or its clock
+  runs from the start of the composition.
+- Weak stretches are where no real material exists (last time, the news explainer, payday and savings, the 5% table).
+  Ask before the next episode for: the savings app, a slow ISA recording, more photos, his hand writing on paper.
