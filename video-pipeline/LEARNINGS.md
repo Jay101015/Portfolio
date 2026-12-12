@@ -799,3 +799,7 @@ period. Search is small but it is the audience that stays; the feed is large and
 - Not done, by choice: a real news headline on the phone (cannot be fetched, and nothing may imitate a real page).
 - Next recording: 20 to 30 s per app doing what the script says; a savings-account screenshot; scroll so only the
   rows talked about are on screen; two or three photos of the month's life item.
+- Round 2 (phone on white): editor 7, animator 8.5, retention 8, director 8. The editor's three and the director's two
+  remaining fixes were applied afterwards and not re-scored. New lessons: a clip of an app opening shows a stale
+  balance while it rolls in (cover it or start after the roll); un-clipping the phone exposed rows under the nav bar
+  (cover the strip below it); a box must sit on the number being said, never a neighbour.
