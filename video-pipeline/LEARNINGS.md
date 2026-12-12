@@ -768,3 +768,13 @@ period. Search is small but it is the audience that stays; the feed is large and
   runs from the start of the composition.
 - Weak stretches are where no real material exists (last time, the news explainer, payday and savings, the 5% table).
   Ask before the next episode for: the savings app, a slow ISA recording, more photos, his hand writing on paper.
+- Review: editor 7, animator 7, retention 7.5, director 7 (round 1); editor 8, animator 8, retention 8, director 7.5
+  (round 2, the director's five fixes applied afterwards and checked on frames, not re-scored).
+- Round one was again mostly placement (rings through figures after a last-minute crop nudge that was not re-checked
+  on stills: re-run the stills after every coordinate change, however small). Round two found two marks that landed
+  on the wrong occurrence of a word ("zero", "about nineteen and a half grand"): `at()` counts from 1, and a mark
+  timed before its shot starts shows as already drawn. Worth a build check.
+- Predicted by retention: about 45% at 0:30, 28 to 30% average view; leaks at 0:17 (backstory), 0:54 (title paid),
+  1:46 to 2:53 (news explainer), 3:55 (pay-off), 5:22 ("so that's the month").
+- Next recording: comment question at the end; news explainer 30 s at most; a second teaser at about 1:00; say the
+  figure the app shows (12.6%, "just over nineteen hundred"); no "so that's..." joins; end on a next step.
