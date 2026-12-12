@@ -35,7 +35,7 @@ export const BEATS: Beat[] = [
   // ---- the hook ----
   {
     t: 0,
-    phone: {src: 'crypto.mp4', play: 0, rate: 0.5, dur: 1.5, then: 'c-main.png', covers: [noGreen], hl: [{at: 0.9, box: BAL, c: RED}, {at: at('where it was') - 0.1, box: HIGH}]},
+    phone: {src: 'crypto.mp4', play: 0.2, rate: 0.5, dur: 0.9, then: 'c-main.png', covers: [noGreen], hl: [{at: 0.9, box: BAL, c: RED}, {at: at('where it was') - 0.1, box: HIGH}]},
     lines: [lab(-1, 'My crypto, this month'), big(-1, '−35%', RED), mid(at('where it was') - 0.1, '£1,031 → £665'), mid(at('and i did nothing'), 'And I did nothing.')],
   },
   {
@@ -229,7 +229,7 @@ export const BEATS: Beat[] = [
   {
     t: at("i'm not selling that either"),
     side: 'L',
-    phone: {src: 'isa.mp4', play: 5.1, rate: 0.4, dur: 2.6, then: 'i-ai.png', covers: [aiCover]},
+    phone: {src: 'isa.mp4', play: 5.5, rate: 0.4, dur: 1.5, then: 'i-ai.png', covers: [aiCover]},
     lines: [mid(at("i'm not selling that either") + 0.1, 'Not selling that either.'), sm(at('a basket and not one company') - 0.1, 'A basket, not one company,'), sm(at('no single stock') - 0.1, 'so no single stock can sink it')],
   },
   {t: at('but if all of my money'), side: 'L', phone: ai([{at: at('ai stocks', 2) - 0.1, box: [30, 540, 600, 140], c: RED}]), lines: [lab(0, 'If all of my money was in'), big(at('ai stocks', 2) - 0.1, 'AI stocks'), sm(at('a very different video') - 0.1, 'this would be a very different video')]},
