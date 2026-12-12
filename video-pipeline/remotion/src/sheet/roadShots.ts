@@ -6,7 +6,7 @@ import {BLU, Crop, DIM, GRN, INK, Mark, RED, Shot, YEL} from './markKit';
 // pixels of the picture the shot shows (the app stills are 1206 x 2622, the photo 1512 x 2016, a page 1920 x 1080).
 
 const at = finder(words as {w: string; s: number; e: number}[]);
-export const END = 352;
+export const END = 349;
 
 type X = Partial<{until: number; rot: number; anchor: 'start' | 'middle' | 'end'; w: number; bend: number; dur: number}>;
 const T = (t: number, x: number, y: number, s: number, text: string, c: string = INK, e: X = {}): Mark => ({k: 'text', at: t, x, y, s, text, c, ...e});
@@ -31,7 +31,7 @@ const coinsOnly = [C(170, 1185, 330, 44, CBG), C(170, 1365, 330, 44, CBG), C(0, 
 const I_TOP: Crop = [0, 330, 1206, 678]; // ISA value, result, amount invested
 const I_ROWS: Crop = [0, 1090, 1206, 678];
 const rowsOnly = [C(228, 1250, 362, 48, '#1a1e21'), C(0, 1572, 1206, 300, '#000000')];
-const I_LIST: Crop = [170, 1090, 1066, 600];
+const I_LIST: Crop = [0, 1090, 1206, 678];
 
 export const SHOTS: Shot[] = [
   // ---- the hook ----
@@ -41,8 +41,8 @@ export const SHOTS: Shot[] = [
     a: C_HERO,
     marks: [
       noGreen,
-      L(at('down thirty-five') - 0.1, 46, 914, 400, 908, RED, {w: 11}),
-      T(at('thirty-five percent') - 0.15, 500, 955, 190, 'down 35%', RED, {rot: -3}),
+      L(-1, 46, 914, 400, 908, RED, {w: 11}),
+      T(-1, 500, 955, 190, 'down 35%', RED, {rot: -3}),
       R(at('where it was') - 0.1, 652, 1062, 128, 44),
       A(at('a few weeks ago') - 0.1, 800, 1068, 1090, 1235, YEL, {bend: -0.16}),
     ],
@@ -88,12 +88,12 @@ export const SHOTS: Shot[] = [
   // ---- last time ----
   {t: at('so the reason doing nothing'), src: 'c-main.png', a: [0, 770, 800, 450], marks: [noGreen, T(at('doing nothing') - 0.05, 60, 1090, 170, 'did nothing', YEL), L(at('a big deal') - 0.1, 60, 1120, 520, 1112, YEL, {w: 9})]},
   {
-    t: at('is what happened last time'),
+    t: at('is what happened last time') + 0.9,
     src: 'page',
     a: PAGE,
     marks: [
-      T(at('is what happened last time') + 0.2, 200, 260, 150, 'last time', DIM),
-      L(at('what happened last time') + 0.9, 200, 290, 640, 284, DIM, {w: 6}),
+      T(0, 200, 260, 150, 'last time', DIM),
+      L(0, 200, 290, 640, 284, DIM, {w: 6}),
       T(at('about three grand') - 0.1, 220, 640, 260, '£3k', INK),
       A(at('into eleven grand') - 0.3, 680, 560, 1010, 470, YEL, {bend: -0.15}),
       T(at('into eleven grand') - 0.05, 1060, 520, 380, '£11k', GRN, {rot: -3}),
@@ -155,14 +155,17 @@ export const SHOTS: Shot[] = [
       T(at("didn't sell") - 0.05, 620, 1520, 190, 'sell', DIM),
       L(at("didn't sell") + 0.3, 600, 1478, 880, 1462, INK, {w: 11}),
       T(at('i just left it') + 0.1, 150, 1150, 170, 'left it.', YEL),
+      T(at("it's not that i'm brave") + 0.1, 640, 1150, 110, 'not brave', DIM),
     ],
   },
   {
-    t: at("it's not that i'm brave"),
+    t: at('last time the mistake'),
     src: 'page',
     a: PAGE,
     marks: [
-      T(at('the mistake was that') - 0.1, 200, 300, 110, 'last time, the mistake:', DIM),
+      T(0, 200, 300, 110, 'last time, the mistake:', DIM),
+      T(at("wasn't that it fell") + 0.2, 1150, 300, 110, 'it fell', DIM, {until: at('the eleven grand was mine') + 3}),
+      L(at("wasn't that it fell") + 0.75, 1130, 272, 1420, 258, INK, {w: 9, until: at('the eleven grand was mine') + 3}),
       T(at('the eleven grand was mine') - 0.1, 200, 600, 330, '£11k', GRN),
       T(at('the eleven grand was mine') + 0.6, 900, 600, 240, '= mine', INK),
       L(at('never in my bank account') - 0.1, 880, 540, 1480, 500, RED, {w: 14}),
@@ -271,9 +274,9 @@ export const SHOTS: Shot[] = [
       C(980, 1180, 200, 52, CBG),
       C(980, 1360, 200, 52, CBG),
       BOX(at('protected by maths') - 0.1, 250, 1560, 150, 110, YEL),
-      L(at('protected by maths') + 0.3, 285, 1558, 290, 1510, YEL, {w: 8}),
-      L(at('protected by maths') + 0.45, 290, 1510, 360, 1508, YEL, {w: 8}),
-      L(at('protected by maths') + 0.6, 360, 1508, 365, 1558, YEL, {w: 8}),
+      L(at('protected by maths') + 0.3, 282, 1558, 368, 1558, YEL, {w: 9, bend: -1.1}),
+      R(at('protected by maths') + 0.6, 325, 1608, 12, 12, YEL),
+      L(at('protected by maths') + 0.7, 325, 1618, 325, 1642, YEL, {w: 7}),
       T(at('protected by maths') + 0.2, 460, 1560, 110, 'protected by maths', INK),
       T(at('private key') - 0.1, 460, 1670, 80, 'private key: supposed to be impossible', DIM),
     ],
@@ -300,9 +303,9 @@ export const SHOTS: Shot[] = [
       C(980, 1180, 200, 52, CBG),
       C(980, 1360, 200, 52, CBG),
       BOX(0, 250, 1560, 150, 110, YEL),
-      L(0, 285, 1558, 290, 1510, YEL, {w: 8}),
-      L(0, 290, 1510, 360, 1508, YEL, {w: 8}),
-      L(0, 360, 1508, 365, 1558, YEL, {w: 8}),
+      L(0, 282, 1558, 368, 1558, YEL, {w: 9, bend: -1.1}),
+      R(0, 325, 1608, 12, 12, YEL),
+      L(0, 325, 1618, 325, 1642, YEL, {w: 7}),
       T(at('so people got scared') + 0.1, 460, 1590, 140, 'people got scared', RED),
       T(at('crack that maths') - 0.1, 460, 1680, 90, 'if AI could crack the maths…', DIM, {until: at('in question') + 2.4}),
       T(at('in question') - 0.2, 300, 1650, 150, '?', RED),
@@ -381,14 +384,13 @@ export const SHOTS: Shot[] = [
     t: at('the s and p five hundred fund is nineteen'),
     src: 'i-list.png',
     a: I_LIST,
-    b: [170, 1096, 1066, 600],
     marks: [
       ...rowsOnly,
-      R(at('nineteen hundred pounds') - 0.1, 1090, 1218, 92, 34, YEL),
-      L(at('less than two percent') - 0.1, 1012, 1296, 1150, 1294, RED, {w: 7}),
+      R(at('nineteen hundred pounds') - 0.1, 1004, 1220, 128, 40, YEL),
+      L(at('less than two percent') - 0.1, 982, 1306, 1114, 1304, RED, {w: 7}),
       T(at('thirty-five pounds') - 0.1, 240, 1650, 110, 'only −£35', RED),
-      R(at('about a grand') - 0.1, 1104, 1428, 88, 34, YEL),
-      L(at('twelve and a half percent') - 0.1, 985, 1506, 1150, 1504, RED, {w: 7}),
+      R(at('about a grand') - 0.1, 1024, 1430, 108, 40, YEL),
+      L(at('twelve and a half percent') - 0.1, 960, 1516, 1114, 1514, RED, {w: 7}),
       T(at('a hundred and forty-four') - 0.1, 760, 1650, 110, '−£144', RED),
     ],
   },
@@ -431,8 +433,7 @@ export const SHOTS: Shot[] = [
     a: PAGE,
     marks: [
       T(at('when i started this series') + 0.1, 200, 880, 100, 'episode 1', DIM),
-      B(at('thirteen, fourteen') - 0.1, 260, 760, 300, 70, '#3a4560', {dur: 0.3}),
-      T(at('thirteen, fourteen') + 0.1, 200, 660, 150, '£13–14k', INK),
+      T(at('when i started this series') + 0.5, 200, 660, 150, '£13–14k', INK),
       A(at('two or three grand') - 0.3, 660, 640, 1000, 470, GRN, {bend: -0.15}),
       T(at('two or three grand') - 0.05, 660, 420, 120, '+£2–3k', GRN),
       T(at('two or three grand') + 0.6, 1080, 480, 180, '£16k', GRN),
@@ -452,9 +453,9 @@ export const SHOTS: Shot[] = [
   {
     t: at("it was my girlfriend's birthday"),
     src: 'portugal.jpg',
-    a: [0, 60, 1512, 850],
+    a: [0, 300, 1512, 850],
     b: [0, 560, 1512, 850],
-    marks: [T(at('went to portugal') - 0.1, 90, 1150, 190, 'Portugal', INK), T(at('about six hundred pounds') - 0.1, 90, 1330, 130, 'about £600, all together', YEL)],
+    marks: [T(at('went to portugal') - 0.1, 90, 790, 190, 'Portugal', INK), T(at('about six hundred pounds') - 0.1, 90, 960, 130, 'about £600, all together', YEL)],
   },
   {t: at('i thought about whether'), src: 'portugal.jpg', a: [0, 1100, 1512, 850], b: [150, 1180, 1250, 703], marks: [T(at('more useful than pretending') - 0.1, 240, 1300, 110, 'more useful than pretending', INK)]},
   {
@@ -518,7 +519,6 @@ export const SHOTS: Shot[] = [
     t: at('so right now the saving'),
     src: 'i-list.png',
     a: I_LIST,
-    b: [170, 1096, 1066, 600],
     marks: [...rowsOnly, T(at('the saving is the engine') - 0.1, 200, 1650, 110, 'saving = the engine', GRN), T(at('the investing is the habit') - 0.1, 700, 1650, 110, 'investing = the habit', BLU)],
   },
   {
@@ -530,7 +530,7 @@ export const SHOTS: Shot[] = [
   // ---- the month, in five cuts ----
   {t: at("so that's the month"), src: 'page', a: PAGE, marks: [T(at("so that's the month") + 0.05, 220, 480, 220, 'the month:', DIM), T(at('about nineteen and a half grand', 1) - 0.1, 220, 760, 240, 'about £19.5k', GRN)]},
   {t: at('crypto down a third'), src: 'c-main.png', a: C_HERO, marks: [noGreen, T(at('crypto down a third') + 0.05, 570, 945, 150, 'down a third', RED, {rot: -2}), R(at('from its high') - 0.1, 652, 1062, 128, 44)]},
-  {t: at('the ai stocks down'), src: 'i-list.png', a: [300, 1150, 906, 510], marks: [...rowsOnly, L(at('the ai stocks down') + 0.1, 985, 1506, 1152, 1504, RED, {w: 7})]},
+  {t: at('the ai stocks down'), src: 'i-list.png', a: [0, 1160, 1206, 678], marks: [...rowsOnly, L(at('the ai stocks down') + 0.1, 960, 1516, 1114, 1514, RED, {w: 7})]},
   {t: at('a holiday'), src: 'portugal.jpg', a: [0, 1100, 1512, 850], marks: [T(at('a holiday') + 0.05, 90, 1240, 150, 'a holiday, a birthday', INK)]},
   {t: at('and a grand saved'), src: 'page', a: PAGE, marks: [T(at('and a grand saved') + 0.05, 220, 600, 300, '+£1,000 saved', GRN, {rot: -3})]},
   {t: at('next month i want'), src: 'i-ai.png', a: [0, 1190, 1206, 678], marks: [R(at('get the investing going') - 0.1, 325, 1770, 285, 82, YEL), T(at('next month i want') + 0.1, 690, 1672, 120, 'next month', INK)]},
@@ -544,6 +544,14 @@ export const SHOTS: Shot[] = [
     t: at("i'll see you in the next one"),
     src: 'page',
     a: PAGE,
-    marks: [T(at("i'll see you in the next one") + 0.1, 960, 200, 170, 'see you in the next one', INK, {anchor: 'middle'}), T(at("i'll see you in the next one") + 1.6, 960, 340, 96, 'Road to £100K · episode 2', DIM, {anchor: 'middle'})],
+    marks: [
+      T(at("i'll see you in the next one") + 0.1, 960, 190, 150, 'see you in the next one', INK, {anchor: 'middle'}),
+      BOX(at("i'll see you in the next one") + 0.9, 150, 330, 760, 430, YEL),
+      T(at("i'll see you in the next one") + 1.3, 530, 880, 100, 'start with episode 1', YEL, {anchor: 'middle'}),
+      BOX(at("i'll see you in the next one") + 1.7, 1010, 330, 760, 430, INK),
+      T(at("i'll see you in the next one") + 2.1, 1390, 880, 100, 'watch next', INK, {anchor: 'middle'}),
+      T(at("i'll see you in the next one") + 3.2, 960, 1010, 80, 'Road to £100K · episode 2', DIM, {anchor: 'middle'}),
+      L(at("i'll see you in the next one") + 5, 700, 1030, 1220, 1024, DIM, {w: 5}),
+    ],
   },
 ];

@@ -11,7 +11,7 @@ export type Crop = [number, number, number, number]; // x, y, w, h in the pictur
 type Base = {at: number; until?: number; c?: string};
 export type Mark =
   | ({k: 'ring'; x: number; y: number; rx: number; ry: number; w?: number} & Base)
-  | ({k: 'line'; x1: number; y1: number; x2: number; y2: number; w?: number} & Base)
+  | ({k: 'line'; x1: number; y1: number; x2: number; y2: number; w?: number; bend?: number} & Base)
   | ({k: 'arrow'; x1: number; y1: number; x2: number; y2: number; bend?: number; w?: number} & Base)
   | ({k: 'bar'; x: number; y: number; len: number; h: number; dur?: number} & Base)
   | ({k: 'text'; x: number; y: number; s: number; text: string; rot?: number; anchor?: 'start' | 'middle' | 'end'} & Base)
@@ -52,7 +52,8 @@ const MarkEl: React.FC<{m: Mark; t: number; s: number; i: number}> = ({m, t, s, 
     return <path d={d} fill="none" stroke={c} strokeWidth={sw(m.w ?? 8)} strokeLinecap="round" opacity={op} {...dash(prog(0.5))} />;
   }
   if (m.k === 'line') {
-    const mx = (m.x1 + m.x2) / 2, my = (m.y1 + m.y2) / 2 + j(1, 6 / s);
+    const ldx = m.x2 - m.x1, ldy = m.y2 - m.y1, lb = m.bend ?? 0;
+    const mx = (m.x1 + m.x2) / 2 - ldy * lb, my = (m.y1 + m.y2) / 2 + ldx * lb + j(1, 6 / s);
     return <path d={`M${m.x1},${m.y1} Q${mx},${my} ${m.x2},${m.y2 + j(2, 4 / s)}`} fill="none" stroke={c} strokeWidth={sw(m.w ?? 9)} strokeLinecap="round" opacity={op} {...dash(prog(0.3))} />;
   }
   if (m.k === 'arrow') {
@@ -64,7 +65,7 @@ const MarkEl: React.FC<{m: Mark; t: number; s: number; i: number}> = ({m, t, s, 
     return (
       <g opacity={op}>
         <path d={`M${m.x1},${m.y1} Q${qx},${qy} ${m.x2},${m.y2}`} fill="none" stroke={c} strokeWidth={sw(m.w ?? 8)} strokeLinecap="round" {...dash(p)} />
-        {p >= 1 ? <path d={`M${m.x2 - ux * hl - uy * hl * 0.55},${m.y2 - uy * hl + ux * hl * 0.55} L${m.x2},${m.y2} L${m.x2 - ux * hl + uy * hl * 0.55},${m.y2 - uy * hl - ux * hl * 0.55}`} fill="none" stroke={c} strokeWidth={sw(m.w ?? 8)} strokeLinecap="round" strokeLinejoin="round" /> : null}
+        {p >= 1 ? <path {...dash(Math.min(1, (tt - m.at - 0.45) / 0.14 + 0.34))} d={`M${m.x2 - ux * hl - uy * hl * 0.55},${m.y2 - uy * hl + ux * hl * 0.55} L${m.x2},${m.y2} L${m.x2 - ux * hl + uy * hl * 0.55},${m.y2 - uy * hl - ux * hl * 0.55}`} fill="none" stroke={c} strokeWidth={sw(m.w ?? 8)} strokeLinecap="round" strokeLinejoin="round" /> : null}
       </g>
     );
   }

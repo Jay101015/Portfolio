@@ -27,7 +27,7 @@ export const Root: React.FC = () => {
       <Composition id="Road" component={Road} width={1920} height={1080} fps={FPS} durationInFrames={Math.round(FPS * 352)} />
       <Composition id="RoadSample" component={RoadSample} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 17} defaultProps={{look: 'cuts' as const}} />
       <Composition id="RoadReal" component={RoadReal} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 17} />
-      <Composition id="RoadMarked" component={RoadMarked} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 352} />
+      <Composition id="RoadMarked" component={RoadMarked} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 349} />
       <Composition id="SheetThumb" component={SheetThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{big: '£1 MILLION', small: 'for £329 a month', pose: 'arms-up'}} />
       <Composition id="Portrait" component={Portrait} width={1000} height={820} fps={FPS} durationInFrames={FPS * 4} defaultProps={{avatar: {}, pose: 'idle', mouth: 0, viseme: 0}} />
       <Composition id="ArtPreview" component={ArtPreview} width={480} height={480} fps={24} durationInFrames={24 * 5} defaultProps={{name: 'piggy'}} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(artSeconds((props as {name: string}).name) * 24)})} />
