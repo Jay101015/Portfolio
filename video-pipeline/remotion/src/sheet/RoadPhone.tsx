@@ -13,20 +13,26 @@ export const RoadPhone: React.FC = () => {
   let i = 0;
   for (let n = 0; n < BEATS.length; n++) if (t >= BEATS[n].t) i = n;
   const beat = BEATS[i];
+  // every screen change, in order: a beat's own phone, then any further screens inside it
   let screen: Screen | undefined, screenT = 0;
-  for (let n = i; n >= 0; n--) {
-    const p = BEATS[n].phone;
-    if (p) {
-      // a clip that has ended is not carried over: fall back to the still before it
-      if (n !== i && 'src' in p && p.src.endsWith('.mp4')) continue;
-      screen = n === i || !('src' in p) ? p : {...p, hl: []};
-      screenT = BEATS[n].t;
-      break;
+  outer: for (let n = i; n >= 0; n--) {
+    const all: [number, Screen][] = [...(BEATS[n].phone ? ([[BEATS[n].t, BEATS[n].phone]] as [number, Screen][]) : []), ...(BEATS[n].phones ?? [])];
+    for (let m = all.length - 1; m >= 0; m--) {
+      const [st, p] = all[m];
+      if (st > t) continue;
+      const live = n === i;
+      if (!live && 'src' in p && p.src.endsWith('.mp4')) {
+        // a clip from an earlier beat is not carried over: its closing still is, or the screen before it
+        if (!p.then) continue;
+        screen = {src: p.then, covers: p.covers};
+      } else screen = live || !('src' in p) ? p : {...p, hl: []};
+      screenT = st;
+      break outer;
     }
   }
   return (
     <AbsoluteFill style={{background: '#fff'}}>
-      <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} />
+      <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} prevSide={i > 0 && !BEATS[i - 1].end ? BEATS[i - 1].side ?? 'R' : undefined} />
     </AbsoluteFill>
   );
 };

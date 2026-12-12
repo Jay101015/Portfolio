@@ -778,3 +778,24 @@ period. Search is small but it is the audience that stays; the feed is large and
   1:46 to 2:53 (news explainer), 3:55 (pay-off), 5:22 ("so that's the month").
 - Next recording: comment question at the end; news explainer 30 s at most; a second teaser at about 1:00; say the
   figure the app shows (12.6%, "just over nineteen hundred"); no "so that's..." joins; end on a next step.
+
+## Road to £100K ep. 2, fourth look: phone on white (12 Dec 2026)
+
+- Jeffrey rejected the real screen + marker build after it passed review at about 8: "I hate this dark blown up vid
+  style". Reviewer scores do not predict his taste. He then picked look B by eye from three light stills: his whole
+  phone at real proportions on one side of a white frame, clean bold Inter type on the other.
+- Rule from this: when he rejects a look, show stills of one moment, let him pick, then send 30 to 40 seconds in
+  motion before the full render.
+- Code: `phoneKit.tsx` (kit), `roadBeats.ts` (52 beats), `RoadPhone.tsx`, composition `RoadPhone`.
+- Round 1 review: editor 6, animator 7, retention 7, director 7. Findings worth keeping:
+  - A bordered box with `width`/`height` set to the screen size clips the screenshot by the border width. Use
+    `boxSizing: 'content-box'` for a device frame.
+  - A whole-phone view shows everything on the screen: cover every row the script does not mention (ISA allowance
+    card, extra coins, coin quantities, a balance frozen mid-roll).
+  - Type alone does not keep the frame busy: the phone must change with the words. No phone screen should sit for
+    more than about 15 s without a highlight, a new screen or a clip.
+  - Slowed screen recordings show half-rolled balance digits: cover the balance on scrub clips.
+  - Say-and-show mismatch: the card follows the voice ("about £1,900"), the phone shows the exact figure.
+- Not done, by choice: a real news headline on the phone (cannot be fetched, and nothing may imitate a real page).
+- Next recording: 20 to 30 s per app doing what the script says; a savings-account screenshot; scroll so only the
+  rows talked about are on screen; two or three photos of the month's life item.

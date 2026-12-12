@@ -9,13 +9,14 @@ export const RED = '#e03131', GRN = '#1f9d55', INK = '#111827', DIM = '#6b7280',
 type Box = [number, number, number, number]; // x, y, w, h in the screenshot's pixels (1206 x 2622)
 export type Hl = {at: number; box: Box; c?: string; strike?: boolean};
 export type Screen =
-  | {src: string; play?: number; rate?: number; covers?: [number, number, number, number, string][]; hl?: Hl[]}
-  | {photo: string; pos?: string; zoom?: number};
+  | {src: string; play?: number; rate?: number; dur?: number; then?: string; covers?: [number, number, number, number, string][]; hl?: Hl[]}
+  | {photo: string; pos?: string; zoom?: number; push?: boolean};
 export type Line =
   | {k: 'label' | 'big' | 'mid' | 'small'; at: number; text: string; c?: string; strike?: number}
   | {k: 'steps'; parts: [number, string, string?][]}
   | {k: 'bar'; at: number; frac: number; c?: string};
-export type Beat = {t: number; side?: 'L' | 'R'; phone?: Screen; lines: Line[]; end?: boolean};
+// phones: further screens inside the beat, each from its own time, so the phone can step with the words
+export type Beat = {t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
 
 const out = (p: number) => (p <= 0 ? 0 : p >= 1 ? 1 : 1 - Math.pow(1 - p, 3));
 const PH = 1000, PW = Math.round((PH * 1206) / 2622), K = PW / 1206;
@@ -73,23 +74,24 @@ const LineEl: React.FC<{l: Line; t: number}> = ({l, t}) => {
 
 const Phone: React.FC<{s: Screen; t: number; bt: number; x: number}> = ({s, t, bt, x}) => {
   if ('photo' in s) {
-    const w = 660, h = 900;
+    const w = 620, h = 880;
     return (
-      <div style={{position: 'absolute', left: x + PW / 2 - w / 2 - 60, top: 90, width: w, height: h, borderRadius: 28, overflow: 'hidden', boxShadow: '0 30px 70px rgba(0,0,0,.22)'}}>
-        <Img src={staticFile(`road/${s.photo}`)} style={{width: w, height: h, objectFit: 'cover', objectPosition: s.pos ?? '50% 50%', transform: `scale(${s.zoom ?? 1})`, transformOrigin: s.pos ?? '50% 50%'}} />
+      <div style={{position: 'absolute', left: x + PW / 2 - w / 2, top: 100, width: w, height: h, borderRadius: 28, overflow: 'hidden', boxShadow: '0 30px 70px rgba(0,0,0,.22)'}}>
+        <Img src={staticFile(`road/${s.photo}`)} style={{width: w, height: h, objectFit: 'cover', objectPosition: s.pos ?? '50% 50%', transform: `scale(${(s.zoom ?? 1) * (1 + (s.push ? 0.012 * Math.max(0, t - bt) : 0))})`, transformOrigin: s.pos ?? '50% 50%'}} />
       </div>
     );
   }
-  const isVid = s.src.endsWith('.mp4');
+  const isVid = s.src.endsWith('.mp4') && !(s.dur !== undefined && s.then && t - bt >= s.dur);
+  const still = s.src.endsWith('.mp4') ? s.then ?? s.src : s.src;
   return (
-    <div style={{position: 'absolute', left: x - 12, top: 28, width: PW, height: PH, borderRadius: 56, border: '12px solid #15171c', overflow: 'hidden', background: '#000', boxShadow: '0 30px 70px rgba(0,0,0,.26)'}}>
+    <div style={{position: 'absolute', left: x - 12, top: 28, width: PW, height: PH, boxSizing: 'content-box', borderRadius: 56, border: '12px solid #15171c', overflow: 'hidden', background: '#000', boxShadow: '0 30px 70px rgba(0,0,0,.26)'}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: 1206, height: 2622, transform: `scale(${K})`, transformOrigin: '0 0'}}>
         {isVid ? (
           <Sequence from={Math.round(bt * 30)} layout="none">
             <OffthreadVideo src={staticFile(`road/${s.src}`)} muted startFrom={Math.round((s.play ?? 0) * 30)} playbackRate={s.rate ?? 1} style={{display: 'block', width: 1206, height: 2622}} />
           </Sequence>
         ) : (
-          <Img src={staticFile(`road/${s.src}`)} style={{display: 'block', width: 1206, height: 2622}} />
+          <Img src={staticFile(`road/${still}`)} style={{display: 'block', width: 1206, height: 2622}} />
         )}
         {(s.covers ?? []).map(([cx, cy, cw, ch, c], i) => (
           <div key={i} style={{position: 'absolute', left: cx, top: cy, width: cw, height: ch, background: c}} />
@@ -110,28 +112,33 @@ const Phone: React.FC<{s: Screen; t: number; bt: number; x: number}> = ({s, t, b
   );
 };
 
-export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t: number}> = ({beat, screen, screenT, t}) => {
+export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t: number; prevSide?: 'L' | 'R'}> = ({beat, screen, screenT, t, prevSide}) => {
   if (beat.end) {
-    const p1 = out((t - beat.t - 0.6) / 0.4), p2 = out((t - beat.t - 1.2) / 0.4), pr = out((t - beat.t - 2.4) / 2.2);
-    const tile = (p: number, label: string): React.ReactNode => (
+    const e = t - beat.t;
+    const p1 = out((e - 0.5) / 0.4), p2 = out((e - 0.9) / 0.4), pr = out((e - 0.2) / 1.6);
+    const tile = (p: number, label: string, pulse: number): React.ReactNode => (
       <div style={{width: 700, opacity: p, transform: `translateY(${(1 - p) * 18}px)`}}>
-        <div style={{width: 700, height: 394, borderRadius: 24, border: '6px solid #d5d9e0', boxSizing: 'border-box', background: '#f6f7f9'}} />
-        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 44, color: DIM, marginTop: 18, textAlign: 'center'}}>{label}</div>
+        <div style={{width: 700, height: 394, borderRadius: 24, border: `8px solid ${pulse > 0 ? INK : '#aab1bd'}`, boxSizing: 'border-box', background: '#eef0f4', transform: `scale(${1 + 0.03 * pulse})`}} />
+        <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: INK, marginTop: 18, textAlign: 'center'}}>{label}</div>
       </div>
     );
+    const pulse = Math.max(0, 1 - Math.abs(e - 6.2) / 0.5);
     return (
       <AbsoluteFill style={{background: '#fff', alignItems: 'center'}}>
-        <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: 70, letterSpacing: '-0.02em'}}>See you in the next one</div>
-        <div style={{display: 'flex', gap: 100, marginTop: 50}}>
-          {tile(p1, 'Start with episode 1')}
-          {tile(p2, 'Watch next')}
+        <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: 50, letterSpacing: '-0.02em'}}>See you in the next one</div>
+        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 4) / 0.4)}}>Episode 3: getting the investing going again</div>
+        <div style={{display: 'flex', gap: 100, marginTop: 36}}>
+          {tile(p1, 'Start with episode 1', 0)}
+          {tile(p2, 'Watch next', pulse)}
         </div>
         <div style={{position: 'absolute', left: 260, top: 900, width: 1400}}>
           <div style={{width: 1400, height: 30, borderRadius: 8, background: '#eceef2'}}>
             <div style={{width: 1400 * 0.196 * pr, height: 30, borderRadius: 8, background: GRN}} />
           </div>
-          <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: 'Inter', fontWeight: 800, fontSize: 48, marginTop: 14, opacity: out((t - beat.t - 4.4) / 0.4)}}>
-            <span style={{color: GRN}}>about £19.5k</span>
+          <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: 'Inter', fontWeight: 800, fontSize: 48, marginTop: 14}}>
+            <span style={{color: GRN, opacity: out((e - 1.6) / 0.3)}}>
+              about £19.5k <span style={{opacity: out((e - 2.6) / 0.3), fontWeight: 600, fontSize: 40}}>(+£1,000 this month)</span>
+            </span>
             <span style={{color: INK}}>£100k</span>
           </div>
         </div>
@@ -139,8 +146,9 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
     );
   }
   const side = beat.side ?? 'R';
-  const phoneX = side === 'R' ? 1330 : 150;
-  const colX = side === 'R' ? 130 : 770;
+  const xOf = (sd: 'L' | 'R') => (sd === 'R' ? 1330 : 150);
+  const phoneX = xOf(prevSide ?? side) + (xOf(side) - xOf(prevSide ?? side)) * out((t - beat.t) / 0.4);
+  const colX = side === 'R' ? 200 : 770;
   const total = beat.lines.reduce((a, l) => a + heightOf(l), 0);
   const k = Math.min(1, 940 / total);
   return (

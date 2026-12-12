@@ -16,19 +16,26 @@ const bar = (t: number, frac: number, c?: string): Line => ({k: 'bar', at: t, fr
 
 const CBG = '#0c1221';
 const noGreen: [number, number, number, number, string] = [30, 925, 560, 64, CBG];
-const BAL: [number, number, number, number] = [26, 838, 400, 92];
+const BAL: [number, number, number, number] = [26, 800, 560, 120];
+const CHART: [number, number, number, number] = [16, 1010, 1174, 470];
+const DROP: [number, number, number, number] = [790, 1140, 400, 230];
+const noBal: [number, number, number, number, string] = [20, 800, 720, 125, CBG];
 const HIGH: [number, number, number, number] = [520, 1016, 264, 92];
 const cr = (hl: Hl[] = []): Screen => ({src: 'c-main.png', covers: [noGreen], hl});
-const coins = (hl: Hl[] = []): Screen => ({src: 'c-assets.png', covers: [[170, 1185, 330, 44, CBG], [170, 1365, 330, 44, CBG]], hl});
+const coins = (hl: Hl[] = []): Screen => ({src: 'c-assets.png', covers: [[170, 1185, 330, 44, CBG], [170, 1365, 330, 44, CBG], [0, 1440, 1206, 650, CBG]], hl});
+const dec = (hl: Hl[] = []): Screen => ({src: 'c-dec.png', covers: [noBal], hl});
+const scrub = (play: number, rate: number): Screen => ({src: 'crypto.mp4', play, rate, covers: [noGreen, noBal]});
 const isa = (hl: Hl[] = []): Screen => ({src: 'i-main.png', hl});
-const list = (hl: Hl[] = []): Screen => ({src: 'i-list.png', covers: [[228, 1250, 362, 48, '#1a1e21'], [840, 408, 340, 66, '#1b2a31']], hl});
-const ai = (hl: Hl[] = []): Screen => ({src: 'i-ai.png', covers: [[0, 690, 900, 130, '#000000']], hl});
+const list = (hl: Hl[] = []): Screen => ({src: 'i-list.png', covers: [[228, 1250, 362, 48, '#1a1e21'], [0, 200, 1206, 530, '#050c0e']], hl});
+const aiCover: [number, number, number, number, string] = [0, 690, 900, 130, '#000000'];
+const ai = (hl: Hl[] = []): Screen => ({src: 'i-ai.png', covers: [aiCover], hl});
+const spCover: [number, number, number, number, string] = [0, 520, 1000, 280, '#000000'];
 
 export const BEATS: Beat[] = [
   // ---- the hook ----
   {
     t: 0,
-    phone: cr([{at: -1, box: BAL, c: RED}, {at: at('where it was') - 0.1, box: HIGH}]),
+    phone: {src: 'crypto.mp4', play: 0, rate: 0.5, dur: 1.5, then: 'c-main.png', covers: [noGreen], hl: [{at: 0.9, box: BAL, c: RED}, {at: at('where it was') - 0.1, box: HIGH}]},
     lines: [lab(-1, 'My crypto, this month'), big(-1, '−35%', RED), mid(at('where it was') - 0.1, '£1,031 → £665'), mid(at('and i did nothing'), 'And I did nothing.')],
   },
   {
@@ -46,13 +53,14 @@ export const BEATS: Beat[] = [
     ],
   },
   // ---- last time ----
-  {t: at('so the reason doing nothing'), lines: [lab(0, 'Why doing nothing'), mid(at('a big deal') - 0.1, 'is a big deal for me')]},
+  {t: at('so the reason doing nothing'), phone: coins(), lines: [lab(0, 'Why doing nothing'), mid(at('a big deal') - 0.1, 'is a big deal for me')]},
   {
     t: at('just after covid') - 0.15,
     lines: [lab(0, 'Last time, just after Covid'), {k: 'steps', parts: [[at('about three grand') - 0.1, '£3k'], [at('into eleven grand') - 0.25, '→'], [at('into eleven grand') - 0.05, '£11k', GRN]]}, sm(at('in crypto') - 0.1, 'in crypto')],
   },
   {
     t: at('and then i sat there'),
+    phone: scrub(4.6, 0.3),
     lines: [
       lab(0, 'Then I sat there and watched it go'),
       {k: 'steps', parts: [[0, '£11k'], [at('ten,') - 0.1, '→ 10'], [at('eight,') - 0.1, '→ 8'], [at('six,') - 0.1, '→ 6']]},
@@ -64,7 +72,7 @@ export const BEATS: Beat[] = [
   // ---- this time ----
   {
     t: at('so a few weeks ago'),
-    phone: {src: 'crypto.mp4', play: 5.3, rate: 0.38, covers: [noGreen]},
+    phone: {src: 'crypto.mp4', play: 0, rate: 0.35, covers: [noGreen]},
     lines: [lab(0, 'A few weeks ago I opened the app'), mid(at('saw it falling again') - 0.1, 'and saw it falling again', RED), sm(at('not a nice feeling') - 0.1, 'Not a nice feeling.')],
   },
   {
@@ -84,6 +92,7 @@ export const BEATS: Beat[] = [
   },
   {
     t: at('last time the mistake'),
+    phone: cr([{at: at('a number on a screen') - 0.1, box: BAL}]),
     lines: [
       lab(0, 'Last time, the mistake'),
       sm(at("wasn't that it fell") + 0.1, 'wasn’t that it fell'),
@@ -111,6 +120,7 @@ export const BEATS: Beat[] = [
   // ---- the size ----
   {
     t: at('the other difference'),
+    phone: cr([{at: at('six hundred and sixty-five pounds') - 0.1, box: BAL}]),
     lines: [
       lab(0, 'The other difference'),
       big(at('is the size') - 0.1, 'The size'),
@@ -126,39 +136,42 @@ export const BEATS: Beat[] = [
     phone: cr([{at: at('only put in') - 0.1, box: [36, 370, 1134, 250]}]),
     lines: [lab(0, 'The rule I took from last time'), mid(at('only put in') - 0.1, 'Only put in what you'), mid(at('afford to lose') - 0.3, 'can afford to lose'), sm(at('the first time') - 0.1, 'This is the first time it’s been tested')],
   },
-  {t: at('so would you have sold'), lines: [big(at('so would you have sold') + 0.05, 'Would you'), big(at('so would you have sold') + 0.3, 'have sold?'), sm(at('tell me in the comments') - 0.1, 'Tell me in the comments')]},
+  {t: at('so would you have sold'), phone: cr([{at: at('so would you have sold') + 0.5, box: CHART}]), lines: [big(at('so would you have sold') + 0.05, 'Would you'), big(at('so would you have sold') + 0.3, 'have sold?'), sm(at('tell me in the comments') - 0.1, 'Tell me in the comments')]},
   // ---- why it fell ----
-  {t: at('now why is it down'), lines: [big(at('now why is it down') + 0.1, 'Why is it down?'), mid(at("it's not one thing") - 0.1, 'It’s not one thing.')]},
+  {t: at('now why is it down'), phone: dec(), lines: [big(at('now why is it down') + 0.1, 'Why is it down?'), mid(at("it's not one thing") - 0.1, 'It’s not one thing.')]},
   {
     t: at('mine started sliding'),
-    phone: {src: 'crypto.mp4', play: 5.6, rate: 0.4, covers: [noGreen]},
+    phone: scrub(5.6, 0.4),
     lines: [lab(0, 'Mine started sliding in'), big(at('in november') - 0.1, 'November'), sm(at('along with the rest') + 0.1, 'along with the rest of the market')],
   },
   {
     t: at('and then in december'),
-    phone: {src: 'c-dec.png', hl: [{at: at('in december') - 0.1, box: [1020, 1026, 132, 76]}]},
+    phone: dec([{at: at('in december') - 0.1, box: DROP, c: RED}]),
     lines: [lab(0, 'And then in'), big(at('in december') - 0.1, 'December'), sm(at('i work with ai') - 0.2, 'Interesting to me: I work with AI')],
   },
   {
     t: at('according to cnbc'),
+    phone: dec([{at: at('the whole crypto market') - 0.1, box: DROP, c: RED}]),
     lines: [lab(0, 'CNBC and the finance press'), big(at('the whole crypto market') - 0.1, 'Crypto sold off', RED), sm(at('at the start of the month') - 0.1, 'at the start of December'), lab(at('the reason they keep giving') - 0.1, 'The reason they keep giving'), big(at('is ai') - 0.15, 'AI')],
   },
   {
     t: at('crypto is protected by maths'),
-    phone: coins(),
+    phone: coins([{at: at('private key') - 0.1, box: [24, 1130, 1160, 120]}]),
     lines: [lab(0, 'Crypto is protected by'), big(at('protected by maths') + 0.2, 'Maths'), sm(at('private key') - 0.1, 'Working out a private key'), sm(at('supposed to be impossible') - 0.1, 'is supposed to be impossible')],
   },
   {
     t: at('and the reports say the nsa'),
+    phone: dec(),
     lines: [lab(0, 'The reports say'), mid(at('the nsa') - 0.1, 'The NSA told businesses'), mid(at('upgrade their encryption') - 0.2, 'to upgrade their encryption'), sm(at('the newest ai models') - 0.1, 'The newest AI models are good at hard maths')],
   },
   {
     t: at('so people got scared'),
+    phone: coins(),
     lines: [big(at('so people got scared') + 0.1, 'People got scared'), sm(at('crack that maths') - 0.1, 'If AI could one day crack that maths'), mid(at('the lock on every wallet') - 0.1, 'every wallet is in question')],
   },
   {
     t: at('and when people get scared'),
-    phone: cr(),
+    phone: cr([{at: at('they sell first') - 0.05, box: CHART, c: RED}]),
     lines: [lab(0, 'When people get scared in crypto'), big(at('they sell first') - 0.05, 'Sell first,'), big(at('ask later') - 0.1, 'ask later.')],
   },
   {
@@ -167,7 +180,7 @@ export const BEATS: Beat[] = [
   },
   {
     t: at("so i'm not telling you"),
-    phone: {src: 'c-dec.png'},
+    phone: dec([{at: at("why it hasn't come back") - 0.3, box: DROP}]),
     lines: [lab(0, 'Is crypto finished?'), big(at("i don't know") - 0.05, 'I don’t know.'), sm(at("why it hasn't come back") - 0.3, 'Fear is a big part of why it hasn’t come back')],
   },
   {
@@ -180,7 +193,7 @@ export const BEATS: Beat[] = [
   {
     t: at('one of my two investments'),
     side: 'L',
-    lines: [lab(0, 'One of my two investments is'), bar(at('two thirds of the money') - 0.1, 0.66), mid(at('two thirds of the money') + 0.1, 'two thirds of the money'), bar(at('a fifth of the loss') - 0.2, 0.19, RED), mid(at('a fifth of the loss') + 0.1, 'only a fifth of the loss', RED)],
+    lines: [lab(0, 'One of my two investments is'), mid(at('two thirds of the money') - 0.1, 'two thirds of the money'), bar(at('two thirds of the money') + 0.15, 0.66), mid(at('a fifth of the loss') - 0.2, 'only a fifth of the loss', RED), bar(at('a fifth of the loss') + 0.1, 0.19, RED)],
   },
   {
     t: at('my stocks and shares isa'),
@@ -191,7 +204,7 @@ export const BEATS: Beat[] = [
   {
     t: at("i've put three thousand"),
     side: 'L',
-    phone: isa([{at: at("i've put three thousand") + 0.3, box: [60, 720, 760, 96]}, {at: at("it's worth two thousand") + 0.3, box: [26, 450, 640, 130]}, {at: at('a hundred and eighty down') - 0.1, box: [26, 632, 470, 80], c: RED}]),
+    phone: isa([{at: at("i've put three thousand") + 0.3, box: [30, 712, 680, 104]}, {at: at("it's worth two thousand") + 0.3, box: [26, 410, 660, 150]}, {at: at('a hundred and eighty down') - 0.1, box: [26, 618, 480, 86], c: RED}]),
     lines: [lab(0, 'Put in'), mid(at("i've put three thousand") + 0.3, '£3,108'), lab(at("it's worth two thousand") - 0.1, 'Worth'), mid(at("it's worth two thousand") + 0.3, '£2,930'), big(at('a hundred and eighty down') - 0.1, 'about −£180', RED), sm(at('just under six percent') - 0.1, 'just under 6%', RED)],
   },
   {
@@ -200,7 +213,7 @@ export const BEATS: Beat[] = [
     phone: list([{at: at('nineteen hundred pounds') - 0.1, box: [40, 1166, 1126, 160]}, {at: at('about a grand') - 0.1, box: [40, 1376, 1126, 160]}]),
     lines: [
       lab(0, 'The S&P 500 fund'),
-      mid(at('nineteen hundred pounds') - 0.1, '£1,935'),
+      mid(at('nineteen hundred pounds') - 0.1, 'about £1,900'),
       mid(at('thirty-five pounds') - 0.1, 'down £35, under 2%', RED),
       lab(at('the ai basket') - 0.1, 'The AI basket'),
       mid(at('about a grand') - 0.1, 'about £1,000'),
@@ -210,20 +223,21 @@ export const BEATS: Beat[] = [
   {
     t: at("and that's where nvidia"),
     side: 'L',
-    phone: ai([{at: at('the fifteen stocks') - 0.2, box: [740, 350, 280, 92]}]),
+    phone: list([{at: at('the fifteen stocks') - 0.2, box: [215, 1448, 290, 70]}]),
     lines: [lab(0, 'That’s where'), big(at("and that's where nvidia") + 0.3, 'Nvidia'), mid(at('the fifteen stocks') - 0.2, 'sits: one of 15 in the basket')],
   },
   {
     t: at("i'm not selling that either"),
     side: 'L',
+    phone: {src: 'isa.mp4', play: 5.1, rate: 0.4, dur: 2.6, then: 'i-ai.png', covers: [aiCover]},
     lines: [mid(at("i'm not selling that either") + 0.1, 'Not selling that either.'), sm(at('a basket and not one company') - 0.1, 'A basket, not one company,'), sm(at('no single stock') - 0.1, 'so no single stock can sink it')],
   },
-  {t: at('but if all of my money'), side: 'L', lines: [lab(0, 'If all of my money was in'), big(at('ai stocks', 2) - 0.1, 'AI stocks'), sm(at('a very different video') - 0.1, 'this would be a very different video')]},
+  {t: at('but if all of my money'), side: 'L', phone: ai([{at: at('ai stocks', 2) - 0.1, box: [30, 540, 600, 140], c: RED}]), lines: [lab(0, 'If all of my money was in'), big(at('ai stocks', 2) - 0.1, 'AI stocks'), sm(at('a very different video') - 0.1, 'this would be a very different video')]},
   // ---- payday ----
   {
     t: at("so that's about five hundred"),
     side: 'L',
-    phone: isa(),
+    phone: isa([{at: at('five hundred and forty-five') - 0.1, box: [26, 618, 480, 86], c: RED}]),
     lines: [
       lab(0, 'Down across the two'),
       big(at('five hundred and forty-five') - 0.1, '−£545', RED),
@@ -246,7 +260,7 @@ export const BEATS: Beat[] = [
   // ---- Portugal ----
   {
     t: at("it was my girlfriend's birthday"),
-    phone: {photo: 'portugal.jpg', pos: '50% 20%'},
+    phone: {photo: 'portugal.jpg', pos: '50% 20%', push: true},
     lines: [lab(0, 'A birthday, and a trip'), big(at('went to portugal') - 0.1, 'Portugal'), mid(at('about six hundred pounds') - 0.1, 'about £600, all together'), sm(at('the birthday on top') - 0.1, 'and the birthday on top')],
   },
   {
@@ -256,15 +270,15 @@ export const BEATS: Beat[] = [
   },
   {
     t: at('i had to choose between'),
-    phone: {photo: 'portugal.jpg', pos: '50% 88%', zoom: 1.25},
+    phone: {photo: 'portugal.jpg', pos: '25% 85%', zoom: 1.3, push: true},
     lines: [lab(0, 'I had to choose'), mid(at('between the savings') - 0.1, 'Savings or investing'), big(at('kept the savings') - 0.1, 'Savings', GRN), sm(at('the house is') - 0.1, 'The house is the thing in front of me'), sm(at('the market can wait') - 0.1, 'The market can wait a month')],
   },
-  {t: at('and standing under that waterfall'), phone: {photo: 'portugal.jpg', pos: '62% 30%', zoom: 1.7}, lines: [mid(at("i wasn't thinking about ethereum") + 0.1, 'Not thinking about Ethereum')]},
+  {t: at('and standing under that waterfall'), phone: {photo: 'portugal.jpg', pos: '55% 22%', zoom: 1.3, push: true}, lines: [mid(at("i wasn't thinking about ethereum") + 0.1, 'Not thinking about Ethereum')]},
   // ---- what he took from the month ----
   {
     t: at('and this is what i actually took'),
     phone: list(),
-    lines: [lab(0, 'What I took from the month'), bar(at('the grand i saved') - 0.1, 1, GRN), mid(at('the grand i saved') + 0.2, 'Saved £1,000', GRN), bar(at("what i'm down") - 0.1, 0.545, RED), mid(at("what i'm down") + 0.2, 'Down £545', RED), big(at('nearly double') - 0.1, 'Nearly double')],
+    lines: [lab(0, 'What I took from the month'), mid(at('the grand i saved') - 0.1, 'Saved £1,000', GRN), bar(at('the grand i saved') + 0.15, 1, GRN), mid(at("what i'm down") - 0.1, 'Down £545', RED), bar(at("what i'm down") + 0.15, 0.545, RED), big(at('nearly double') - 0.1, 'Nearly double')],
   },
   {
     t: at('at my size'),
@@ -273,6 +287,7 @@ export const BEATS: Beat[] = [
   },
   {
     t: at('think about it with your own numbers'),
+    phone: {src: 'isa.mp4', play: 7.3, rate: 0.35, dur: 6, then: 'i-sp.png', covers: [spCover]},
     lines: [
       lab(0, 'A 5% bad month, with your own numbers'),
       {k: 'steps', parts: [[at('on four grand invested') - 0.1, '£4,000'], [at('is two hundred pounds') - 0.1, '→ −£200', RED]]},
@@ -284,7 +299,7 @@ export const BEATS: Beat[] = [
   },
   {
     t: at('so right now the saving'),
-    phone: {src: 'i-sp.png', covers: [[0, 520, 1000, 280, '#000000']]},
+    phone: list(),
     lines: [lab(0, 'Right now'), mid(at('the saving is the engine') - 0.1, 'Saving is the engine', GRN), mid(at('the investing is the habit') - 0.1, 'Investing is the habit', BLU), sm(at('big enough to matter') - 0.4, 'for when the pot is big enough to matter')],
   },
   {
@@ -296,6 +311,7 @@ export const BEATS: Beat[] = [
   {
     t: at("so that's the month"),
     phone: cr(),
+    phones: [[at('the ai stocks down'), ai()], [at('a holiday'), {photo: 'portugal.jpg', pos: '50% 20%'}], [at('and a grand saved'), isa()]],
     lines: [
       lab(0, 'The month'),
       mid(at('about nineteen and a half grand', 2) - 0.1, 'About £19.5k'),
