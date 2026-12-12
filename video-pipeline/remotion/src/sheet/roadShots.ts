@@ -88,7 +88,7 @@ export const SHOTS: Shot[] = [
   // ---- last time ----
   {t: at('so the reason doing nothing'), src: 'c-main.png', a: [0, 770, 800, 450], marks: [noGreen, T(at('doing nothing') - 0.05, 60, 1090, 170, 'did nothing', YEL), L(at('a big deal') - 0.1, 60, 1120, 520, 1112, YEL, {w: 9})]},
   {
-    t: at('is what happened last time') + 0.9,
+    t: at('is what happened last time') + 1.6,
     src: 'page',
     a: PAGE,
     marks: [
@@ -120,7 +120,7 @@ export const SHOTS: Shot[] = [
     ],
   },
   // ---- this time ----
-  {t: at('so a few weeks ago'), src: 'crypto.mp4', play: 5.3, rate: 0.38, a: C_HERO, marks: [noGreen]},
+  {t: at('so a few weeks ago'), src: 'crypto.mp4', play: 5.3, rate: 0.38, a: [0, 740, 1206, 678], marks: [noGreen, T(at('saw it falling again') + 0.1, 640, 1370, 110, 'falling again', RED)]},
   {
     t: at('that account was sitting'),
     src: 'c-main.png',
@@ -168,7 +168,7 @@ export const SHOTS: Shot[] = [
       L(at("wasn't that it fell") + 0.75, 1130, 272, 1420, 258, INK, {w: 9, until: at('the eleven grand was mine') + 3}),
       T(at('the eleven grand was mine') - 0.1, 200, 600, 330, '£11k', GRN),
       T(at('the eleven grand was mine') + 0.6, 900, 600, 240, '= mine', INK),
-      L(at('never in my bank account') - 0.1, 880, 540, 1480, 500, RED, {w: 14}),
+      L(at('never in my bank account') - 0.1, 880, 540, 1480, 500, INK, {w: 14}),
       T(at('a number on a screen') - 0.1, 200, 860, 150, 'a number on a screen', YEL),
       T(at('and i planned around it') + 0.1, 200, 1000, 96, '…and I planned around it', DIM),
     ],
@@ -228,8 +228,8 @@ export const SHOTS: Shot[] = [
     a: [0, 330, 1206, 678],
     marks: [
       noGreen,
-      L(at('only put in') - 0.1, 700, 438, 1030, 436, YEL, {w: 7}),
-      L(at('afford to lose') - 0.3, 150, 482, 395, 480, YEL, {w: 7}),
+      L(at('only put in') - 0.1, 615, 438, 1015, 436, YEL, {w: 7}),
+      L(at('afford to lose') - 0.3, 158, 482, 462, 480, YEL, {w: 7}),
       T(at('the first time') - 0.1, 640, 900, 130, 'first real test', YEL),
     ],
   },
@@ -306,6 +306,8 @@ export const SHOTS: Shot[] = [
       C(980, 1360, 200, 52, CBG),
       BOX(0, 250, 1560, 150, 110, YEL),
       L(0, 292, 1558, 358, 1558, YEL, {w: 9, bend: -1.25}),
+      {...R(0, 325, 1608, 12, 12, YEL), until: at('in question') - 0.3},
+      {...L(0, 325, 1618, 325, 1642, YEL, {w: 7}), until: at('in question') - 0.3},
       T(at('so people got scared') + 0.1, 460, 1590, 140, 'people got scared', INK),
       T(at('crack that maths') - 0.1, 460, 1680, 90, 'if AI could crack the maths…', DIM, {until: at('in question') + 2.4}),
       T(at('in question') - 0.2, 300, 1650, 150, '?', YEL),
@@ -404,7 +406,7 @@ export const SHOTS: Shot[] = [
     t: at("i'm not selling that either"),
     src: 'i-ai.png',
     a: [0, 900, 1206, 678],
-    marks: [C(0, 1532, 1206, 60, '#000000'), T(at("i'm not selling that either") + 0.1, 80, 990, 130, 'not selling this either', YEL), T(at('a basket and not one company') - 0.1, 80, 1490, 110, 'a basket, not one company', INK)],
+    marks: [C(0, 1496, 1206, 100, '#000000'), T(at("i'm not selling that either") + 0.1, 80, 990, 130, 'not selling this either', YEL), T(at('a basket and not one company') - 0.1, 80, 1490, 110, 'a basket, not one company', INK)],
   },
   {
     t: at('but if all of my money'),
@@ -422,6 +424,7 @@ export const SHOTS: Shot[] = [
       B(at('five hundred and forty-five') - 0.1, 200, 370, 763, 80, RED, {dur: 0.6}),
       T(at('five hundred and forty-five') + 0.2, 1010, 410, 170, '−£545', RED),
       T(at('on payday i put') - 0.1, 200, 640, 100, 'payday, into savings', DIM),
+      T(at('that covers it') - 0.1, 700, 840, 240, '?', GRN, {rot: 6, until: at('one grand into savings') - 0.2}),
       B(at('one grand into savings') - 0.1, 200, 780, 1400, 80, GRN, {dur: 0.8}),
       T(at('one grand into savings') + 0.3, 1320, 940, 150, '+£1k', GRN),
       T(at('sixteen grand') - 0.1, 200, 990, 130, 'savings: £16,000', INK),
@@ -494,14 +497,14 @@ export const SHOTS: Shot[] = [
     t: at('at my size'),
     src: 'i-main.png',
     a: [0, 930, 1206, 678],
-    marks: [T(at('what the market does') - 0.1, 60, 1530, 120, 'what the market does', DIM), T(at('on payday is bigger') - 0.3, 60, 1050, 170, 'payday is bigger', GRN), T(at("that doesn't last forever") + 0.1, 760, 1050, 110, '…for now', INK)],
+    marks: [C(0, 1566, 1206, 60, '#000000'), T(at('what the market does') - 0.1, 60, 1530, 120, 'what the market does', DIM), T(at('on payday is bigger') - 0.3, 60, 1050, 170, 'payday is bigger', GRN), T(at("that doesn't last forever") + 0.1, 760, 1050, 110, '…for now', INK)],
   },
   {
-    t: at('think about it with your own numbers'),
+    t: at('think about it with your own numbers') + 1.3,
     src: 'page',
     a: PAGE,
     marks: [
-      T(at('think about it with your own numbers') + 0.1, 200, 200, 110, 'a 5% bad month, on…', DIM),
+      T(0, 200, 200, 110, 'a 5% bad month, on…', DIM),
       T(at('on four grand invested') - 0.1, 200, 400, 140, '£4,000', INK),
       B(at('is two hundred pounds') - 0.1, 660, 360, 46, 60, RED, {dur: 0.2}),
       T(at('is two hundred pounds'), 760, 400, 140, '£200', RED),
@@ -530,7 +533,7 @@ export const SHOTS: Shot[] = [
   // ---- the month, in five cuts ----
   {t: at("so that's the month"), src: 'page', a: PAGE, marks: [T(at("so that's the month") + 0.05, 220, 480, 220, 'the month:', DIM), T(at('about nineteen and a half grand', 1) - 0.1, 220, 760, 240, 'about £19.5k', GRN)]},
   {t: at('crypto down a third'), src: 'c-main.png', a: C_HERO, marks: [noGreen, T(at('crypto down a third') + 0.05, 570, 945, 150, 'down a third', RED, {rot: -2}), R(at('from its high') - 0.1, 652, 1062, 128, 44)]},
-  {t: at('the ai stocks down'), src: 'i-list.png', a: [0, 1160, 1206, 678], marks: [...rowsOnly, L(at('the ai stocks down') + 0.1, 786, 1516, 946, 1514, RED, {w: 7})]},
+  {t: at('the ai stocks down'), src: 'i-list.png', a: [0, 1120, 1206, 678], marks: [...rowsOnly, L(at('the ai stocks down') + 0.1, 786, 1516, 946, 1514, RED, {w: 7})]},
   {t: at('a holiday'), src: 'portugal.jpg', a: [0, 1100, 1512, 850], marks: [T(at('a holiday') + 0.05, 90, 1240, 150, 'a holiday, a birthday', INK)]},
   {t: at('and a grand saved'), src: 'page', a: PAGE, marks: [T(at('and a grand saved') + 0.05, 220, 600, 300, '+£1,000 saved', GRN, {rot: -3})]},
   {t: at('next month i want'), src: 'i-ai.png', a: [0, 1190, 1206, 678], marks: [R(at('get the investing going') - 0.1, 325, 1770, 285, 82, YEL), T(at('next month i want') + 0.1, 690, 1672, 120, 'next month', INK)]},
