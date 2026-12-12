@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile} from 'remotion';
 
 // The "real screen + marker" kit. Every shot is one real picture (a still or a clip of his own app, his photo, or a
 // dark page) that fills the frame, with a slow push. On top: marker strokes and handwriting, placed in the
@@ -120,7 +120,11 @@ export const ShotView: React.FC<{shot: Shot; t: number; end: number; frame: numb
   return (
     <AbsoluteFill style={{background: isPage ? PAGE : '#05080f', overflow: 'hidden'}}>
       <div style={{position: 'absolute', left: 0, top: 0, transform: tf, transformOrigin: '0 0'}}>
-        {isPage ? null : isVid ? <OffthreadVideo src={staticFile(`road/${shot.src}`)} muted startFrom={Math.round((shot.play ?? 0) * 30)} playbackRate={shot.rate ?? 1} style={{display: 'block'}} /> : <Img src={staticFile(`road/${shot.src}`)} style={{display: 'block'}} />}
+        {isPage ? null : isVid ? (
+          <Sequence from={Math.round(shot.t * 30)} layout="none">
+            <OffthreadVideo src={staticFile(`road/${shot.src}`)} muted startFrom={Math.round((shot.play ?? 0) * 30)} playbackRate={shot.rate ?? 1} style={{display: 'block'}} />
+          </Sequence>
+        ) : <Img src={staticFile(`road/${shot.src}`)} style={{display: 'block'}} />}
         {shot.marks.map((m, i) => (m.k === 'cover' && t >= (m.at ?? 0) && t < (m.until ?? 1e9) ? <div key={i} style={{position: 'absolute', left: m.x, top: m.y, width: m.w, height: m.h, background: m.c}} /> : null))}
       </div>
       {isPage ? <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #16203a 0%, #0c1221 62%, #070b15 100%)'}} /> : null}
