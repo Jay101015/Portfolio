@@ -126,7 +126,7 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
     return (
       <AbsoluteFill style={{background: '#fff', alignItems: 'center'}}>
         <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: 50, letterSpacing: '-0.02em'}}>See you in the next one</div>
-        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 4) / 0.4)}}>Episode 3: getting the investing going again</div>
+        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 1.2) / 0.4)}}>Episode 3: getting the investing going again</div>
         <div style={{display: 'flex', gap: 100, marginTop: 36}}>
           {tile(p1, 'Start with episode 1', 0)}
           {tile(p2, 'Watch next', pulse)}
@@ -154,7 +154,7 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
   return (
     <AbsoluteFill style={{background: '#fff'}}>
       {screen ? <Phone s={screen} t={t} bt={screenT} x={phoneX} /> : null}
-      <div style={{position: 'absolute', left: colX, top: 540 - (total * k) / 2, width: COLW, transform: `scale(${k})`, transformOrigin: '0 0'}}>
+      <div style={{position: 'absolute', left: colX, top: 540 - (total * k) / 2, width: COLW, transform: `scale(${k})`, transformOrigin: '0 0', opacity: prevSide && prevSide !== side ? out((t - beat.t - 0.3) / 0.15) : 1}}>
         {beat.lines.map((l, i) => (
           <LineEl key={i} l={l} t={t} />
         ))}
