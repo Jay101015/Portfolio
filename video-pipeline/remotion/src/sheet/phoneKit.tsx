@@ -13,7 +13,7 @@ export type Screen =
   | {photo: string; pos?: string; zoom?: number; push?: boolean};
 export type Line =
   | {k: 'label' | 'big' | 'mid' | 'small'; at: number; text: string; c?: string; strike?: number}
-  | {k: 'steps'; parts: [number, string, string?][]}
+  | {k: 'steps'; parts: [number, string, string?][]; cap?: number}
   | {k: 'bar'; at: number; frac: number; c?: string};
 // phones: further screens inside the beat, each from its own time, so the phone can step with the words
 // bare: no phone in this beat (a Short's type-only moment)
@@ -26,7 +26,7 @@ const COLW = 1010;
 const sizeOf = (l: Line) => {
   if (l.k === 'label' || l.k === 'small') return Math.min(54, COLW / (0.5 * l.text.length));
   if (l.k === 'mid') return Math.min(92, COLW / (0.56 * l.text.length));
-  if (l.k === 'steps') return Math.min(92, COLW / (0.56 * l.parts.map((p) => p[1]).join('  ').length));
+  if (l.k === 'steps') return Math.min(l.cap ?? 92, COLW / (0.56 * l.parts.map((p) => p[1]).join('  ').length));
   if (l.k === 'big') return Math.min(250, COLW / (0.6 * l.text.length));
   return 0;
 };

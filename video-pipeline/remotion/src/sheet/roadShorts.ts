@@ -22,8 +22,22 @@ export const SHORTS: Record<string, ShortDef> = {
       [21.2, 54.6],
     ],
     beats: swap([
-      [at('just after covid') - 0.15, {bare: true}],
-      [at('and then i sat there'), {bare: true, phone: undefined}],
+      [at('just after covid') - 0.15, {bare: true, lines: [lab(0, 'Last time, just after Covid'), big(at('about three grand') - 0.1, '£3k'), big(at('into eleven grand') - 0.05, '→ £11k', GRN), sm(at('in crypto') - 0.1, 'in crypto')]}],
+      [
+        at('and then i sat there'),
+        {
+          bare: true,
+          phone: undefined,
+          lines: [
+            lab(0, 'Then I sat there and watched it go'),
+            big(0, '£11k'),
+            {k: 'steps', cap: 130, parts: [[at('ten,') - 0.1, '→ 10'], [at('eight,') - 0.1, '→ 8'], [at('six,') - 0.1, '→ 6']]},
+            big(at('four and a half') - 0.1, '£4.5k', RED),
+            mid(at('and i sold') + 0.1, 'and I sold.'),
+            sm(at('pure emotion') - 0.1, 'Pure emotion. Almost everything wrong.'),
+          ],
+        },
+      ],
     ]),
   },
   // "this payday I put nothing into investments", Portugal, "I wasn't thinking about Ethereum"
@@ -35,7 +49,13 @@ export const SHORTS: Record<string, ShortDef> = {
         {phone: isa([{at: at('nothing into investments') - 0.1, box: [838, 1756, 300, 104]}]), lines: [lab(-1, 'Into investments this payday'), big(-1, '£0'), sm(at('a harder month') - 0.1, 'It was a harder month')]},
       ],
       [at('i thought about whether'), {lines: [lab(0, 'I thought about whether to tell you'), sm(at("doesn't look great") - 0.1, 'Doesn’t look great on an investing channel'), mid(at('more useful than pretending') - 0.1, 'More useful than pretending')]}],
-      [at('i had to choose between'), {phone: isa()}],
+      [
+        at('i had to choose between'),
+        {
+          phone: isa([{at: at('the market can wait') - 0.1, box: [838, 1756, 300, 104]}]),
+          lines: [lab(0, 'I had to choose: savings or investing'), big(at('kept the savings') - 0.1, 'Savings', GRN), mid(at('so the grand went there') - 0.1, '£1,000 → the house', GRN), sm(at('the market can wait') - 0.1, 'The market can wait a month')],
+        },
+      ],
       [
         at('and standing under that waterfall'),
         {phone: {photo: 'portugal.jpg', pos: '55% 15%', zoom: 1.2, push: true}, lines: [mid(0, 'Under that waterfall, in the rain'), lab(at("i wasn't thinking") - 0.05, 'I wasn’t thinking about'), big(at('about ethereum') + 0.2, 'Ethereum')]},
@@ -49,8 +69,10 @@ export const SHORTS: Record<string, ShortDef> = {
     beats: swap([
       [
         at('and this is what i actually took'),
-        {phone: {src: 'i-main.png'}, lines: [lab(0, 'What I took from the month'), mid(at('the grand i saved') - 0.1, 'Saved £1,000', GRN), bar(at('the grand i saved') + 0.15, 1, GRN), mid(at("what i'm down") - 0.1, 'Down £545, crypto + stocks', RED), bar(at("what i'm down") + 0.15, 0.545, RED), big(at('nearly double') - 0.1, 'Nearly double')]},
+        {phone: {src: 'i-main.png'}, lines: [big(-1, '£1,000 saved', GRN), bar(-1, 1, GRN), mid(at("what i'm down") - 0.1, 'Down £545, crypto + stocks', RED), bar(at("what i'm down") + 0.15, 0.545, RED), mid(at('nearly double') - 0.1, 'Nearly double')]},
       ],
+      // the three rows a size up: one small line fewer
+      [at('think about it with your own numbers'), {lines: (BEATS.find((b) => Math.abs(b.t - at('think about it with your own numbers')) < 0.01) as Beat).lines.filter((l) => !(l.k === 'small' && l.text.startsWith('the same as')))}],
     ]),
   },
 };
