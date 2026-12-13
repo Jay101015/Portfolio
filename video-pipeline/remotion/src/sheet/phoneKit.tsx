@@ -12,7 +12,7 @@ export type Screen =
   | {src: string; play?: number; rate?: number; dur?: number; then?: string; covers?: [number, number, number, number, string][]; hl?: Hl[]}
   | {photo: string; pos?: string; zoom?: number; push?: boolean};
 export type Line =
-  | {k: 'label' | 'big' | 'mid' | 'small'; at: number; text: string; c?: string; strike?: number}
+  | {k: 'label' | 'big' | 'mid' | 'small'; at: number; text: string; c?: string; strike?: number; pop?: number}
   | {k: 'steps'; parts: [number, string, string?][]; cap?: number}
   | {k: 'bar'; at: number; frac: number; c?: string};
 // phones: further screens inside the beat, each from its own time, so the phone can step with the words
@@ -64,7 +64,7 @@ const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}
   const color = l.c ?? (l.k === 'label' || l.k === 'small' ? DIM : INK);
   const sp = l.strike !== undefined ? out((t - l.strike) / 0.25) : 0;
   return (
-    <div style={{...base, fontWeight: weight, color, opacity: p, transform: `translateY(${(1 - p) * 18}px)`}}>
+    <div style={{...base, fontWeight: weight, color, opacity: p, transform: `translateY(${(1 - p) * 18}px) scale(${1 + (l.pop !== undefined ? 0.14 * Math.max(0, 1 - Math.abs(t - l.pop) / 0.22) : 0)})`}}>
       <span style={{position: 'relative', display: 'inline-block'}}>
         {l.text}
         {sp > 0 ? <span style={{position: 'absolute', left: '-2%', top: '52%', width: `${104 * sp}%`, height: Math.max(6, size * 0.07), background: INK, borderRadius: 4}} /> : null}

@@ -46,7 +46,7 @@ export const SHORTS: Record<string, ShortDef> = {
     beats: swap([
       [
         at('and this payday i put nothing'),
-        {phone: isa([{at: at('nothing into investments') - 0.1, box: [838, 1756, 300, 104]}]), lines: [lab(-1, 'Into investments this payday'), big(-1, '£0'), sm(at('a harder month') - 0.1, 'It was a harder month')]},
+        {phone: isa([{at: at('nothing into investments') - 0.1, box: [838, 1756, 300, 104]}]), lines: [lab(-1, 'Into investments this payday'), {k: 'big', at: -1, text: '£0', pop: at('zero', 2) + 0.12}, sm(at('it was a harder month') - 0.05, 'It was a harder month')]},
       ],
       [at('i thought about whether'), {lines: [lab(0, 'I thought about whether to tell you'), sm(at("doesn't look great") - 0.1, 'Doesn’t look great on an investing channel'), mid(at('more useful than pretending') - 0.1, 'More useful than pretending')]}],
       [
