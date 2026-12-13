@@ -19,7 +19,7 @@ export const SHORTS: Record<string, ShortDef> = {
   panic: {
     segs: [
       [0, 5.96],
-      [21.2, 54.6],
+      [21.1, 54.6],
     ],
     beats: swap([
       [at('just after covid') - 0.15, {bare: true, lines: [lab(0, 'Last time, just after Covid'), big(at('about three grand') - 0.1, '£3k'), big(at('into eleven grand') - 0.05, '→ £11k', GRN), sm(at('in crypto') - 0.1, 'in crypto')]}],
@@ -42,7 +42,7 @@ export const SHORTS: Record<string, ShortDef> = {
   },
   // "this payday I put nothing into investments", Portugal, "I wasn't thinking about Ethereum"
   portugal: {
-    segs: [[248.67, 281.15]],
+    segs: [[248.715, 281.15]],
     beats: swap([
       [
         at('and this payday i put nothing'),
@@ -65,11 +65,11 @@ export const SHORTS: Record<string, ShortDef> = {
   // "the grand I saved is nearly double what I'm down", to "big enough to matter"
   // the two boxes of the long video ring the stock rows alone, so here the list is left unmarked
   payday: {
-    segs: [[283.88, 315.45]],
+    segs: [[283.8, 315.45]],
     beats: swap([
       [
         at('and this is what i actually took'),
-        {phone: {src: 'i-main.png'}, lines: [big(-1, '£1,000 saved', GRN), bar(-1, 1, GRN), mid(at("what i'm down") - 0.1, 'Down £545, crypto + stocks', RED), bar(at("what i'm down") + 0.15, 0.545, RED), mid(at('nearly double') - 0.1, 'Nearly double')]},
+        {phone: {src: 'i-main.png'}, lines: [big(-1, '£1,000 saved', GRN), bar(-1, 1, GRN), mid(at("what i'm down") - 0.1, 'Down about £545, crypto + stocks', RED), bar(at("what i'm down") + 0.15, 0.545, RED), mid(at('nearly double') - 0.1, 'Nearly double')]},
       ],
       // the three rows a size up: one small line fewer
       [at('think about it with your own numbers'), {lines: (BEATS.find((b) => Math.abs(b.t - at('think about it with your own numbers')) < 0.01) as Beat).lines.filter((l) => !(l.k === 'small' && l.text.startsWith('the same as')))}],

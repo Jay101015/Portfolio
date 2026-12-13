@@ -803,3 +803,13 @@ period. Search is small but it is the audience that stays; the feed is large and
   remaining fixes were applied afterwards and not re-scored. New lessons: a clip of an app opening shows a stale
   balance while it rolls in (cover it or start after the roll); un-clipping the phone exposed rows under the nav bar
   (cover the strip below it); a box must sit on the number being said, never a neighbour.
+- Shorts (13 Dec 2026): three upright cuts in the same look (`RoadPhoneShort`, cuts and changed beats in
+  `remotion/src/sheet/roadShorts.ts`): panic-sold (the hook, then 21.1 to 54.6 s), Portugal (248.7 to 281.15 s),
+  payday (283.8 to 315.45 s).
+  Review: editor 6.5, animator 7.5, retention 6.5, director 7.5 (round 1);
+  Review: editor 6.5, animator 8, retention 7, director 8 (round 2). Round two's must-fixes were applied afterwards
+  and not re-scored. Overruled: the animator's push-in on the phone (Jeffrey rejected "blown up" screens).
+  Lessons: a Short needs its number big on frame 0, so a mid-video cut gets the long video's hook in front or a
+  changed first beat; the phone or photo ends at 84% of the height, above the title strip; words.json start times
+  run 60 to 80 ms late, so in-points and out-points go on the measured gaps in the sound, with a short fade; an old
+  story told over today's account reads as wrong numbers, so it is type alone; three renders at once time out.
