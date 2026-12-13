@@ -1,13 +1,14 @@
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import '../fonts';
-import {BeatView, BeatViewTall, Screen} from './phoneKit';
-import {BEATS} from './roadBeats';
+import {Beat, BeatView, BeatViewTall, Screen} from './phoneKit';
+import {BEATS as ALL} from './roadBeats';
+import {SHORTS} from './roadShorts';
 
 // Road to £100K, episode 2, in the "phone on white" look: his whole phone on one side, clean type on the other.
 // A beat with no phone of its own keeps the last one on screen, so there is always something real in the frame.
 // which beat is live at t, and which screen is on the phone (the latest screen change at or before t)
-export const pick = (t: number) => {
+export const pick = (t: number, BEATS: Beat[] = ALL) => {
   let i = 0;
   for (let n = 0; n < BEATS.length; n++) if (t >= BEATS[n].t) i = n;
   const beat = BEATS[i];
@@ -28,6 +29,7 @@ export const pick = (t: number) => {
       break outer;
     }
   }
+  if (beat.bare) screen = undefined;
   return {i, beat, screen, screenT};
 };
 
@@ -38,25 +40,38 @@ export const RoadPhone: React.FC = () => {
   const {i, beat, screen, screenT} = pick(t);
   return (
     <AbsoluteFill style={{background: '#fff'}}>
-      <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} prevSide={i > 0 && !BEATS[i - 1].end ? BEATS[i - 1].side ?? 'R' : undefined} />
+      <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} prevSide={i > 0 && !ALL[i - 1].end ? ALL[i - 1].side ?? 'R' : undefined} />
     </AbsoluteFill>
   );
 };
 
-// A Short cut from the episode: the seconds from..to of the long video, upright. The picture holds on the last
+// A Short cut from the episode: one or more stretches of the long video, upright. Inside each stretch the frame
+// count is the long video's own, so a clip on the phone starts where it does there. The picture holds on the last
 // word for the half second the composition runs past it.
-const ShortInner: React.FC<{to: number}> = ({to}) => {
+const ShortInner: React.FC<{to: number; beats: Beat[]}> = ({to, beats}) => {
   const {fps} = useVideoConfig();
   const t = Math.min(useCurrentFrame() / fps, to - 0.02);
-  const {i, beat, screen, screenT} = pick(t);
+  const {i, beat, screen, screenT} = pick(t, beats);
   return <BeatViewTall key={i} beat={beat} screen={screen} screenT={screenT} t={t} />;
 };
-// the inner frame count is the long video's own, so a clip on the phone starts where it does there
-export const RoadPhoneShort: React.FC<{from: number; to: number}> = ({from, to}) => {
+export const RoadPhoneShort: React.FC<{short: string}> = ({short}) => {
   const {fps} = useVideoConfig();
+  const {segs, beats} = SHORTS[short];
+  let start = 0;
   return (
-    <Sequence from={-Math.round(from * fps)}>
-      <ShortInner to={to} />
-    </Sequence>
+    <AbsoluteFill style={{background: '#fff'}}>
+      {segs.map(([from, to], n) => {
+        const at = start;
+        const last = n === segs.length - 1;
+        start += Math.round((to - from) * fps);
+        return (
+          <Sequence key={n} from={at} durationInFrames={last ? undefined : Math.round((to - from) * fps)}>
+            <Sequence from={-Math.round(from * fps)}>
+              <ShortInner to={to} beats={beats} />
+            </Sequence>
+          </Sequence>
+        );
+      })}
+    </AbsoluteFill>
   );
 };

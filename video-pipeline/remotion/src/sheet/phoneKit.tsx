@@ -16,7 +16,8 @@ export type Line =
   | {k: 'steps'; parts: [number, string, string?][]}
   | {k: 'bar'; at: number; frac: number; c?: string};
 // phones: further screens inside the beat, each from its own time, so the phone can step with the words
-export type Beat = {t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
+// bare: no phone in this beat (a Short's type-only moment)
+export type Beat = {bare?: boolean; t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
 
 const out = (p: number) => (p <= 0 ? 0 : p >= 1 ? 1 : 1 - Math.pow(1 - p, 3));
 const PH = 1000, PW = Math.round((PH * 1206) / 2622), K = PW / 1206;
@@ -164,19 +165,28 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
 };
 
 // The same beat for a Short (1080 x 1920): the type on top, the whole phone under it, both centred. Kept clear of
-// what YouTube draws over a Short: its header, the buttons down the right of the lower half, the title strip.
+// what YouTube draws over a Short: its header, the buttons down the right of the lower half, the title strip (a
+// photo ends above it; the phone's own bottom rows may sit under it). With no phone the type takes the frame.
 export const BeatViewTall: React.FC<{beat: Beat; screen?: Screen; screenT: number; t: number}> = ({beat, screen, screenT, t}) => {
   const total = beat.lines.reduce((a, l) => a + heightOf(l), 0);
-  const k = Math.min(940 / COLW, 520 / total);
-  const S = 1.1;
+  const k = Math.min(940 / COLW, (screen ? 395 : 1000) / total);
+  const S = 0.95; // the phone ends at 84% of the frame, above the title strip
   return (
     <AbsoluteFill style={{background: '#fff'}}>
-      <div style={{position: 'absolute', left: 540 - (COLW * k) / 2, top: 450 - (total * k) / 2, width: COLW, textAlign: 'center', transform: `scale(${k})`, transformOrigin: '0 0'}}>
+      <div style={{position: 'absolute', left: 540 - (COLW * k) / 2, top: (screen ? 385 : 800) - (total * k) / 2, width: COLW, textAlign: 'center', transform: `scale(${k})`, transformOrigin: '0 0'}}>
         {beat.lines.map((l, i) => (
           <LineEl key={i} l={l} t={t} center />
         ))}
       </div>
-      <div style={{position: 'absolute', left: 540 - (PW * S) / 2, top: 730, width: PW, height: PH, transform: `scale(${S})`, transformOrigin: '0 0'}}>{screen ? <Phone s={screen} t={t} bt={screenT} x={0} /> : null}</div>
+      {screen && 'photo' in screen ? (
+        <div style={{position: 'absolute', left: 90, top: 650, width: 900, height: 900, borderRadius: 32, overflow: 'hidden', boxShadow: '0 30px 70px rgba(0,0,0,.22)'}}>
+          <Img src={staticFile(`road/${screen.photo}`)} style={{width: 900, height: 900, objectFit: 'cover', objectPosition: screen.pos ?? '50% 50%', transform: `scale(${(screen.zoom ?? 1) * (1 + (screen.push ? 0.012 * Math.max(0, t - screenT) : 0))})`, transformOrigin: screen.pos ?? '50% 50%'}} />
+        </div>
+      ) : screen ? (
+        <div style={{position: 'absolute', left: 540 - (PW * S) / 2, top: 615, width: PW, height: PH, transform: `scale(${S})`, transformOrigin: '0 0'}}>
+          <Phone s={screen} t={t} bt={screenT} x={0} />
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };

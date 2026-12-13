@@ -5,14 +5,14 @@ import {AMB, Beat, BLU, GRN, Hl, Line, RED, Screen} from './phoneKit';
 // Road to £100K, episode 2, in the "phone on white" look: every beat, in order. Times are the voice's own word
 // times (at() counts occurrences from 1). Highlight boxes are in the screenshot's pixels (1206 x 2622).
 
-const at = finder(words as {w: string; s: number; e: number}[]);
+export const at = finder(words as {w: string; s: number; e: number}[]);
 export const END = 349;
 
-const lab = (t: number, text: string): Line => ({k: 'label', at: t, text});
-const big = (t: number, text: string, c?: string): Line => ({k: 'big', at: t, text, c});
-const mid = (t: number, text: string, c?: string, strike?: number): Line => ({k: 'mid', at: t, text, c, strike});
-const sm = (t: number, text: string, c?: string): Line => ({k: 'small', at: t, text, c});
-const bar = (t: number, frac: number, c?: string): Line => ({k: 'bar', at: t, frac, c});
+export const lab = (t: number, text: string): Line => ({k: 'label', at: t, text});
+export const big = (t: number, text: string, c?: string): Line => ({k: 'big', at: t, text, c});
+export const mid = (t: number, text: string, c?: string, strike?: number): Line => ({k: 'mid', at: t, text, c, strike});
+export const sm = (t: number, text: string, c?: string): Line => ({k: 'small', at: t, text, c});
+export const bar = (t: number, frac: number, c?: string): Line => ({k: 'bar', at: t, frac, c});
 
 const CBG = '#0c1221';
 const noGreen: [number, number, number, number, string] = [30, 925, 560, 64, CBG];
@@ -22,11 +22,11 @@ const DROP: [number, number, number, number] = [790, 1140, 400, 230];
 const noBal: [number, number, number, number, string] = [20, 800, 720, 125, CBG];
 const HIGH: [number, number, number, number] = [520, 1016, 264, 92];
 const noFoot: [number, number, number, number, string] = [0, 2568, 1206, 54, CBG];
-const cr = (hl: Hl[] = []): Screen => ({src: 'c-main.png', covers: [noGreen, noFoot], hl});
+export const cr = (hl: Hl[] = []): Screen => ({src: 'c-main.png', covers: [noGreen, noFoot], hl});
 const coins = (hl: Hl[] = []): Screen => ({src: 'c-assets.png', covers: [[170, 1185, 330, 44, CBG], [170, 1365, 330, 44, CBG], [0, 1440, 1206, 360, CBG]], hl});
 const dec = (hl: Hl[] = []): Screen => ({src: 'c-dec.png', covers: [noBal, noFoot], hl});
-const scrub = (play: number, rate: number, dur?: number): Screen => ({src: 'crypto.mp4', play, rate, dur, then: dur ? 'c-main.png' : undefined, covers: [noGreen, noBal, noFoot]});
-const isa = (hl: Hl[] = []): Screen => ({src: 'i-main.png', hl});
+export const scrub = (play: number, rate: number, dur?: number): Screen => ({src: 'crypto.mp4', play, rate, dur, then: dur ? 'c-main.png' : undefined, covers: [noGreen, noBal, noFoot]});
+export const isa = (hl: Hl[] = []): Screen => ({src: 'i-main.png', hl});
 const list = (hl: Hl[] = []): Screen => ({src: 'i-list.png', covers: [[228, 1250, 362, 48, '#1a1e21'], [0, 200, 1206, 530, '#050c0e']], hl});
 const aiCover: [number, number, number, number, string] = [0, 690, 900, 130, '#000000'];
 const ai = (hl: Hl[] = []): Screen => ({src: 'i-ai.png', covers: [aiCover], hl});
