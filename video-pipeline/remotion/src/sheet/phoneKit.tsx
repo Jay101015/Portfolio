@@ -31,11 +31,11 @@ const sizeOf = (l: Line) => {
 };
 const heightOf = (l: Line) => (l.k === 'bar' ? 86 : sizeOf(l) * (l.k === 'big' ? 1.1 : 1.36));
 
-const LineEl: React.FC<{l: Line; t: number}> = ({l, t}) => {
+const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}) => {
   if (l.k === 'bar') {
     const p = out((t - l.at) / 0.6);
     return (
-      <div style={{height: 86, display: 'flex', alignItems: 'center', opacity: t >= l.at - 0.3 ? 1 : 0}}>
+      <div style={{height: 86, display: 'flex', alignItems: 'center', justifyContent: center ? 'center' : 'flex-start', opacity: t >= l.at - 0.3 ? 1 : 0}}>
         <div style={{width: 900, height: 46, borderRadius: 10, background: '#eceef2', overflow: 'hidden'}}>
           <div style={{width: 900 * l.frac * p, height: 46, borderRadius: 10, background: l.c ?? INK}} />
         </div>
@@ -50,7 +50,7 @@ const LineEl: React.FC<{l: Line; t: number}> = ({l, t}) => {
         {l.parts.map(([at, text, c], i) => {
           const p = out((t - at) / 0.2);
           return (
-            <span key={i} style={{color: c ?? INK, opacity: p, marginRight: size * 0.28, display: 'inline-block', transform: `translateY(${(1 - p) * 14}px)`}}>
+            <span key={i} style={{color: c ?? INK, opacity: p, marginRight: center ? size * 0.14 : size * 0.28, marginLeft: center ? size * 0.14 : 0, display: 'inline-block', transform: `translateY(${(1 - p) * 14}px)`}}>
               {text}
             </span>
           );
@@ -159,6 +159,24 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
           <LineEl key={i} l={l} t={t} />
         ))}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+// The same beat for a Short (1080 x 1920): the type on top, the whole phone under it, both centred. Kept clear of
+// what YouTube draws over a Short: its header, the buttons down the right of the lower half, the title strip.
+export const BeatViewTall: React.FC<{beat: Beat; screen?: Screen; screenT: number; t: number}> = ({beat, screen, screenT, t}) => {
+  const total = beat.lines.reduce((a, l) => a + heightOf(l), 0);
+  const k = Math.min(940 / COLW, 520 / total);
+  const S = 1.1;
+  return (
+    <AbsoluteFill style={{background: '#fff'}}>
+      <div style={{position: 'absolute', left: 540 - (COLW * k) / 2, top: 450 - (total * k) / 2, width: COLW, textAlign: 'center', transform: `scale(${k})`, transformOrigin: '0 0'}}>
+        {beat.lines.map((l, i) => (
+          <LineEl key={i} l={l} t={t} center />
+        ))}
+      </div>
+      <div style={{position: 'absolute', left: 540 - (PW * S) / 2, top: 730, width: PW, height: PH, transform: `scale(${S})`, transformOrigin: '0 0'}}>{screen ? <Phone s={screen} t={t} bt={screenT} x={0} /> : null}</div>
     </AbsoluteFill>
   );
 };

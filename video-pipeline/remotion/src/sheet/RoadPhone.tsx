@@ -1,15 +1,13 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import '../fonts';
-import {BeatView, Screen} from './phoneKit';
+import {BeatView, BeatViewTall, Screen} from './phoneKit';
 import {BEATS} from './roadBeats';
 
 // Road to £100K, episode 2, in the "phone on white" look: his whole phone on one side, clean type on the other.
 // A beat with no phone of its own keeps the last one on screen, so there is always something real in the frame.
-export const RoadPhone: React.FC = () => {
-  const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const t = f / fps;
+// which beat is live at t, and which screen is on the phone (the latest screen change at or before t)
+export const pick = (t: number) => {
   let i = 0;
   for (let n = 0; n < BEATS.length; n++) if (t >= BEATS[n].t) i = n;
   const beat = BEATS[i];
@@ -30,9 +28,35 @@ export const RoadPhone: React.FC = () => {
       break outer;
     }
   }
+  return {i, beat, screen, screenT};
+};
+
+export const RoadPhone: React.FC = () => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  const {i, beat, screen, screenT} = pick(t);
   return (
     <AbsoluteFill style={{background: '#fff'}}>
       <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} prevSide={i > 0 && !BEATS[i - 1].end ? BEATS[i - 1].side ?? 'R' : undefined} />
     </AbsoluteFill>
+  );
+};
+
+// A Short cut from the episode: the seconds from..to of the long video, upright. The picture holds on the last
+// word for the half second the composition runs past it.
+const ShortInner: React.FC<{to: number}> = ({to}) => {
+  const {fps} = useVideoConfig();
+  const t = Math.min(useCurrentFrame() / fps, to - 0.02);
+  const {i, beat, screen, screenT} = pick(t);
+  return <BeatViewTall key={i} beat={beat} screen={screen} screenT={screenT} t={t} />;
+};
+// the inner frame count is the long video's own, so a clip on the phone starts where it does there
+export const RoadPhoneShort: React.FC<{from: number; to: number}> = ({from, to}) => {
+  const {fps} = useVideoConfig();
+  return (
+    <Sequence from={-Math.round(from * fps)}>
+      <ShortInner to={to} />
+    </Sequence>
   );
 };
