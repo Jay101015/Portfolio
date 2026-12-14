@@ -5,7 +5,7 @@
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => [...document.querySelectorAll(sel)];
   const STORE_KEY = 'cue:v1';
-  const APP_VERSION = '3.1.0';
+  const APP_VERSION = '3.2.0';
   const UA = navigator.userAgent;
   // Every browser on an iPhone or iPad is Safari underneath, whatever its name.
   const isWebKit = /AppleWebKit/.test(UA) && !/Chrome|Chromium|Edg\/|Android/.test(UA);
@@ -1332,6 +1332,14 @@ It does to me.`;
     { id: 'am_michael', name: 'Michael', accent: 'US', gender: 'm' },
     { id: 'bf_emma', name: 'Emma', accent: 'UK', gender: 'f' },
     { id: 'bm_george', name: 'George', accent: 'UK', gender: 'm' },
+    // More to choose from by ear. The four above stay the defaults; these are the rest of the model's better voices.
+    { id: 'af_bella', name: 'Bella', accent: 'US', gender: 'f' },
+    { id: 'af_sarah', name: 'Sarah', accent: 'US', gender: 'f' },
+    { id: 'af_nicole', name: 'Nicole (soft)', accent: 'US', gender: 'f' },
+    { id: 'am_fenrir', name: 'Fenrir', accent: 'US', gender: 'm' },
+    { id: 'am_puck', name: 'Puck', accent: 'US', gender: 'm' },
+    { id: 'bf_isabella', name: 'Isabella', accent: 'UK', gender: 'f' },
+    { id: 'bm_fable', name: 'Fable', accent: 'UK', gender: 'm' },
   ];
   const STUDIO_KEY = 'cue:studio';
   const STUDIO_MODEL = 'q8'; // the model file voice-worker.js loads
@@ -1527,13 +1535,45 @@ It does to me.`;
     return loadPromise;
   }
 
-  // A reader line is made and played one sentence-sized piece at a time, so the reader can start speaking after
-  // the first sentence instead of after the whole speech.
+  // A reader line is given to the voice model whole whenever it fits. The model then phrases the speech itself:
+  // it carries the tone from one sentence into the next and chooses its own pauses, which sounds far less stilted
+  // than sentences made one at a time and glued together. Only a long speech is divided, into a few even parts
+  // that each stay well inside what the model can take in one go (about 500 sounds).
+  const PIECE_MAX = 300;
+  const PIECE_GAP_MS = 450; // between the parts of a divided speech: about the pause the model leaves by itself
+  function speechPieces(text) {
+    if (text.length <= PIECE_MAX) return [text];
+    const units = [];
+    (text.match(/[^.!?…]+[.!?…]+["')\]]*|\S[^.!?…]*$/g) || [text]).forEach((s) => {
+      s = s.trim();
+      if (!s) return;
+      if (s.length <= PIECE_MAX) { units.push(s); return; }
+      // One huge sentence: cut at commas, and failing that between words, so nothing is ever cut off by the model.
+      chunkText(s, 180).forEach((p) => {
+        while (p.length > PIECE_MAX) {
+          const at = p.lastIndexOf(' ', PIECE_MAX - 60);
+          const cut = at > 60 ? at : PIECE_MAX - 60;
+          units.push(p.slice(0, cut).trim());
+          p = p.slice(cut).trim();
+        }
+        if (p) units.push(p);
+      });
+    });
+    const total = units.reduce((n, u) => n + u.length + 1, 0);
+    const target = total / Math.ceil(total / PIECE_MAX);
+    const pieces = [];
+    let cur = '';
+    units.forEach((u) => {
+      if (cur && (cur.length + 1 + u.length > PIECE_MAX || cur.length >= target)) { pieces.push(cur); cur = u; } else cur = cur ? cur + ' ' + u : u;
+    });
+    if (cur) pieces.push(cur);
+    return pieces;
+  }
   function lineChunks(line) {
     const r = readerFor(line.character);
     const speed = Math.min(1.5, Math.max(0.6, r.rate));
-    return chunkText(spokenText(line.text), 160, true).filter((text) => /[A-Za-z0-9]/.test(text)).map((text) => ({
-      key: ['k3', r.studioVoice, Math.round(speed * 100), text].join('|'), text, voice: r.studioVoice, speed,
+    return speechPieces(spokenText(line.text)).filter((text) => /[A-Za-z0-9]/.test(text)).map((text) => ({
+      key: ['k4', r.studioVoice, Math.round(speed * 100), text].join('|'), text, voice: r.studioVoice, speed,
     }));
   }
   function studioLinesFrom(from) {
@@ -1553,7 +1593,7 @@ It does to me.`;
   // voice, because a scene partner who answers late is worse than one who sounds plainer.
   const PATIENCE_MS = 2000;
   const pieceMs = (c) => 250 + c.text.length * (studio.msPerChar || 140); // time to make it
-  const speechMs = (c) => { const w = ready.get(c.key); return w ? wavSeconds(w) * 1000 + 140 : c.text.length * 70; }; // time to say it
+  const speechMs = (c) => { const w = ready.get(c.key); return w ? wavSeconds(w) * 1000 + PIECE_GAP_MS : c.text.length * 70; }; // time to say it
 
   // How long the actor would wait in silence if this line were left to the studio voice: 0 when every piece exists,
   // Infinity when the engine isn't running. Pieces made while earlier ones are being spoken cost nothing.
@@ -1780,7 +1820,7 @@ It does to me.`;
         setTurn('reader', `🔊 ${line.character} is speaking`);
         await playWav(wav, signal);
         if (run && run.skipped) return; // Next skips the rest of the speech, not just this sentence
-        if (i < chunks.length - 1) await sleep(140, signal);
+        if (i < chunks.length - 1) await sleep(PIECE_GAP_MS - 160, signal); // each clip already ends with 160 ms of quiet
       } catch (e) {
         if (e && e.name !== 'AbortError') e.rest = chunks.slice(i).map((x) => x.text).join(' ');
         throw e;
@@ -2136,7 +2176,7 @@ It does to me.`;
       req.onsuccess = () => {
         const cur = req.result;
         if (!cur) return;
-        if (!String(cur.key).startsWith('k3|')) cur.delete();
+        if (!String(cur.key).startsWith('k4|')) cur.delete();
         cur.continue();
       };
       return req;
@@ -2641,5 +2681,5 @@ It does to me.`;
   }
 
   init();
-  window.__cue = { pageToBlocks, blocksToScript, parseScript, chunkText, mic, out, studio, engine, events, state, prep, ready }; // for automated tests
+  window.__cue = { pageToBlocks, blocksToScript, parseScript, chunkText, speechPieces, mic, out, studio, engine, events, state, prep, ready }; // for automated tests
 })();
