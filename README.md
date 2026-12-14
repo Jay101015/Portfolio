@@ -12,9 +12,9 @@ lines on cue and listens for the end of yours.
 - **iPhone:** iOS plays a page's sound quietly, from the earpiece or with crackles while that page's microphone is
   open. So on iPhone and iPad the mic is only switched on for your own lines and the reader plays through the
   loudspeaker with the mic off.
-- **Studio voices:** Heart and Michael (US), Emma and George (UK), from the open-source Kokoro-82M model running on
+- **Studio voices:** Heart and Michael (US), Emma and George (UK) by default, with seven more to pick by ear, from the open-source Kokoro-82M model running on
   the device through kokoro-js in a Web Worker. One-time download of about 90 MB from Hugging Face (the 8-bit `q8`
-  model), then offline. Lines are made sentence by sentence in scene order and saved in IndexedDB, so a scene that
+  model), then offline. Each line is given to the model whole (long speeches in a few even parts), so it phrases the speech itself; lines are made in scene order and saved in IndexedDB, so a scene that
   has been prepared once starts instantly afterwards.
 - **Never waiting:** a line the studio voice hasn't finished making is read in the phone's own text-to-speech voice
   instead, so the scene always flows; the next run-through uses the studio voice.
