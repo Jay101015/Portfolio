@@ -30,6 +30,8 @@ one change at a time where possible, so a result can be read.
 | Is £1 Million Enough to Retire in the UK? (retire-1-million-uk) | 13:32 | 2026-11-04 | 797 views, 175 engaged, 2:28 and 18.2% (to 28 Nov); 514 views, 2.6k impressions, 4.0% CTR (4 days, Studio); still climbing | 1:46, 13.1%; 39% at 0:30, then flat ~20% to the end | 99% home feed; 82 engaged of 445 views on day 2 (muted autoplay); ElevenLabs clone of Jeffrey's voice; hourglass + hopeful young man thumbnail; best start of any long video |
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
 | The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 538 views, 169 engaged, 3 comments (day 8); 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
+| 35% Down on Crypto and I Did Nothing (Road to £100K Ep. 2, road-to-100k-ep2, phone on white) | 5:50 | 2026-12-13 | 5 views, 4 likes (day 1) | too early | second personal-series video: like Ep. 1 (23 views in 7 weeks) it was not pushed; 3 Shorts cut, 2 posted 14 Dec |
+| Shorts of 10 Dec (retire-a-millionaire-uk): £35,000 salary? £123 of your pension is free / 10 years late: £329 a month becomes £700 / £329 a month to retire a millionaire | 0:28 / 0:20 / 0:26 | 2026-12-10 | 616 / 532 / 372 (day 4) | 82% / 81% / 72% | 1 subscriber between them; the week's 1,407 Shorts-feed views are these three |
 
 ## Lessons so far
 - Weekly review, 2026-11-02 (Jeffrey's Studio screenshots; vidIQ at 0 credits until 27 Nov, so no retention
@@ -394,6 +396,10 @@ one change at a time where possible, so a result can be read.
 3. Shorts: open on the number ("£250 free from the government") vs a question.
    2026-11-28: by views, the Shorts with a salary or a house in the title lead (£25K salary 908, £250k home 616,
    £83k parents 494); the Nvidia Shorts did 21 and 32. That is topic, not the opening line: STILL OPEN.
+   2026-12-14: the three retirement Shorts of 10 Dec open on a number and a "you" (£35,000 salary 616, 10 years
+   late 532, £329 a month 372) and beat every question-titled or label-titled Short ("Buying a home in London" 8,
+   "What to do with £200" 9, "Work Out Your Retirement Number" 26). A number about the viewer in the title and
+   the first frame: CONFIRMED by views (the opening line itself was never split-tested).
 4. Recordings cleaned in Descript (fillers and long pauses cut, sound left natural) vs not: compare retention in
    the first 60 seconds.
 
@@ -813,3 +819,27 @@ period. Search is small but it is the audience that stays; the feed is large and
   changed first beat; the phone or photo ends at 84% of the height, above the title strip; words.json start times
   run 60 to 80 ms late, so in-points and out-points go on the measured gaps in the sound, with a short fade; an old
   story told over today's account reads as wrong numbers, so it is type alone; three renders at once time out.
+
+## Weekly review, 2026-12-14 (vidIQ, 20 credits; about 44 of 150 left until 27 December)
+
+- No long video is due a retention curve: Ep. 2 is one day old (5 views, 4 likes) and retire-a-millionaire-uk was
+  read at day 8. Live counts for all 30 videos pulled; long videos since 1 Sept by views / engaged / average watched:
+  payday £200-£10,000 882 / 173 / 20%; £1M enough 820 / 187 / 21%; retire a millionaire 545 / 172 / 27%; best stock
+  238 / 52 / 25%; £83,000 parents 223 / 53 / 26%; house 103 / 33 / 11%; Road Ep. 1 23 / 15 / 13%; Nvidia 19 / 18 / 34%.
+- Traffic, 7 to 14 Dec: Shorts feed 1,407 views (489 engaged), other YouTube pages 73, search 17, channel page 2,
+  subscribers 1. No long video was pushed this week; the week is the three Shorts of 10 Dec.
+- What worked: Shorts whose title is a number about the viewer (salary, monthly amount, years late).
+- What did not: the series label. Both "Road to £100K Ep." videos and the news video sit at 5 to 23 views; the
+  videos titled as the viewer's own question with a number sit at 500 to 900. Jeffrey, 14 Dec: "clearly people don't
+  care about my specific exp". The data agrees on the packaging, not on the story: his numbers have never been
+  tested under a viewer-question title.
+- Where viewers left: nothing new to read this week.
+- Niche check (vidIQ outliers, UK personal finance, three months, channels under 100k): ISA millionaires ("7,730",
+  three channels, one with 443 subscribers), tax on savings interest (18x on a 509-subscriber channel), the average
+  pension at an age, monthly "best savings accounts", a contrarian personal take ("Everyone told me to buy the
+  S&P 500. I didn't").
+- Rule it changes (also in COURIER.md): no series name or episode number in a title. The title is the viewer's
+  question or fear with one number; his own figures are the proof inside the video, after the hook.
+- Tests: 3 (Shorts open on a number) CONFIRMED by views. One-sheet look: still OPEN (no second one-sheet video).
+- One change for the next video: pick its topic from the proven list (ISA millionaires, tax on savings, average
+  pension by age) and title it as the viewer's question; retitle the two Road episodes without the series label.

@@ -11,6 +11,10 @@ Read LEARNINGS.md and WRITING.md before building (WRITING.md also before draftin
 after it is published, pull its numbers (live views, the retention curve, traffic sources) and write what
 worked, what did not, and the rule it changes.
 
+Check the title: no series name or episode number (both "Road to £100K Ep." videos sat at 5 to 23 views while
+viewer-question titles with a number reached 500 to 900). The title is the viewer's question or fear with one
+number; Jeffrey's own figures are the proof inside the video.
+
 Look at every drawing too (a frame from each board scene on one sheet): the people in them must match who the
 video is for (one buyer, not a couple, when the script says so).
 
