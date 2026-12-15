@@ -72,6 +72,18 @@ Three hundred a month is the three hundred and sixty-six grand from before. And 
 And if you keep that five hundred going for a bit over thirty-six years, that's the million. Start at twenty-five and you're there at sixty-one.
 
 [text board="2. They filled it" art=off]
+And what if you're not twenty-five. Five hundred a month from thirty-five gets you to about six hundred and ten grand by sixty-five. From forty-five, it's about two hundred and sixty grand. So it's not a million. But it's a quarter of a million pounds you wouldn't have had, and none of it gets taxed.
+
+[text board="2. They filled it" art=off]
+And if five hundred sounds like a lot right now, there's a way round that as well. Start lower, and put it up a bit every year.
+
+[text board="2. They filled it" art=off]
+Say you start on three hundred a month, and you raise it by five percent a year, basically every time you get a pay rise. After thirty-six years that's about one point one million. And you started on three hundred.
+
+[text board="2. They filled it" art=off]
+That's the one I actually like. You never see the extra money, so you never miss it.
+
+[text board="2. They filled it" art=off]
 So you don't need twenty grand a year. You need a normal amount and a lot longer. Which brings me to the one that actually decides it.
 
 [text board="3. They left it alone" art=off]
@@ -87,6 +99,12 @@ So the real answer is kind of boring. They've been doing it for thirty-odd years
 And this is the bit that makes people quit. On five hundred a month, the first hundred grand takes about eleven years. It feels like nothing's happening. The last hundred grand, from nine hundred to a million, takes about seventeen months.
 
 [text board="3. They left it alone" art=off]
+And leaving it alone sounds easy until you see it in pounds. Say you've got four hundred grand in there, and the market drops thirty percent, which it has done before. That's a hundred and twenty grand off the screen in a few months.
+
+[text board="3. They left it alone" art=off]
+On five hundred a month, that's twenty years of paying in. Gone. And the people in that seven thousand watched exactly that happen, more than once, and they didn't touch it.
+
+[text board="3. They left it alone" art=off]
 And this is the one I got wrong. Just after Covid I turned about three grand into eleven grand in crypto. Then I watched it fall all the way to four and a half, and I sold. Out of pure emotion.
 
 [text board="3. They left it alone" art=off]
@@ -94,6 +112,30 @@ And with an ISA, selling up and taking the money out can cost you twice. With mo
 
 [text board="3. They left it alone" art=off]
 And inside an ISA there's no tax on any of it. Not while it grows, and not when you take it out. On six hundred grand, you really would notice that.
+
+[text board="What quietly ruins it" art=off]
+Now there are two things that quietly ruin this, and neither of them is a crash.
+
+[text board="What quietly ruins it" art=off]
+The first one is fees. Same five hundred a month, same thirty-six years. If you're paying one percent a year more in fees, you don't end up with a million. You end up with about seven hundred and eighty-four grand. That's over two hundred grand gone, for a number most people never look at.
+
+[text board="What quietly ruins it" art=off]
+So log in and find two numbers. What the platform charges you, and what the fund charges you. A cheap tracker should be a small fraction of one percent.
+
+[text board="What quietly ruins it" art=off]
+The second one catches a lot of people. You open a stocks and shares ISA, you pay the money in, and you think you're done. But paying in isn't investing. If you don't actually pick a fund, the money just sits there as cash, and people go years without noticing.
+
+[text board="What quietly ruins it" art=off]
+So check yours is actually in something. It takes about two minutes.
+
+[text board="What a million pays you" art=off]
+And here's what it's all for, because a million is just a number until you know what it pays.
+
+[text board="What a million pays you" art=off]
+The rule of thumb is you can take out about four percent a year, and the pot should roughly last. On a million, that's forty grand a year. And out of an ISA, that's forty grand with no tax on it. To take home forty grand from a job, you'd need a salary of about fifty-one grand.
+
+[text board="What a million pays you" art=off]
+And you don't need the full million for it to matter. The six hundred and ten grand, from five hundred a month over thirty years, is about twenty-four grand a year. Tax free, on top of whatever else you've got coming in.
 
 [text board="Mine" art=off]
 Right, mine. Because I said I'd show you. If I keep going the way I am, I'd cross a million at about sixty-three. And right now it looks nothing like that.
