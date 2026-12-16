@@ -49,7 +49,7 @@ const sizeOf = (l: Line) => {
 };
 const ROWH = 132;
 const heightOf = (l: Line) =>
-  l.k === 'bar' ? 86 : l.k === 'rows' ? ROWH * l.rows.length + 10 : l.k === 'line' ? 250 : l.k === 'path' ? 430 : l.k === 'tiles' ? Math.ceil(l.n / l.cols) * 40 + 20 : sizeOf(l) * (l.k === 'big' || l.k === 'count' ? 1.1 : 1.36);
+  l.k === 'bar' ? 86 : l.k === 'rows' ? ROWH * l.rows.length + 10 : l.k === 'line' ? 250 : l.k === 'path' ? 460 : l.k === 'tiles' ? Math.ceil(l.n / l.cols) * 40 + 20 : sizeOf(l) * (l.k === 'big' || l.k === 'count' ? 1.1 : 1.36);
 
 const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}) => {
   if (l.k === 'bar') {
@@ -90,17 +90,18 @@ const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}
     );
   }
   if (l.k === 'path') {
-    const W = 980, H = 330, y = (v: number) => 70 + H - (v / l.max) * H;
+    const W = 980, H = 330, y = (v: number) => 100 + H - (v / l.max) * H;
     return (
-      <div style={{height: 430, width: W, margin: center ? '0 auto' : undefined, position: 'relative'}}>
-        <div style={{position: 'absolute', left: 0, top: 70 + H, width: W, height: 4, background: '#e3e6ec'}} />
-        <svg width={W} height={430} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
+      <div style={{height: 460, width: W, margin: center ? '0 auto' : undefined, position: 'relative'}}>
+        <div style={{position: 'absolute', left: 0, top: 100 + H, width: W, height: 4, background: '#e3e6ec'}} />
+        <svg width={W} height={460} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
           {l.pts.slice(1).map((b, i) => {
             const a = l.pts[i];
-            const q = out((t - a.at) / Math.max(0.2, b.at - a.at));
-            if (t < a.at) return null;
+            const from = Math.max(a.at, b.at - 1.2);
+            const q = out((t - from) / Math.max(0.2, b.at - from));
+            if (t < from) return null;
             const x1 = a.x * W, y1 = y(a.v), x2 = x1 + (b.x * W - x1) * q, y2 = y1 + (y(b.v) - y1) * q;
-            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={b.v < a.v ? RED : GRN} strokeWidth={12} strokeLinecap="round" />;
+            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={b.v < a.v ? RED : GRN} strokeWidth={15} strokeLinecap="round" />;
           })}
         </svg>
         {l.pts.map((pt, i) => {
@@ -108,7 +109,7 @@ const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}
           const c = pt.c ?? INK;
           return (
             <div key={i} style={{position: 'absolute', left: pt.x * W - 150, top: y(pt.v) - 86, width: 300, textAlign: 'center', opacity: p}}>
-              <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 54, lineHeight: '62px', color: c, whiteSpace: 'nowrap', transform: `scale(${1.3 - 0.3 * p})`}}>{pt.label}</div>
+              <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 62, lineHeight: '62px', color: c, whiteSpace: 'nowrap', position: 'relative', left: i === 0 ? -120 : 0, top: i === 0 ? 68 : 0, transform: `scale(${1.3 - 0.3 * p})`}}>{pt.label}</div>
               <div style={{width: 28, height: 28, borderRadius: 14, background: c, margin: '10px auto 0', border: '5px solid #fff', boxSizing: 'border-box'}} />
               {pt.tag ? <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 40, color: '#fff', background: c, borderRadius: 10, padding: '0 16px', display: 'inline-block', marginTop: 8}}>{pt.tag}</div> : null}
             </div>

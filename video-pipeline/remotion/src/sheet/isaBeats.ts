@@ -19,7 +19,7 @@ const Q: Strip['s'] = ['?', '?', '?'];
 
 export const ISA_BEATS: Beat[] = [
   // ---- the sum that does not add up ----
-  {t: 0, bare: true, lines: [lab(-1, 'The most anyone could ever have paid into an ISA'), big(-1, '£306,000'), sm(at('since the day') - 0.1, 'since the day they were invented, in 1999')]},
+  {t: 0, bare: true, lines: [lab(-1, 'The most anyone could ever have paid into an ISA'), big(-1, '£306,000'), sm(2.0, '7,730 people have more than £1m in one')]},
   {t: at('and seven thousand seven hundred'), bare: true, lines: [big(0, '7,730 people'), mid(at('have got more than') - 0.1, 'have more than £1,000,000 in one', GRN)]},
   {
     t: at('so where did'),
@@ -56,7 +56,7 @@ export const ISA_BEATS: Beat[] = [
     bare: true,
     lines: [
       lab(0, 'The rule of thumb'),
-      {k: 'steps', parts: [[at('the rule of thumb') + 0.2, '£1m'], [at('four percent') - 0.1, '× 4%'], [at('forty grand') - 0.1, '= £40k a year', GRN]]},
+      {k: 'steps', cap: 150, parts: [[at('the rule of thumb') + 0.2, '£1m'], [at('four percent') - 0.1, '× 4%'], [at('forty grand') - 0.1, '= £40k a year', GRN]]},
       mid(at('no tax on it') - 0.2, 'No tax on it.'),
       mid(at('none'), 'None.'),
     ],
@@ -157,7 +157,7 @@ export const ISA_BEATS: Beat[] = [
     t: at("and here's the bit"),
     bare: true,
     strip: strip(Q),
-    lines: [lab(0, 'The bit that got me'), mid(at('most people are'), 'Most people are person A'), bar(at('nearly two thirds') - 0.1, 0.64), sm(at('nearly two thirds') + 0.2, 'Nearly 2 in 3 ISAs paid into last year were cash')],
+    lines: [lab(0, 'The bit that got me'), mid(at('most people are'), 'Most people are person A'), bar(at('nearly two thirds') - 0.1, 0.64), sm(at('nearly two thirds') + 0.2, 'Nearly 2 in 3 ISAs paid into were cash (latest figures)')],
   },
   {
     t: at('and i get it'),
@@ -279,10 +279,7 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at('just after covid'),
     bare: true,
-    strip: strip(['tick', 'tick', 'name']),
-    lines: [
-      lab(0, 'Me, just after Covid, in crypto'),
-      {
+    lines: [lab(0, 'Me, just after Covid, in crypto'), {
         k: 'path',
         max: 11000,
         pts: [
@@ -293,16 +290,29 @@ export const ISA_BEATS: Beat[] = [
           {at: at('six', 6), x: 0.71, v: 6000, label: '6', c: RED},
           {at: at('at four and a half'), x: 0.9, v: 4500, label: '£4.5k', c: RED, tag: 'SOLD'},
         ],
-      },
-      mid(at('and i felt like'), 'I felt like a genius.'),
-      mid(at('out of pure emotion'), 'Out of pure emotion.', RED),
-    ],
+      }, mid(at('and i felt like'), 'I felt like a genius.'), sm(at('i was planning'), 'planning what I’d do with it')],
+  },
+  {
+    t: at('and then it started falling'),
+    bare: true,
+    lines: [lab(0, 'Me, just after Covid, in crypto'), {
+        k: 'path',
+        max: 11000,
+        pts: [
+          {at: at('about three grand') - 0.1, x: 0.05, v: 3000, label: '£3k'},
+          {at: at('eleven grand') - 0.1, x: 0.3, v: 11000, label: '£11k', c: GRN},
+          {at: at('ten', 3), x: 0.45, v: 10000, label: '10', c: RED},
+          {at: at('eight', 2), x: 0.58, v: 8000, label: '8', c: RED},
+          {at: at('six', 6), x: 0.71, v: 6000, label: '6', c: RED},
+          {at: at('at four and a half'), x: 0.9, v: 4500, label: '£4.5k', c: RED, tag: 'SOLD'},
+        ],
+      }, mid(0, 'Then it started falling', RED), sm(at('out of pure emotion'), 'and I sold, out of pure emotion')],
   },
   {t: at('i watched six and a half'), bare: true, strip: strip(['tick', 'tick', 'name']), lines: [lab(0, 'What it cost me'), big(at('six and a half grand', 2) - 0.1, '−£6,500', RED), sm(at('made it permanent') - 0.3, 'and then I made it permanent')]},
   {
     t: at('and the people in that'),
     bare: true,
-    strip: strip(['tick', 'tick', 'name']),
+    strip: strip(['tick', 'tick', 'name'], ['tick', 'tick', 'tick'], [0, 0, at("and they didn't touch")]),
     lines: [
       lab(0, 'What the 7,730 sat through'),
       {
@@ -321,7 +331,7 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at("that's the actual secret"),
     bare: true,
-    strip: strip(['tick', 'tick', 'name'], ['tick', 'tick', 'tick'], [0, 0, at("they've been doing nothing")]),
+    strip: strip(['tick', 'tick', 'tick']),
     lines: [
       lab(0, 'The actual secret is boring'),
       {
@@ -340,7 +350,7 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at("and there's a reason"),
     bare: true,
-    strip: strip(['tick', 'tick', 'name']),
+    strip: strip(['tick', 'tick', 'tick']),
     lines: [
       lab(0, 'Why it’s so hard at the start  (£500 a month)'),
       mid(at('the first hundred grand') - 0.1, 'First £100k: about 11 years'),
@@ -352,7 +362,7 @@ export const ISA_BEATS: Beat[] = [
   },
   {t: at('so most of the money'), bare: true, strip: strip(['tick', 'tick', 'tick']), lines: [mid(at('so most of the money'), 'Most of the money turns up at the end'), mid(at('and most people sell'), 'Most people sell before then', RED)]},
   // ---- the thing nobody checks ----
-  {t: at("now there's one more way"), bare: true, lines: [lab(0, 'One more way to lose £200,000'), sm(at("and you wouldn't even") , 'and you wouldn’t even feel it'), big(at("it's fees"), 'Fees')]},
+  {t: at("now there's one more way"), bare: true, lines: [mid(0.1, 'One more way to lose £200,000'), sm(at("and you wouldn't even") , 'and you wouldn’t even feel it'), big(at("it's fees"), 'Fees')]},
   {
     t: at('same five hundred a month'),
     bare: true,
@@ -377,7 +387,7 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at("and while you're in there"),
     bare: true,
-    lines: [lab(0, 'And check one other thing'), mid(at('pay the money in') - 0.1, 'Paying in is not investing'), sm(at('never actually pick') - 0.1, 'No fund picked? It just sits there as cash.'), mid(at("they think they're"), 'They think they’re B. They’re A.')],
+    lines: [lab(0, 'And check one other thing'), mid(at('some people open') + 0.3, '✓  Open a stocks and shares ISA'), mid(at('pay the money in') - 0.1, '✓  Pay the money in'), mid(at('never actually pick') - 0.1, '—  Never pick a fund'), sm(at('so it just sits'), 'So it just sits there as cash'), mid(at("they think they're"), 'They think they’re B. They’re A.')],
   },
   // ---- mine ----
   {t: at('right mine'), side: 'L', phone: mine(), lines: [big(0, 'Mine'), sm(at("it's a bit embarrassing"), 'a bit embarrassing, after all that')]},
@@ -387,7 +397,7 @@ export const ISA_BEATS: Beat[] = [
     phone: mine([{at: at("i've put about three grand") + 0.3, box: INVESTED}, {at: at("it's worth less") , box: VALUE}, {at: at('a hundred and eighty pounds down') - 0.1, box: RESULT, c: RED}]),
     lines: [lab(0, 'My stocks and shares ISA'), mid(at("i've put about three grand") + 0.3, 'About £3,000 paid in'), mid(at("it's worth less"), 'Worth less than that today'), mid(at('a hundred and eighty pounds down') - 0.1, 'About £180 down', RED)],
   },
-  {t: at("it's an s and p"), side: 'L', phone: funds([{at: at("it's an s and p") + 0.2, box: [60, 1150, 1090, 180]}, {at: at('a basket of ai') - 0.1, box: [60, 1355, 1090, 180]}]), lines: [lab(0, 'What’s in it'), mid(at("it's an s and p") + 0.2, 'An S&P 500 fund'), mid(at('a basket of ai') - 0.1, 'A basket of AI stocks')]},
+  {t: at("it's an s and p"), side: 'L', phone: mine([{at: at("it's an s and p") + 0.2, box: VALUE}]), lines: [lab(0, 'What’s in it'), mid(at("it's an s and p") + 0.2, 'An S&P 500 fund'), mid(at('a basket of ai') - 0.1, 'A basket of AI stocks')]},
   {
     t: at("so i'm doing a video"),
     side: 'L',
@@ -398,7 +408,7 @@ export const ISA_BEATS: Beat[] = [
     t: at("i'm twenty-seven"),
     side: 'L',
     phone: mine([{at: at("when i'm paying in") , box: INVESTED}]),
-    lines: [lab(0, 'I’m 27'), mid(at("when i'm paying in") + 0.2, '£500 a month, when I pay in'), mid(at('a grand a month') - 0.1, '£1,000 a month → the house first'), sm(at("that money's in cash"), 'in cash, on purpose: I need it in a few years')],
+    lines: [lab(0, 'I’m 27'), mid(at("when i'm paying in") + 0.2, '£500 a month, when I pay in'), mid(at('a grand a month') - 0.1, '£1,000 a month → the house first'), sm(at("that money's in cash"), 'in cash, on purpose'), sm(at('i need it in the next'), 'I need it in the next few years'), sm(at('anywhere near') - 0.2, 'nowhere near the market')],
   },
   {
     t: at('but i ran my own'),
@@ -426,12 +436,12 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at("so why haven't you"),
     bare: true,
-    lines: [lab(0, 'So why haven’t you?'), mid(at('you started late'), 'Started late'), mid(at('sat in cash') - 0.2, 'Sat in cash'), mid(at('fill it') - 0.4, 'Can’t fill it'), sm(at("i can't fill mine"), 'I can’t fill mine either')],
+    lines: [big(0, 'So why haven’t you?'), sm(at('honestly', 2) , 'Probably the same as me'), mid(at('you started late'), 'Started late'), mid(at('sat in cash') - 0.2, 'Sat in cash'), mid(at('fill it') - 0.4, 'Can’t fill it'), sm(at("i can't fill mine"), 'I can’t fill mine either')],
   },
   {
     t: at('but the cash one'),
     bare: true,
-    lines: [lab(0, 'Tonight'), mid(at('open your banking app'), 'Open your banking app'), mid(at('which kind of isa', 2) - 0.1, 'Check which ISA you’ve got', GRN), sm(at("if it's cash"), 'Cash, and you won’t need it for 5+ years?'), sm(at('have a look at') , 'Have a look at a stocks and shares one.')],
+    lines: [big(0.1, 'Tonight'), mid(at('open your banking app'), 'Open your banking app'), mid(at('which kind of isa', 2) - 0.1, 'Check which ISA you’ve got', GRN), sm(at("if it's cash"), 'Cash, and you won’t need it for 5+ years?'), sm(at('have a look at') , 'Have a look at a stocks and shares one.')],
   },
   {t: at('and if you want the cheapest'), end: true, lines: [], outro: {title: 'The cheapest way to a million', sub: 'I did that one already', tiles: ['', 'Watch next'], inside: ['Subscribe', 'The Cheapest Way to Retire a Millionaire in the UK']}},
 ];

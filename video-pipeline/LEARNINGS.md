@@ -843,3 +843,20 @@ period. Search is small but it is the audience that stays; the feed is large and
 - Tests: 3 (Shorts open on a number) CONFIRMED by views. One-sheet look: still OPEN (no second one-sheet video).
 - One change for the next video: pick its topic from the proven list (ISA millionaires, tax on savings, average
   pension by age) and title it as the viewer's question; retitle the two Road episodes without the series label.
+
+## isa-millionaires: "7,730 People in the UK Did This. Why Haven't You?" (built 16 Dec 2026)
+- First video chosen for the click, not the series: Jeffrey said episode 2 showed people don't care about his own
+  numbers alone, so the title is the viewer's question and his crypto sale is the story in the middle.
+- Script went through three passes with him: "too short" (6.5 to 9 minutes), then "follow good retention": puzzle
+  hook, a two-person race, his own mistake as the centre. Voice made by the pipeline (471 s, raw take -27 LUFS,
+  normalised to -16 at the mux).
+- Phone on white, with new line kinds in phoneKit: bars with a gap, a counting figure, a timeline, a grid of payment
+  squares, a drawn price line, and a three-slot strip across the top.
+- A full-length render timed out; rendering in parts of 1,650 frames with retries works.
+- Review: editor 5.5, animator 6.5, retention 6.5, director 6.5 (round 1);
+  Review: editor 7.5, animator 7.5, retention 7, director 7.5 (round 2). Round two's must-fixes (crypto chart twice
+  the size with its own two beats, the title's number on screen by 2 s, "So why haven't you?" as a headline, the
+  house lines split, card wording) were applied afterwards and checked on stills, not reviewed a third time.
+- For the next recording: one teaser not three, the sourcing shorter, "twenty years in, four hundred grand" does not
+  match £500 a month (about £260k), a comment ask at the end, a screen recording of the app with the recording dot off.
+- Not verified at source (gov.uk cannot be fetched here): 7,730, 5,070 and the 64% cash share.
