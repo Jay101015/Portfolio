@@ -1,126 +1,127 @@
 Read the plain text. Bold lines are section names, not spoken. [BRACKETS] are your own figures to confirm.
 
 
-**7,730 ISA millionaires**
+**The maths doesn't add up**
 
-Seven thousand, seven hundred and thirty people in the UK have got more than a million pounds in an ISA. A million pounds the taxman can't touch.
+The most money anyone could have paid into an ISA, since the day they were invented, is about three hundred and six grand. And seven thousand, seven hundred and thirty people in the UK have got more than a million pounds in one.
 
-And they didn't do anything clever. They invested it instead of saving it, they filled it, and they left it alone. And you can do two of those on a normal wage.
+So where did the other seven hundred grand come from? Because nobody earned it. And it's not in mine, and it's probably not in yours.
 
-So I'll show you what two hundred or five hundred pounds a month turns into, and then my own ISA, which, I'll be up front, is nowhere near.
+So I went and worked out what those people actually did. It's three things. Two of them you can do on a normal wage. And the third one is the exact thing I got wrong, and it cost me six and a half grand.
 
-
-**Who they are**
-
-So here's the bit that got me. ISAs only started in nineteen ninety-nine. If you'd put in the absolute maximum, every single year since then, you'd have paid in about three hundred and six grand. So where did the other seven hundred grand come from? Nobody earned it. It grew.
-
-And that's HMRC's own number. The money app Plum asked for it under freedom of information. Seven thousand, seven hundred and thirty, counted in April twenty twenty-four. The year before, it was five thousand and seventy. So it went up by half in a single year.
-
-And the average one isn't scraping a million. It's about one point three five million.
-
-So how did they do it. Three things, and the third one is the one I got badly wrong.
+And at the end I'll show you my own ISA. Which, I'll be up front, is losing money right now.
 
 
-**1. They invested it**
+**What a million pays**
 
-The first one is the big one. They didn't save it. They invested it.
+So first, why would you even care. A million's just a number.
 
-And most people do save it. In the last year we've got numbers for, nearly two thirds of the ISAs people paid into were cash. So basically a savings account, with no tax on the interest.
+The rule of thumb is you can take out about four percent a year, and the pot should roughly last. On a million, that's forty grand a year. And out of an ISA there's no tax on it. None. To take home forty grand from a job, you'd need a salary of about fifty-one grand.
 
-And I get it. Cash feels safe. The number never goes down.
+So that's what these people have got. A fifty-one grand salary, for doing nothing, that the taxman can't touch.
 
-But look what that does over thirty years. Say you put in three hundred pounds a month. That's a hundred and eight grand of your own money. In cash, at about three percent, you end up with roughly a hundred and seventy-five grand.
+And the number's real, I checked it. It's HMRC's own count, from April twenty twenty-four. The money app Plum got it out of them with a freedom of information request. The year before, it was five thousand and seventy. So it went up by half in one year.
 
-Invested, at about seven percent, which is roughly what a global tracker has done over the long run, it's about three hundred and sixty-six grand. Same money. Same thirty years. More than double. And seven percent isn't a promise, some years are horrible. I'm not a financial advisor and this isn't advice. Investments can go down as well as up, and you can get back less than you put in.
-
-So nobody saved their way to a million in a cash ISA. It didn't happen. Every one of those seven thousand is an investor.
+Right. The three things.
 
 
-**2. They filled it**
+**1. Two people, same money**
 
-Second thing. They filled it. Right now you can put twenty grand a year into an ISA. That's one thousand, six hundred and sixty-six pounds a month.
+For the first one, I want you to picture two people. Same age, same job, same wage. And they both put three hundred pounds a month into an ISA, for thirty years.
 
-And you're probably thinking, well, that's the catch then. I can't do that. Neither can I.
+So they've each put in a hundred and eight grand of their own money. The only difference is which kind of ISA. One of them picked a cash ISA, which is basically a savings account. The other one picked a stocks and shares ISA and put it in a boring tracker fund.
 
-So this is the one most of us can't copy. But I worked out what happens if you don't.
+Now have a guess. How far apart do you think they end up? Get a number in your head.
 
-Two hundred pounds a month, for thirty years. You put in seventy-two grand. You end up with about two hundred and forty-four grand.
+The one in cash, at about three percent, ends up with roughly a hundred and seventy-five grand. Which sounds alright.
 
-Three hundred a month is the three hundred and sixty-six grand from before. And five hundred a month is about six hundred and ten grand.
+The one who invested, at about seven percent, which is roughly what a global tracker has done over the long run, ends up with about three hundred and sixty-six grand.
 
-And if you keep that five hundred going for a bit over thirty-six years, that's the million. Start at twenty-five and you're there at sixty-one.
+That's a hundred and ninety grand apart. Same wage, same three hundred pounds, same thirty years. One of them just ticked a different box at the start.
 
-And what if you're not twenty-five. Five hundred a month from thirty-five gets you to about six hundred and ten grand by sixty-five. From forty-five, it's about two hundred and sixty grand. So it's not a million. But it's a quarter of a million pounds you wouldn't have had, and none of it gets taxed.
+And here's the bit that got me. Most people are the first person. In the last year we've got numbers for, nearly two thirds of the ISAs people paid into were cash.
 
-And if five hundred sounds like a lot right now, there's a way round that as well. Start lower, and put it up a bit every year.
+And I get it. Cash feels safe, the number never goes down. And seven percent isn't a promise, some years are horrible. I'm not a financial advisor, this isn't advice, and you can get back less than you put in.
 
-Say you start on three hundred a month, and you raise it by five percent a year, basically every time you get a pay rise. After thirty-six years that's about one point one million. And you started on three hundred.
-
-That's the one I actually like. You never see the extra money, so you never miss it.
-
-So you don't need twenty grand a year. You need a normal amount and a lot longer. Which brings me to the one that actually decides it.
+But not one of those seven thousand people got there in cash. Every single one of them is an investor. So that's the first thing. Tell me in the comments which of the two you are, cash or stocks and shares, because I think most people don't actually know.
 
 
-**3. They left it alone**
+**2. The one you can't copy**
 
-Third thing. They left it alone. For decades.
+Second thing. And this is where you're going to want to turn the video off. They filled it.
 
-Go back to that maths from the start. To turn three hundred and six grand into a million since ninety-nine, you'd have needed about ten percent a year, every year. Most people didn't get that. So a lot of these people started even earlier, in the older accounts from the eighties that got rolled into ISAs later on.
+You can put twenty grand a year into an ISA. That's one thousand, six hundred and sixty-six pounds a month. And a lot of these people did that, year after year.
 
-So the real answer is kind of boring. They've been doing it for thirty-odd years. Through the dot-com crash, through two thousand and eight, through Covid. And they didn't sell.
+And you're thinking, well, there it is. That's the catch. They're rich. I can't do that. And neither can I, to be fair.
 
-And this is the bit that makes people quit. On five hundred a month, the first hundred grand takes about eleven years. It feels like nothing's happening. The last hundred grand, from nine hundred to a million, takes about seventeen months.
+But I worked out what happens on a normal amount, and it surprised me. Five hundred pounds a month, for thirty years, is about six hundred and ten grand. And if you keep it going for a bit over thirty-six years, that's the million. Start at twenty-five and you're there at sixty-one.
 
-And leaving it alone sounds easy until you see it in pounds. Say you've got four hundred grand in there, and the market drops thirty percent, which it has done before. That's a hundred and twenty grand off the screen in a few months.
+And if five hundred's too much right now, this is the one I actually like. Start on three hundred a month, and put it up by five percent a year, basically every time you get a pay rise. After thirty-six years, that's about one point one million. And you started on three hundred.
 
-On five hundred a month, that's twenty years of paying in. Gone. And the people in that seven thousand watched exactly that happen, more than once, and they didn't touch it.
+You never see the extra money, so you never miss it.
 
-And this is the one I got wrong. Just after Covid I turned about three grand into eleven grand in crypto. Then I watched it fall all the way to four and a half, and I sold. Out of pure emotion.
+And if you're not twenty-five, it still works, the number's just different. Five hundred a month from thirty-five is about six hundred and ten grand by sixty-five. From forty-five, it's about two hundred and sixty grand. That's not a million. It's still a quarter of a million pounds you wouldn't have had.
 
-And with an ISA, selling up and taking the money out can cost you twice. With most of them, once it's out, you can't just put it back on top of your limit. That space is gone.
-
-And inside an ISA there's no tax on any of it. Not while it grows, and not when you take it out. On six hundred grand, you really would notice that.
+So you don't need to be rich. You need a normal amount, and a really long time. And that's the problem. Because the long time is where I messed it up.
 
 
-**What quietly ruins it**
+**3. The one I got wrong**
 
-Now there are two things that quietly ruin this, and neither of them is a crash.
+Third thing. They left it alone.
 
-The first one is fees. Same five hundred a month, same thirty-six years. If you're paying one percent a year more in fees, you don't end up with a million. You end up with about seven hundred and eighty-four grand. That's over two hundred grand gone, for a number most people never look at.
+And that sounds like the easy one, right? Do nothing. So let me show you what doing nothing actually feels like.
 
-So log in and find two numbers. What the platform charges you, and what the fund charges you. A cheap tracker should be a small fraction of one percent.
+Say you're twenty years in. You've got four hundred grand in there. And the market drops thirty percent, which it's done before. You open the app, and a hundred and twenty grand has gone.
 
-The second one catches a lot of people. You open a stocks and shares ISA, you pay the money in, and you think you're done. But paying in isn't investing. If you don't actually pick a fund, the money just sits there as cash, and people go years without noticing.
+On five hundred a month, that's twenty years of paying in. Every payment you ever made. Gone, in a few months. And every headline is telling you it's about to get worse.
 
-So check yours is actually in something. It takes about two minutes.
+Would you leave it? Honestly?
+
+Because I didn't. Just after Covid I put about three grand into crypto, and it went to eleven grand. And I felt like a genius. I was planning what I'd do with it.
+
+And then it started falling. Ten. Eight. Six. And I sat there every day watching it, and at four and a half, I sold. Out of pure emotion. I watched six and a half grand disappear and then I made it permanent.
+
+And the people in that seven thousand had the dot-com crash, two thousand and eight, and Covid. They watched way bigger numbers than mine fall off the screen, more than once. And they didn't touch it.
+
+That's the actual secret, and it's kind of annoying, because it's boring. A lot of them started back in the eighties, in the older accounts that got rolled into ISAs later. They've been doing nothing for thirty-odd years.
+
+And there's a reason it's so hard at the start. On five hundred a month, the first hundred grand takes about eleven years. Eleven years, and it feels like nothing's happening. The last hundred grand, from nine hundred to a million, takes about seventeen months.
+
+So most of the money turns up at the end. And most people sell before they get there.
 
 
-**What a million pays you**
+**The thing nobody checks**
 
-And here's what it's all for, because a million is just a number until you know what it pays.
+Now there's one more way to lose a couple of hundred grand, and you wouldn't even feel it.
 
-The rule of thumb is you can take out about four percent a year, and the pot should roughly last. On a million, that's forty grand a year. And out of an ISA, that's forty grand with no tax on it. To take home forty grand from a job, you'd need a salary of about fifty-one grand.
+It's fees. Same five hundred a month, same thirty-six years. If you're paying one percent a year more in fees, you don't end up with a million. You end up with about seven hundred and eighty-four grand.
 
-And you don't need the full million for it to matter. The six hundred and ten grand, from five hundred a month over thirty years, is about twenty-four grand a year. Tax free, on top of whatever else you've got coming in.
+That's over two hundred grand, gone, for a number most people have never looked at. So log in and find what the platform charges and what the fund charges. A cheap tracker should be a small fraction of one percent.
+
+And while you're in there, check one other thing. Some people open a stocks and shares ISA, pay the money in, and never actually pick a fund. So it just sits there as cash. They think they're the second person from earlier, and they're the first one.
 
 
 **Mine**
 
-Right, mine. Because I said I'd show you. If I keep going the way I am, I'd cross a million at about sixty-three. And right now it looks nothing like that.
+Right, mine. Because I said I'd show you, and it's a bit embarrassing after all that.
 
-I've put [about three grand] into my stocks and shares ISA. And today it's worth a bit less than that. It's [about a hundred and eighty pounds] down. It's an S&P five hundred fund and a basket of AI stocks.
+I've put [about three grand] into my stocks and shares ISA. And today it's worth less than I put in. It's [about a hundred and eighty pounds] down. It's an S&P five hundred fund and a basket of AI stocks.
 
-I'm twenty-seven. When I'm paying in, it's [five hundred] a month. And I'll be honest, some months it's nothing, because a grand a month goes into savings for a house first. And that money's in cash, on purpose. I need it in the next few years, so I don't want it in the market.
+So I'm doing a video about ISA millionaires, and mine's gone backwards.
 
-But the sixty-three only works if I keep the five hundred going, and the market does roughly what it's done before.
+I'm twenty-seven. When I'm paying in, it's [five hundred] a month. And some months it's nothing, because a grand a month goes into savings for a house first. That money's in cash, on purpose. I need it in the next few years, so I don't want it anywhere near the market.
 
-And I've got to be honest about that number too. With prices going up about two percent a year, a million by then buys what roughly half a million buys today. Which is still a lot. It's just not a yacht.
+But I ran my own numbers. If I keep the five hundred going, and the market does roughly what it's done before, I'd cross a million at about sixty-three.
+
+And I've got to be honest about that as well. With prices going up about two percent a year, a million by then buys what roughly half a million buys today. Which is still a lot. It's just not a yacht.
+
+And the hundred and eighty pounds down? I haven't touched it. That's the only one of the three I'm actually getting right this time.
 
 
 **Why haven't you**
 
-So why haven't you. Honestly, it's probably the same reasons as me. You started late, or it's sitting in cash, or you can't fill it. I can't fill mine either. But the cash, and starting now, you can sort this week.
+So why haven't you done it. Honestly, it's probably the same as me. You started late, or it's sat in cash, or you can't fill it.
 
-So if you do one thing after this, open your banking app and check which kind of ISA you've actually got. If it's cash, and it's money you won't need for five years or more, have a look at a stocks and shares one. And then set up a monthly amount, even if it's small, and leave it.
+I can't fill mine either. But the cash one you can sort tonight. Open your banking app and look at which kind of ISA you've actually got. If it's cash, and it's money you won't need for five years or more, have a look at a stocks and shares one.
 
-Tell me in the comments which one you've got, cash or stocks and shares, and how long you've had it. And if you want the cheapest way to actually get to a million, I did that one already, it's on screen now.
+And if you want the cheapest way to actually get to a million, I did that one already. It's on screen now.
