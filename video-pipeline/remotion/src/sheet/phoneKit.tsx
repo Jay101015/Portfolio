@@ -17,6 +17,8 @@ export type Line =
   | {k: 'bar'; at: number; frac: number; c?: string}
   // rows: a small bar chart, one labelled bar per row, each growing from its own time with its figure counting up
   | {k: 'rows'; rows: {at: number; label: string; value: number; frac: number; c?: string; fmt?: 'k' | 'gbp' | 'm'; note?: string; grow?: number; plus?: boolean; gap?: {frac: number; at: number; text: string}}[]}
+  // path: a price line drawn point by point, each point landing on its word (v is the value, x is 0 to 1 across)
+  | {k: 'path'; max: number; pts: {at: number; x: number; v: number; label: string; c?: string; tag?: string}[]}
   // tiles: a grid of small squares (one per monthly payment) that empties from a given time
   | {k: 'tiles'; at: number; n: number; cols: number; wipe: number; dur: number}
   // count: one big figure that runs from one value to another (a pot growing, or falling)
@@ -30,7 +32,7 @@ export const money = (v: number, fmt: 'k' | 'gbp' | 'm' = 'gbp') =>
 export type Slot = '?' | 'name' | 'tick';
 // strip: the three things across the top of the frame; to/at change a slot inside the beat
 export type Strip = {s: Slot[]; to?: Slot[]; at?: number[]; tag?: {i: number; text: string; at: number}};
-export type Outro = {title: string; sub: string; tiles: [string, string]};
+export type Outro = {title: string; sub: string; tiles: [string, string]; inside?: [string, string]};
 export type Beat = {strip?: Strip; outro?: Outro; bare?: boolean; t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
 
 const out = (p: number) => (p <= 0 ? 0 : p >= 1 ? 1 : 1 - Math.pow(1 - p, 3));
@@ -47,7 +49,7 @@ const sizeOf = (l: Line) => {
 };
 const ROWH = 132;
 const heightOf = (l: Line) =>
-  l.k === 'bar' ? 86 : l.k === 'rows' ? ROWH * l.rows.length + 10 : l.k === 'line' ? 250 : l.k === 'tiles' ? Math.ceil(l.n / l.cols) * 40 + 20 : sizeOf(l) * (l.k === 'big' || l.k === 'count' ? 1.1 : 1.36);
+  l.k === 'bar' ? 86 : l.k === 'rows' ? ROWH * l.rows.length + 10 : l.k === 'line' ? 250 : l.k === 'path' ? 430 : l.k === 'tiles' ? Math.ceil(l.n / l.cols) * 40 + 20 : sizeOf(l) * (l.k === 'big' || l.k === 'count' ? 1.1 : 1.36);
 
 const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}) => {
   if (l.k === 'bar') {
@@ -81,6 +83,34 @@ const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}
                 ) : null}
                 <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 62, color: r.c ?? INK, marginLeft: 20, letterSpacing: '-0.02em', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums'}}>{money(r.value * p, r.fmt)}{r.plus ? '+' : ''}</div>
               </div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+  if (l.k === 'path') {
+    const W = 980, H = 330, y = (v: number) => 70 + H - (v / l.max) * H;
+    return (
+      <div style={{height: 430, width: W, margin: center ? '0 auto' : undefined, position: 'relative'}}>
+        <div style={{position: 'absolute', left: 0, top: 70 + H, width: W, height: 4, background: '#e3e6ec'}} />
+        <svg width={W} height={430} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
+          {l.pts.slice(1).map((b, i) => {
+            const a = l.pts[i];
+            const q = out((t - a.at) / Math.max(0.2, b.at - a.at));
+            if (t < a.at) return null;
+            const x1 = a.x * W, y1 = y(a.v), x2 = x1 + (b.x * W - x1) * q, y2 = y1 + (y(b.v) - y1) * q;
+            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={b.v < a.v ? RED : GRN} strokeWidth={12} strokeLinecap="round" />;
+          })}
+        </svg>
+        {l.pts.map((pt, i) => {
+          const p = out((t - pt.at) / 0.2);
+          const c = pt.c ?? INK;
+          return (
+            <div key={i} style={{position: 'absolute', left: pt.x * W - 150, top: y(pt.v) - 86, width: 300, textAlign: 'center', opacity: p}}>
+              <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 54, lineHeight: '62px', color: c, whiteSpace: 'nowrap', transform: `scale(${1.3 - 0.3 * p})`}}>{pt.label}</div>
+              <div style={{width: 28, height: 28, borderRadius: 14, background: c, margin: '10px auto 0', border: '5px solid #fff', boxSizing: 'border-box'}} />
+              {pt.tag ? <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 40, color: '#fff', background: c, borderRadius: 10, padding: '0 16px', display: 'inline-block', marginTop: 8}}>{pt.tag}</div> : null}
             </div>
           );
         })}
@@ -201,20 +231,20 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
   if (beat.end) {
     const e = t - beat.t;
     const p1 = out((e - 0.5) / 0.4), p2 = out((e - 0.9) / 0.4), pr = out((e - 0.2) / 1.6);
-    const tile = (p: number, label: string, pulse: number): React.ReactNode => (
+    const tile = (p: number, label: string, pulse: number, inside?: string): React.ReactNode => (
       <div style={{width: 700, opacity: p, transform: `translateY(${(1 - p) * 18}px)`}}>
-        <div style={{width: 700, height: 394, borderRadius: 24, border: `8px solid ${pulse > 0 ? INK : '#aab1bd'}`, boxSizing: 'border-box', background: '#eef0f4', transform: `scale(${1 + 0.03 * pulse})`}} />
+        <div style={{width: 700, height: 394, borderRadius: 24, border: `8px solid ${pulse > 0 ? INK : '#aab1bd'}`, boxSizing: 'border-box', background: '#eef0f4', transform: `scale(${1 + 0.03 * pulse})`, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: 40, fontFamily: 'Inter', fontWeight: 800, fontSize: 56, lineHeight: 1.15, color: INK, letterSpacing: '-0.02em'}}>{inside ?? ''}</div>
         <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: INK, marginTop: 18, textAlign: 'center'}}>{label}</div>
       </div>
     );
-    const pulse = Math.max(0, 1 - Math.abs(e - 6.2) / 0.5);
+    const pulse = Math.max(0, 1 - Math.abs(e - (beat.outro ? 4.2 : 6.2)) / 0.5);
     return (
       <AbsoluteFill style={{background: '#fff', alignItems: 'center'}}>
         <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: beat.outro ? 110 : 50, letterSpacing: '-0.02em'}}>{beat.outro?.title ?? 'See you in the next one'}</div>
         <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 1.2) / 0.4)}}>{beat.outro?.sub ?? 'Episode 3: getting the investing going again'}</div>
         <div style={{display: 'flex', gap: 100, marginTop: beat.outro ? 60 : 36}}>
-          {tile(p1, beat.outro?.tiles[0] ?? 'Start with episode 1', 0)}
-          {tile(p2, beat.outro?.tiles[1] ?? 'Watch next', pulse)}
+          {tile(p1, beat.outro?.tiles[0] ?? 'Start with episode 1', 0, beat.outro?.inside?.[0])}
+          {tile(p2, beat.outro?.tiles[1] ?? 'Watch next', pulse, beat.outro?.inside?.[1])}
         </div>
         <div style={{position: 'absolute', left: 260, top: 900, width: 1400, display: beat.outro ? 'none' : 'block'}}>
           <div style={{width: 1400, height: 30, borderRadius: 8, background: '#eceef2'}}>
@@ -236,19 +266,20 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
   const colX = side === 'R' ? 200 : 770;
   const total = beat.lines.reduce((a, l) => a + heightOf(l), 0);
   const st = beat.strip && !screen ? beat.strip : undefined;
-  const k = Math.min(screen ? 1 : 1.5, (screen ? 940 : st ? 760 : 900) / total);
+  const k = Math.min(screen ? 1 : 1.5, (screen ? 940 : st ? 740 : 900) / total);
   const NAMES = ['They invested it', 'They filled it', 'They left it alone'];
   return (
     <AbsoluteFill style={{background: '#fff'}}>
       {screen ? <Phone s={screen} t={t} bt={screenT} x={phoneX} /> : null}
       {st ? (
-        <div style={{position: 'absolute', left: 210, top: 44, width: 1500, display: 'flex', gap: 30}}>
+        <div style={{position: 'absolute', left: 160, top: 40, width: 1600, display: 'flex', gap: 30}}>
           {st.s.map((s0, i) => {
             const sw = st.to && st.at && t >= st.at[i] ? out((t - st.at[i]) / 0.25) : 0;
             const sl = sw > 0 ? st.to![i] : s0;
             const tick = sl === 'tick';
+            const live = sl === '?' && st.s.concat(st.to && st.at ? st.to.filter((_, n) => t >= st.at![n] && false) : []).indexOf('?') === i;
             return (
-              <div key={i} style={{flex: 1, height: 96, borderRadius: 18, boxSizing: 'border-box', border: `4px solid ${tick ? GRN : sl === 'name' ? INK : '#c9ced8'}`, background: tick ? '#e8f6ee' : '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: tick ? GRN : sl === 'name' ? INK : '#9aa1ad', transform: `scale(${1 + 0.08 * Math.max(0, 1 - Math.abs(sw - 0.5) * 2) * (sw > 0 && sw < 1 ? 1 : 0)})`, position: 'relative'}}>
+              <div key={i} style={{flex: 1, height: 112, borderRadius: 20, boxSizing: 'border-box', border: `${live ? 6 : 4}px solid ${tick ? GRN : sl === 'name' || live ? INK : '#c9ced8'}`, background: tick ? '#e8f6ee' : '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Inter', fontWeight: 700, fontSize: 52, color: tick ? GRN : sl === 'name' || live ? INK : '#9aa1ad', transform: `scale(${1 + 0.08 * Math.max(0, 1 - Math.abs(sw - 0.5) * 2) * (sw > 0 && sw < 1 ? 1 : 0)})`, position: 'relative'}}>
                 {sl === '?' ? `${i + 1}.  ?` : `${tick ? '✓ ' : `${i + 1}. `}${NAMES[i]}`}
                 {st.tag && st.tag.i === i && t >= st.tag.at ? <div style={{position: 'absolute', right: -10, top: -22, padding: '2px 16px', borderRadius: 12, background: RED, color: '#fff', fontSize: 32, fontWeight: 800, opacity: out((t - st.tag.at) / 0.2)}}>{st.tag.text}</div> : null}
               </div>
@@ -256,7 +287,7 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
           })}
         </div>
       ) : null}
-      <div style={{position: 'absolute', left: screen ? colX : 960 - (COLW * k) / 2, top: (st ? 600 : 540) - (total * k) / 2, width: COLW, textAlign: screen ? 'left' : 'center', transform: `scale(${k})`, transformOrigin: '0 0', opacity: prevSide && prevSide !== side ? out((t - beat.t - 0.3) / 0.15) : 1}}>
+      <div style={{position: 'absolute', left: screen ? colX : 960 - (COLW * k) / 2, top: (st ? 610 : 540) - (total * k) / 2, width: COLW, textAlign: screen ? 'left' : 'center', transform: `scale(${k})`, transformOrigin: '0 0', opacity: screen && prevSide && prevSide !== side ? out((t - beat.t - 0.3) / 0.15) : 1}}>
         {beat.lines.map((l, i) => (
           <LineEl key={i} l={l} t={t} center={!screen} />
         ))}
