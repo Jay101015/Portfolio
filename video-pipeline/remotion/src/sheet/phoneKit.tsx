@@ -14,10 +14,24 @@ export type Screen =
 export type Line =
   | {k: 'label' | 'big' | 'mid' | 'small'; at: number; text: string; c?: string; strike?: number; pop?: number}
   | {k: 'steps'; parts: [number, string, string?][]; cap?: number}
-  | {k: 'bar'; at: number; frac: number; c?: string};
+  | {k: 'bar'; at: number; frac: number; c?: string}
+  // rows: a small bar chart, one labelled bar per row, each growing from its own time with its figure counting up
+  | {k: 'rows'; rows: {at: number; label: string; value: number; frac: number; c?: string; fmt?: 'k' | 'gbp' | 'm'; note?: string; grow?: number; plus?: boolean; gap?: {frac: number; at: number; text: string}}[]}
+  // tiles: a grid of small squares (one per monthly payment) that empties from a given time
+  | {k: 'tiles'; at: number; n: number; cols: number; wipe: number; dur: number}
+  // count: one big figure that runs from one value to another (a pot growing, or falling)
+  | {k: 'count'; at: number; from: number; to: number; run: number; dur: number; c?: string; c2?: string; fmt?: 'k' | 'gbp' | 'm'}
+  // line: a time line with marks that land on their words
+  | {k: 'line'; at: number; marks: {at: number; x: number; top: string; bottom?: string; c?: string}[]; fill?: {at: number; dur: number; c?: string}};
 // phones: further screens inside the beat, each from its own time, so the phone can step with the words
 // bare: no phone in this beat (a Short's type-only moment)
-export type Beat = {bare?: boolean; t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
+export const money = (v: number, fmt: 'k' | 'gbp' | 'm' = 'gbp') =>
+  fmt === 'm' ? `£${(v / 1e6).toFixed(v >= 1e6 ? 2 : 2).replace(/\.?0+$/, '')}m` : fmt === 'k' ? `£${Math.round(v / 1000)}k` : `£${Math.round(v).toLocaleString('en-GB')}`;
+export type Slot = '?' | 'name' | 'tick';
+// strip: the three things across the top of the frame; to/at change a slot inside the beat
+export type Strip = {s: Slot[]; to?: Slot[]; at?: number[]; tag?: {i: number; text: string; at: number}};
+export type Outro = {title: string; sub: string; tiles: [string, string]};
+export type Beat = {strip?: Strip; outro?: Outro; bare?: boolean; t: number; side?: 'L' | 'R'; phone?: Screen; phones?: [number, Screen][]; lines: Line[]; end?: boolean};
 
 const out = (p: number) => (p <= 0 ? 0 : p >= 1 ? 1 : 1 - Math.pow(1 - p, 3));
 const PH = 1000, PW = Math.round((PH * 1206) / 2622), K = PW / 1206;
@@ -28,9 +42,12 @@ const sizeOf = (l: Line) => {
   if (l.k === 'mid') return Math.min(92, COLW / (0.56 * l.text.length));
   if (l.k === 'steps') return Math.min(l.cap ?? 92, COLW / (0.56 * l.parts.map((p) => p[1]).join('  ').length));
   if (l.k === 'big') return Math.min(250, COLW / (0.6 * l.text.length));
+  if (l.k === 'count') return Math.min(250, COLW / (0.6 * money(Math.max(l.from, l.to), l.fmt).length));
   return 0;
 };
-const heightOf = (l: Line) => (l.k === 'bar' ? 86 : sizeOf(l) * (l.k === 'big' ? 1.1 : 1.36));
+const ROWH = 132;
+const heightOf = (l: Line) =>
+  l.k === 'bar' ? 86 : l.k === 'rows' ? ROWH * l.rows.length + 10 : l.k === 'line' ? 250 : l.k === 'tiles' ? Math.ceil(l.n / l.cols) * 40 + 20 : sizeOf(l) * (l.k === 'big' || l.k === 'count' ? 1.1 : 1.36);
 
 const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}) => {
   if (l.k === 'bar') {
@@ -41,6 +58,73 @@ const LineEl: React.FC<{l: Line; t: number; center?: boolean}> = ({l, t, center}
           <div style={{width: 900 * l.frac * p, height: 46, borderRadius: 10, background: l.c ?? INK}} />
         </div>
       </div>
+    );
+  }
+  if (l.k === 'rows') {
+    return (
+      <div style={{height: heightOf(l), paddingTop: 6, width: center ? 1000 : undefined, margin: center ? '0 auto' : undefined, textAlign: 'left', boxSizing: 'border-box'}}>
+        {l.rows.map((r, i) => {
+          const p = out((t - r.at) / (r.grow ?? 0.9));
+          const on = t >= r.at - 0.05;
+          return (
+            <div key={i} style={{height: ROWH, opacity: on ? 1 : 0}}>
+              <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 40, lineHeight: '50px', color: DIM, whiteSpace: 'nowrap'}}>
+                {r.label}
+                {r.note ? <span style={{color: r.c ?? INK, fontWeight: 700, marginLeft: 18, opacity: out((t - r.at - (r.grow ?? 0.9)) / 0.3)}}>{r.note}</span> : null}
+              </div>
+              <div style={{display: 'flex', alignItems: 'center', height: 66}}>
+                <div style={{width: Math.max(6, 700 * r.frac * p), height: 54, borderRadius: 10, background: r.c ?? INK}} />
+                {r.gap ? (
+                  <div style={{width: 700 * r.gap.frac, height: 54, marginLeft: 6, borderRadius: 10, boxSizing: 'border-box', border: `5px dashed ${AMB}`, background: `repeating-linear-gradient(135deg, #fff3d6 0 14px, #ffe2a3 14px 28px)`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Inter', fontWeight: 800, fontSize: 40, color: '#8a5a00', transform: `scale(${1 + 0.06 * Math.max(0, 1 - Math.abs(t - r.gap.at - 0.3) / 0.45)})`}}>
+                    {r.gap.text}
+                  </div>
+                ) : null}
+                <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 62, color: r.c ?? INK, marginLeft: 20, letterSpacing: '-0.02em', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums'}}>{money(r.value * p, r.fmt)}{r.plus ? '+' : ''}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+  if (l.k === 'tiles') {
+    const rows = Math.ceil(l.n / l.cols);
+    return (
+      <div style={{height: rows * 40 + 20, width: l.cols * 40, margin: center ? '0 auto' : undefined, display: 'flex', flexWrap: 'wrap', alignContent: 'flex-start', opacity: out((t - l.at) / 0.3)}}>
+        {Array.from({length: l.n}).map((_, i) => {
+          const gone = t >= l.wipe + ((l.n - 1 - i) / l.n) * l.dur;
+          return <div key={i} style={{width: 32, height: 32, margin: 4, borderRadius: 6, background: gone ? '#fbe3e3' : GRN, border: gone ? `2px solid ${RED}` : 'none', boxSizing: 'border-box'}} />;
+        })}
+      </div>
+    );
+  }
+  if (l.k === 'line') {
+    const W = 980;
+    const f = l.fill ? out((t - l.fill.at) / l.fill.dur) : 0;
+    return (
+      <div style={{height: 250, width: W, margin: center ? '0 auto' : undefined, position: 'relative', opacity: out((t - l.at) / 0.3)}}>
+        <div style={{position: 'absolute', left: 0, top: 120, width: W, height: 10, borderRadius: 5, background: '#e3e6ec'}} />
+        {l.fill ? <div style={{position: 'absolute', left: 0, top: 120, width: W * f, height: 10, borderRadius: 5, background: l.fill.c ?? GRN}} /> : null}
+        {l.marks.map((m, i) => {
+          const p = out((t - m.at) / 0.25);
+          return (
+            <div key={i} style={{position: 'absolute', left: W * m.x - 150, top: 0, width: 300, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 12}px)`}}>
+              <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 50, lineHeight: '100px', color: m.c ?? INK, whiteSpace: 'nowrap'}}>{m.top}</div>
+              <div style={{width: 30, height: 30, borderRadius: 15, background: m.c ?? INK, margin: '10px auto 0', border: '5px solid #fff', boxSizing: 'border-box'}} />
+              <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 36, lineHeight: '70px', color: DIM, whiteSpace: 'nowrap'}}>{m.bottom ?? ''}</div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+  if (l.k === 'count') {
+    const size = sizeOf(l);
+    const q = out((t - l.run) / l.dur);
+    const v = l.from + (l.to - l.from) * q;
+    const p = out((t - l.at) / 0.22);
+    return (
+      <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: size, lineHeight: `${size * 1.1}px`, height: size * 1.1, whiteSpace: 'nowrap', letterSpacing: '-0.035em', color: q > 0.02 ? l.c2 ?? l.c ?? INK : l.c ?? INK, opacity: p, fontVariantNumeric: 'tabular-nums'}}>{money(v, l.fmt)}</div>
     );
   }
   const size = sizeOf(l);
@@ -126,13 +210,13 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
     const pulse = Math.max(0, 1 - Math.abs(e - 6.2) / 0.5);
     return (
       <AbsoluteFill style={{background: '#fff', alignItems: 'center'}}>
-        <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: 50, letterSpacing: '-0.02em'}}>See you in the next one</div>
-        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 1.2) / 0.4)}}>Episode 3: getting the investing going again</div>
-        <div style={{display: 'flex', gap: 100, marginTop: 36}}>
-          {tile(p1, 'Start with episode 1', 0)}
-          {tile(p2, 'Watch next', pulse)}
+        <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, color: INK, marginTop: beat.outro ? 110 : 50, letterSpacing: '-0.02em'}}>{beat.outro?.title ?? 'See you in the next one'}</div>
+        <div style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 46, color: DIM, marginTop: 6, opacity: out((e - 1.2) / 0.4)}}>{beat.outro?.sub ?? 'Episode 3: getting the investing going again'}</div>
+        <div style={{display: 'flex', gap: 100, marginTop: beat.outro ? 60 : 36}}>
+          {tile(p1, beat.outro?.tiles[0] ?? 'Start with episode 1', 0)}
+          {tile(p2, beat.outro?.tiles[1] ?? 'Watch next', pulse)}
         </div>
-        <div style={{position: 'absolute', left: 260, top: 900, width: 1400}}>
+        <div style={{position: 'absolute', left: 260, top: 900, width: 1400, display: beat.outro ? 'none' : 'block'}}>
           <div style={{width: 1400, height: 30, borderRadius: 8, background: '#eceef2'}}>
             <div style={{width: 1400 * 0.196 * pr, height: 30, borderRadius: 8, background: GRN}} />
           </div>
@@ -151,13 +235,30 @@ export const BeatView: React.FC<{beat: Beat; screen?: Screen; screenT: number; t
   const phoneX = xOf(prevSide ?? side) + (xOf(side) - xOf(prevSide ?? side)) * out((t - beat.t) / 0.4);
   const colX = side === 'R' ? 200 : 770;
   const total = beat.lines.reduce((a, l) => a + heightOf(l), 0);
-  const k = Math.min(1, 940 / total);
+  const st = beat.strip && !screen ? beat.strip : undefined;
+  const k = Math.min(screen ? 1 : 1.5, (screen ? 940 : st ? 760 : 900) / total);
+  const NAMES = ['They invested it', 'They filled it', 'They left it alone'];
   return (
     <AbsoluteFill style={{background: '#fff'}}>
       {screen ? <Phone s={screen} t={t} bt={screenT} x={phoneX} /> : null}
-      <div style={{position: 'absolute', left: colX, top: 540 - (total * k) / 2, width: COLW, transform: `scale(${k})`, transformOrigin: '0 0', opacity: prevSide && prevSide !== side ? out((t - beat.t - 0.3) / 0.15) : 1}}>
+      {st ? (
+        <div style={{position: 'absolute', left: 210, top: 44, width: 1500, display: 'flex', gap: 30}}>
+          {st.s.map((s0, i) => {
+            const sw = st.to && st.at && t >= st.at[i] ? out((t - st.at[i]) / 0.25) : 0;
+            const sl = sw > 0 ? st.to![i] : s0;
+            const tick = sl === 'tick';
+            return (
+              <div key={i} style={{flex: 1, height: 96, borderRadius: 18, boxSizing: 'border-box', border: `4px solid ${tick ? GRN : sl === 'name' ? INK : '#c9ced8'}`, background: tick ? '#e8f6ee' : '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Inter', fontWeight: 700, fontSize: 44, color: tick ? GRN : sl === 'name' ? INK : '#9aa1ad', transform: `scale(${1 + 0.08 * Math.max(0, 1 - Math.abs(sw - 0.5) * 2) * (sw > 0 && sw < 1 ? 1 : 0)})`, position: 'relative'}}>
+                {sl === '?' ? `${i + 1}.  ?` : `${tick ? '✓ ' : `${i + 1}. `}${NAMES[i]}`}
+                {st.tag && st.tag.i === i && t >= st.tag.at ? <div style={{position: 'absolute', right: -10, top: -22, padding: '2px 16px', borderRadius: 12, background: RED, color: '#fff', fontSize: 32, fontWeight: 800, opacity: out((t - st.tag.at) / 0.2)}}>{st.tag.text}</div> : null}
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
+      <div style={{position: 'absolute', left: screen ? colX : 960 - (COLW * k) / 2, top: (st ? 600 : 540) - (total * k) / 2, width: COLW, textAlign: screen ? 'left' : 'center', transform: `scale(${k})`, transformOrigin: '0 0', opacity: prevSide && prevSide !== side ? out((t - beat.t - 0.3) / 0.15) : 1}}>
         {beat.lines.map((l, i) => (
-          <LineEl key={i} l={l} t={t} />
+          <LineEl key={i} l={l} t={t} center={!screen} />
         ))}
       </div>
     </AbsoluteFill>

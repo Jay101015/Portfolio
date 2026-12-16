@@ -105,11 +105,11 @@ And while you're in there, check one other thing. Some people open a stocks and 
 
 Right, mine. Because I said I'd show you, and it's a bit embarrassing after all that.
 
-I've put [about three grand] into my stocks and shares ISA. And today it's worth less than I put in. It's [about a hundred and eighty pounds] down. It's an S&P five hundred fund and a basket of AI stocks.
+I've put about three grand into my stocks and shares ISA. And today it's worth less than I put in. It's about a hundred and eighty pounds down. It's an S&P five hundred fund and a basket of AI stocks.
 
 So I'm doing a video about ISA millionaires, and mine's gone backwards.
 
-I'm twenty-seven. When I'm paying in, it's [five hundred] a month. And some months it's nothing, because a grand a month goes into savings for a house first. That money's in cash, on purpose. I need it in the next few years, so I don't want it anywhere near the market.
+I'm twenty-seven. When I'm paying in, it's five hundred a month. And some months it's nothing, because a grand a month goes into savings for a house first. That money's in cash, on purpose. I need it in the next few years, so I don't want it anywhere near the market.
 
 But I ran my own numbers. If I keep the five hundred going, and the market does roughly what it's done before, I'd cross a million at about sixty-three.
 

@@ -4,6 +4,7 @@ import '../fonts';
 import {Beat, BeatView, BeatViewTall, Screen} from './phoneKit';
 import {BEATS as ALL} from './roadBeats';
 import {SHORTS} from './roadShorts';
+import {ISA_BEATS} from './isaBeats';
 
 // Road to £100K, episode 2, in the "phone on white" look: his whole phone on one side, clean type on the other.
 // A beat with no phone of its own keeps the last one on screen, so there is always something real in the frame.
@@ -72,6 +73,19 @@ export const RoadPhoneShort: React.FC<{short: string}> = ({short}) => {
           </Sequence>
         );
       })}
+    </AbsoluteFill>
+  );
+};
+
+// "7,730 People in the UK Did This": the same look, type and charts first, his ISA on the phone twice.
+export const IsaPhone: React.FC = () => {
+  const {fps} = useVideoConfig();
+  const t = useCurrentFrame() / fps;
+  const {i, beat, screen, screenT} = pick(t, ISA_BEATS);
+  const prev = i > 0 ? ISA_BEATS[i - 1] : undefined;
+  return (
+    <AbsoluteFill style={{background: '#fff'}}>
+      <BeatView key={i} beat={beat} screen={screen} screenT={screenT} t={t} prevSide={prev && !prev.bare && !prev.end ? prev.side ?? 'R' : undefined} />
     </AbsoluteFill>
   );
 };

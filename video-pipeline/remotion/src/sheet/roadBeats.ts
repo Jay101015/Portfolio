@@ -27,7 +27,7 @@ const coins = (hl: Hl[] = []): Screen => ({src: 'c-assets.png', covers: [[170, 1
 const dec = (hl: Hl[] = []): Screen => ({src: 'c-dec.png', covers: [noBal, noFoot], hl});
 export const scrub = (play: number, rate: number, dur?: number): Screen => ({src: 'crypto.mp4', play, rate, dur, then: dur ? 'c-main.png' : undefined, covers: [noGreen, noBal, noFoot]});
 export const isa = (hl: Hl[] = []): Screen => ({src: 'i-main.png', hl});
-const list = (hl: Hl[] = []): Screen => ({src: 'i-list.png', covers: [[228, 1250, 362, 48, '#1a1e21'], [0, 200, 1206, 530, '#050c0e']], hl});
+export const list = (hl: Hl[] = []): Screen => ({src: 'i-list.png', covers: [[228, 1250, 362, 48, '#1a1e21'], [0, 200, 1206, 530, '#050c0e']], hl});
 const aiCover: [number, number, number, number, string] = [0, 690, 900, 130, '#000000'];
 const ai = (hl: Hl[] = []): Screen => ({src: 'i-ai.png', covers: [aiCover], hl});
 const spCover: [number, number, number, number, string] = [0, 520, 1000, 280, '#000000'];
