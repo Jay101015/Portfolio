@@ -10,6 +10,7 @@ voice: natural
 loudness: -16
 timing: exact
 tts.model: eleven_v4
+tts.say: ISAs=eye-sahs; ISA=eye-sah
 sfx: off
 slug: isa-millionaires
 topic: The UK's 7,730 ISA millionaires: the three things they did, the one a normal earner can't copy and what to do instead, what £200, £300 and £500 a month become, and Jeffrey's own ISA; in Jeffrey's own way of talking (docs/voice.md)
