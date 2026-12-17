@@ -860,3 +860,12 @@ period. Search is small but it is the audience that stays; the feed is large and
 - For the next recording: one teaser not three, the sourcing shorter, "twenty years in, four hundred grand" does not
   match £500 a month (about £260k), a comment ask at the end, a screen recording of the app with the recording dot off.
 - Not verified at source (gov.uk cannot be fetched here): 7,730, 5,070 and the 64% cash share.
+- Shorts (17 Dec 2026): six upright cuts of exactly 8 s (Jeffrey: "they all need to be 8s"), each its own full-page
+  chart (`remotion/src/sheet/IsaShort.tsx`, cuts in `isaShorts.json`): race, fees, first £100k, salary, crypto,
+  £500 a month. Review: editor 7.5/7/7/7/5.5/6, animator 7/7/7/6/5/6, retention 6/7/4/6.5/5/7,
+  director 6/6/5/5/6/5 (round 1, in that order). All four said the same three things: the charts were slivers, the
+  bottom third was blank, nothing moved for 3 s. Rebuilt after the review and not re-scored.
+  Lessons: at 8 s a Short is one chart that fills the page and starts moving by 0.3 s, not the long video's type
+  stack shrunk; the voice's word times run up to 0.3 s late, so every cut goes on the pauses measured in the sound
+  (two reviewers thought a last word was clipped from the word times alone; the levels showed it was not); level
+  the speech to -16 before padding with silence, or the file measures quiet.

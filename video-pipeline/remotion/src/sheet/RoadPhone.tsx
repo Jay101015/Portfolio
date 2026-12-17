@@ -5,7 +5,6 @@ import {Beat, BeatView, BeatViewTall, Screen} from './phoneKit';
 import {BEATS as ALL} from './roadBeats';
 import {SHORTS} from './roadShorts';
 import {ISA_BEATS} from './isaBeats';
-import {ISA_SHORTS} from './isaShorts';
 
 // Road to £100K, episode 2, in the "phone on white" look: his whole phone on one side, clean type on the other.
 // A beat with no phone of its own keeps the last one on screen, so there is always something real in the frame.
@@ -91,10 +90,3 @@ export const IsaPhone: React.FC = () => {
   );
 };
 
-// An 8-second Short from the ISA video: one upright page on its own clock (isaShorts.ts).
-export const IsaShort: React.FC<{short: string}> = ({short}) => {
-  const {fps} = useVideoConfig();
-  const t = useCurrentFrame() / fps;
-  const {i, beat, screen, screenT} = pick(t, ISA_SHORTS[short]);
-  return <BeatViewTall key={i} beat={beat} screen={screen} screenT={screenT} t={t} />;
-};

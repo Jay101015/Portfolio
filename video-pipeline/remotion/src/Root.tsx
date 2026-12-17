@@ -12,9 +12,10 @@ import {Road} from './sheet/Road';
 import {RoadSample} from './sheet/RoadSample';
 import {RoadReal} from './sheet/RoadReal';
 import {RoadMarked} from './sheet/RoadMarked';
-import {IsaPhone, IsaShort, RoadPhone, RoadPhoneShort} from './sheet/RoadPhone';
+import {IsaPhone, RoadPhone, RoadPhoneShort} from './sheet/RoadPhone';
 import {ISA_END} from './sheet/isaBeats';
 import {SHORT_SECONDS} from './sheet/isaShorts';
+import {IsaShort} from './sheet/IsaShort';
 import {shortSeconds} from './sheet/roadShorts';
 import type {Storyboard} from './types';
 
