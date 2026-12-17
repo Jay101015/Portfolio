@@ -6,7 +6,7 @@ import {bar, big, lab, mid, sm} from './roadBeats';
 // "7,730 People in the UK Did This. Why Haven't You?" in the phone-on-white look. Type and charts carry the body;
 // his own ISA is on the phone in the hook and in "Mine". Times are the voice's own word times.
 export const at = finder(words as {w: string; s: number; e: number}[]);
-export const ISA_END = 484;
+export const ISA_END = 485;
 
 const INVESTED: [number, number, number, number] = [30, 712, 680, 104];
 const VALUE: [number, number, number, number] = [26, 410, 660, 150];
@@ -47,7 +47,7 @@ export const ISA_BEATS: Beat[] = [
     t: at('and at the end'),
     side: 'R',
     phone: mine([{at: at('losing money') - 0.1, box: RESULT, c: RED}]),
-    lines: [lab(0, 'At the end'), mid(at('my own isa') - 0.1, 'My own ISA'), mid(at('losing money') - 0.1, 'Losing money right now', RED)],
+    lines: [lab(0, 'At the end'), mid(at('my own eye-sah') - 0.1, 'My own ISA'), mid(at('losing money') - 0.1, 'Losing money right now', RED)],
   },
   // ---- what a million pays ----
   {t: at('so first why'), bare: true, lines: [lab(0, 'Why would you even care?'), big(0, '£1,000,000'), sm(at('just a number') - 0.1, 'is just a number')]},
@@ -441,7 +441,7 @@ export const ISA_BEATS: Beat[] = [
   {
     t: at('but the cash one'),
     bare: true,
-    lines: [big(0.1, 'Tonight'), mid(at('open your banking app'), 'Open your banking app'), mid(at('which kind of isa', 2) - 0.1, 'Check which ISA you’ve got', GRN), sm(at("if it's cash"), 'Cash, and you won’t need it for 5+ years?'), sm(at('have a look at') , 'Have a look at a stocks and shares one.')],
+    lines: [big(0.1, 'Tonight'), mid(at('open your banking app'), 'Open your banking app'), mid(at('which kind of eye-sah', 2) - 0.1, 'Check which ISA you’ve got', GRN), sm(at("if it's cash"), 'Cash, and you won’t need it for 5+ years?'), sm(at('have a look at') , 'Have a look at a stocks and shares one.')],
   },
   {t: at('and if you want the cheapest'), end: true, lines: [], outro: {title: 'The cheapest way to a million', sub: 'I did that one already', tiles: ['', 'Watch next'], inside: ['Subscribe', 'The Cheapest Way to Retire a Millionaire in the UK']}},
 ];
