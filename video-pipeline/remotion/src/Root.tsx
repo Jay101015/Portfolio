@@ -12,8 +12,9 @@ import {Road} from './sheet/Road';
 import {RoadSample} from './sheet/RoadSample';
 import {RoadReal} from './sheet/RoadReal';
 import {RoadMarked} from './sheet/RoadMarked';
-import {IsaPhone, RoadPhone, RoadPhoneShort} from './sheet/RoadPhone';
+import {IsaPhone, IsaShort, RoadPhone, RoadPhoneShort} from './sheet/RoadPhone';
 import {ISA_END} from './sheet/isaBeats';
+import {SHORT_SECONDS} from './sheet/isaShorts';
 import {shortSeconds} from './sheet/roadShorts';
 import type {Storyboard} from './types';
 
@@ -32,6 +33,7 @@ export const Root: React.FC = () => {
       <Composition id="RoadReal" component={RoadReal} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 17} />
       <Composition id="RoadPhone" component={RoadPhone} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 349} />
       <Composition id="IsaPhone" component={IsaPhone} width={1920} height={1080} fps={FPS} durationInFrames={FPS * ISA_END} />
+      <Composition id="IsaShort" component={IsaShort} width={1080} height={1920} fps={FPS} durationInFrames={FPS * SHORT_SECONDS} defaultProps={{short: 'race'}} />
       <Composition id="RoadPhoneShort" component={RoadPhoneShort} width={1080} height={1920} fps={FPS} durationInFrames={FPS * 30} defaultProps={{short: 'panic'}} calculateMetadata={({props}) => ({durationInFrames: Math.round(shortSeconds((props as {short: string}).short) * FPS)})} />
       <Composition id="RoadMarked" component={RoadMarked} width={1920} height={1080} fps={FPS} durationInFrames={FPS * 349} />
       <Composition id="SheetThumb" component={SheetThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{big: '£1 MILLION', small: 'for £329 a month', pose: 'arms-up'}} />
