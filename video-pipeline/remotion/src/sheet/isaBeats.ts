@@ -6,7 +6,7 @@ import {bar, big, lab, mid, sm} from './roadBeats';
 // "7,730 People in the UK Did This. Why Haven't You?" in the phone-on-white look. Type and charts carry the body;
 // his own ISA is on the phone in the hook and in "Mine". Times are the voice's own word times.
 export const at = finder(words as {w: string; s: number; e: number}[]);
-export const ISA_END = 485;
+export const ISA_END = 468.4;
 
 const INVESTED: [number, number, number, number] = [30, 712, 680, 104];
 const VALUE: [number, number, number, number] = [26, 410, 660, 150];
@@ -443,6 +443,5 @@ export const ISA_BEATS: Beat[] = [
     bare: true,
     lines: [big(0.1, 'Tonight'), mid(at('open your banking app'), 'Open your banking app'), mid(at('which kind of eye-sah', 2) - 0.1, 'Check which ISA you’ve got', GRN), sm(at("if it's cash"), 'Cash, and you won’t need it for 5+ years?'), sm(at('have a look at') , 'Have a look at a stocks and shares one.')],
   },
-  {t: at('and if you want the cheapest'), end: true, lines: [], outro: {title: 'The cheapest way to a million', sub: 'I did that one already', tiles: ['', 'Watch next'], inside: ['Subscribe', 'The Cheapest Way to Retire a Millionaire in the UK']}},
 ];
 void AMB;
