@@ -31,7 +31,7 @@ one change at a time where possible, so a result can be read.
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
 | The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 538 views, 169 engaged, 3 comments (day 8); 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
 | 35% Down on Crypto and I Did Nothing (Road to £100K Ep. 2, road-to-100k-ep2, phone on white) | 5:50 | 2026-12-13 | 24 views, 7 engaged, 5 likes (day 8) | 0:50, 14.4% | second personal-series video: like Ep. 1 (23 views in 7 weeks) it was not pushed; 3 Shorts cut, 2 posted 14 Dec |
-| 7,730 People in the UK Did This. Why Haven't You? (isa-millionaires, phone on white) | 7:49 | 2026-12-17 | 446 views, 7 likes, 0 comments (day 4, live); analytics so far cover 62 views, 22 engaged | 0:45, 9.7%; 59% at 0:23, 36% at 0:28, 18% at 1:24, one viewer left from 1:48 | fastest reach of any long video and the worst held: the viewer-question title worked, the opening did not; 6 Shorts of 8 s not posted yet |
+| 7,730 People in the UK Did This. Why Haven't You? (isa-millionaires, phone on white) | 7:49 | 2026-12-17 | 446 views, 7 likes, 0 comments (day 4, live); analytics so far cover 62 views, 22 engaged | about 2:00 and 25% over 306 views, 82 engaged (to 19 Dec); 19 Dec alone 2:22, 30.4% | fastest reach of any long video, held like retire-a-millionaire-uk; 99% browse; the day-4 reading of 9.7% was 22 viewers and wrong; 6 Shorts of 8 s not posted yet |
 | Shorts of 10 Dec (retire-a-millionaire-uk): £35,000 salary? £123 of your pension is free / 10 years late: £329 a month becomes £700 / £329 a month to retire a millionaire | 0:28 / 0:20 / 0:26 | 2026-12-10 | 616 / 532 / 372 (day 4) | 82% / 81% / 72% | 1 subscriber between them; the week's 1,407 Shorts-feed views are these three |
 
 ## Lessons so far
@@ -897,3 +897,17 @@ period. Search is small but it is the audience that stays; the feed is large and
 - Tests: one-sheet look: still OPEN (this is the phone look, and the opening is the difference, not the look).
 - One change for the next video: open on the race itself. "Two people put in £300 a month for 30 years; one ends
   with £175k, the other £366k" in the first 15 seconds, then the 7,730 and his own mistake as the reason to stay.
+
+## Correction, 2026-12-21 evening: isa-millionaires is not badly held (vidIQ, 15 credits; about 14 of 150 left)
+
+- 19 December arrived in the analytics: 244 views, 60 engaged, 2:22 average, 30.4% on that day alone. To 19 Dec in
+  all: 306 views, 82 engaged, 165 minutes watched, about 2:00 and 25%. That is level with retire-a-millionaire-uk
+  (27%), not the 9.7% read this morning from the first two days (62 views, 22 engaged).
+- Traffic: 302 of 306 views from browse (home and subscriptions feeds), 2 playlist, 1 channel page, 1 notification.
+  No search. No subscribers, no comments, 7 likes.
+- The retention curve has not caught up (still the same 22 viewers), so this morning's drop-off points (0:23 to
+  0:28, 1:15 to 1:48) are unconfirmed. The COURIER.md rule that came from them is marked "on test".
+- Lesson: do not judge a video on the first two days of analytics. YouTube shows it to a small, cold group first;
+  the later, larger group watched three times as long. Read the curve at day 7 to 10, when it covers 100+ viewers.
+- This container was replaced on 21 Dec: the private outputs (final mp4, six Shorts) are gone and need a re-render
+  if Jeffrey has not downloaded them.
