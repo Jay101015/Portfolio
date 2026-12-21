@@ -1,7 +1,6 @@
 # Your First £100,000 (draft for Jeffrey to approve; no voice is made until he says yes)
 
-Read the plain text. Bold lines are section names and are not spoken. Fill in the [BRACKETS].
-Sums: £500 a month, growing 7% a year, added monthly. Every figure below was worked out in code.
+Read the plain text. Bold lines are section names and are not spoken. Sums: £500 a month, growing 7% a year, added monthly. Every figure below was worked out in code.
 
 **Opening: the answer first**
 
@@ -125,9 +124,9 @@ And when a raise comes, put some of it on the monthly amount before you get used
 
 So, me. I said I'd show you.
 
-I've got [MY TOTAL INVESTED] invested. On that line, that puts me about [MY PERCENT] of the way through the first hundred thousand. So I'm in the slow part. The bit where it looks like nothing's happening.
+I've got about twenty thousand pounds invested. On that line, that puts me a fifth of the way through the first hundred thousand. So I'm in the slow part. The bit where it looks like nothing's happening.
 
-At what I'm putting in now, which is [MY MONTHLY AMOUNT] a month, the first hundred thousand lands in about [MY YEARS] years. And I already know what the dangerous moment looks like, because I've sold in it once.
+I'm putting in between a thousand and fifteen hundred a month now, which is the big lever I just showed you. At a thousand a month, from where I am, the first hundred thousand lands in about five years. At fifteen hundred, under four. And I already know what the dangerous moment looks like, because I've sold in it once.
 
 So this time the only plan is to still be here for the boring years.
 
