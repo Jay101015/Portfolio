@@ -15,6 +15,11 @@ Check the title: no series name or episode number (both "Road to £100K Ep." vid
 viewer-question titles with a number reached 500 to 900). The title is the viewer's question or fear with one
 number; Jeffrey's own figures are the proof inside the video.
 
+Check the first two minutes: the first real answer (a figure the viewer came for) lands by 0:45, with one teaser
+before it, not three, and no "where the number comes from" passage before that answer. On the ISA millionaires
+video the promises ran to 0:36 and the first answer came at 1:50; 59% were watching at 0:23, 36% at 0:28, and
+one viewer of 22 was left when the answer arrived.
+
 Look at every drawing too (a frame from each board scene on one sheet): the people in them must match who the
 video is for (one buyer, not a couple, when the script says so).
 

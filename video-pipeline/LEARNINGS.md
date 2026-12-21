@@ -30,7 +30,8 @@ one change at a time where possible, so a result can be read.
 | Is £1 Million Enough to Retire in the UK? (retire-1-million-uk) | 13:32 | 2026-11-04 | 797 views, 175 engaged, 2:28 and 18.2% (to 28 Nov); 514 views, 2.6k impressions, 4.0% CTR (4 days, Studio); still climbing | 1:46, 13.1%; 39% at 0:30, then flat ~20% to the end | 99% home feed; 82 engaged of 445 views on day 2 (muted autoplay); ElevenLabs clone of Jeffrey's voice; hourglass + hopeful young man thumbnail; best start of any long video |
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
 | The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 538 views, 169 engaged, 3 comments (day 8); 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
-| 35% Down on Crypto and I Did Nothing (Road to £100K Ep. 2, road-to-100k-ep2, phone on white) | 5:50 | 2026-12-13 | 5 views, 4 likes (day 1) | too early | second personal-series video: like Ep. 1 (23 views in 7 weeks) it was not pushed; 3 Shorts cut, 2 posted 14 Dec |
+| 35% Down on Crypto and I Did Nothing (Road to £100K Ep. 2, road-to-100k-ep2, phone on white) | 5:50 | 2026-12-13 | 24 views, 7 engaged, 5 likes (day 8) | 0:50, 14.4% | second personal-series video: like Ep. 1 (23 views in 7 weeks) it was not pushed; 3 Shorts cut, 2 posted 14 Dec |
+| 7,730 People in the UK Did This. Why Haven't You? (isa-millionaires, phone on white) | 7:49 | 2026-12-17 | 446 views, 7 likes, 0 comments (day 4, live); analytics so far cover 62 views, 22 engaged | 0:45, 9.7%; 59% at 0:23, 36% at 0:28, 18% at 1:24, one viewer left from 1:48 | fastest reach of any long video and the worst held: the viewer-question title worked, the opening did not; 6 Shorts of 8 s not posted yet |
 | Shorts of 10 Dec (retire-a-millionaire-uk): £35,000 salary? £123 of your pension is free / 10 years late: £329 a month becomes £700 / £329 a month to retire a millionaire | 0:28 / 0:20 / 0:26 | 2026-12-10 | 616 / 532 / 372 (day 4) | 82% / 81% / 72% | 1 subscriber between them; the week's 1,407 Shorts-feed views are these three |
 
 ## Lessons so far
@@ -869,3 +870,30 @@ period. Search is small but it is the audience that stays; the feed is large and
   stack shrunk; the voice's word times run up to 0.3 s late, so every cut goes on the pauses measured in the sound
   (two reviewers thought a last word was clipped from the word times alone; the levels showed it was not); level
   the speech to -16 before padding with silence, or the file measures quiet.
+
+## Weekly review, 2026-12-21 (vidIQ, 15 credits; about 29 of 150 left until 27 December)
+
+- isa-millionaires at day 4: 446 views live (7 likes, no comments, no subscribers). The analytics lag: they cover
+  62 views and 22 engaged viewers so far, so the curve below is 22 people and will be read again at day 7 to 10.
+  Average view 0:45, 9.7%. Curve: 82% at 0:05, 59% from 0:09 to 0:23, 36% from 0:28 to 0:47, 32% to 1:01, 23 to
+  27% to 1:15, 18% at 1:24, 9% at 1:34, one viewer from 1:48 to the end.
+- Road Ep. 2 at day 8: 24 views, 7 engaged, 0:50 and 14.4%, 5 likes. Its retention curve and the week's traffic
+  sources were not pulled this week.
+- What worked: the packaging. 446 views in 4 days is the fastest start of any long video (retire-a-millionaire-uk
+  took 8 days to 538; the two series-titled videos sit at 23 and 24). Rule of 14 Dec (viewer's question, one
+  number, no series label): CONFIRMED on reach.
+- What did not: the opening. Most of those views are not engaged (22 of 62 where counted), and of the ones who
+  stayed, four in ten left between 0:23 and 0:28, in the middle of the three promises ("two of them you can do on
+  a normal wage, and the third one is the exact thing I got wrong"). The second slide, 1:15 to 1:48, is the
+  set-up of the two savers ("same age, same job, same wage ... which kind of ISA ... now have a guess"): the
+  answer (£175k against £366k) is said at 1:50, and one person was still there to hear it. Between the two sits
+  the sourcing ("HMRC's own count ... freedom of information request", 1:01 to 1:15).
+- The reviewers called it: round 2's notes for the next recording were "one teaser not three, the sourcing
+  shorter". The retention reviewer's 7 was too kind; the curve says the first two minutes were a 3.
+- Against the last one-sheet video: retire-a-millionaire-uk held 53% at 0:30 and 20% flat to the end; this held
+  36% at 0:28 and nothing past 1:48. That video gave its answer (£329 a month) in the first 20 seconds.
+- Rule it changes (in COURIER.md): the first real answer lands by 0:45, with one teaser before it and no sourcing
+  passage before it. A guess-the-number question gets its answer within 10 seconds, not 45.
+- Tests: one-sheet look: still OPEN (this is the phone look, and the opening is the difference, not the look).
+- One change for the next video: open on the race itself. "Two people put in £300 a month for 30 years; one ends
+  with £175k, the other £366k" in the first 15 seconds, then the 7,730 and his own mistake as the reason to stay.
