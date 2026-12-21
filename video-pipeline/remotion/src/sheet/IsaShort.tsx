@@ -89,7 +89,7 @@ const First: React.FC<{t: number}> = ({t}) => {
   return (
     <>
       <Head big="Your first £100k" sub="on £500 a month, at about 7% a year" />
-      <div style={{...T, left: X, top: 520, fontSize: 170}}>{Math.round(11 * p)} years</div>
+      <div style={{...T, left: X, top: 520, fontSize: 170}}>{Math.round(11 * p)} {Math.round(11 * p) === 1 ? 'year' : 'years'}</div>
       <div style={{...T, left: X, top: 706, fontSize: 44, color: DIM, fontWeight: 700}}>to the first £100,000</div>
       <div style={{position: 'absolute', left: X, top: Y, width: Wd, height: Ht, borderRadius: 18, background: PALE, overflow: 'hidden'}}>
         <div style={{position: 'absolute', left: 0, top: 0, width: Wd * a * p, height: Ht, background: INK}} />
