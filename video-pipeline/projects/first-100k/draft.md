@@ -124,11 +124,11 @@ And when a raise comes, put some of it on the monthly amount before you get used
 
 So, me. I said I'd show you.
 
-I've got about twenty thousand pounds put away. On that line, that puts me a fifth of the way through the first hundred thousand. So I'm in the slow part. The bit where it looks like nothing's happening.
+I've got about twenty-two thousand pounds put away. On that line, that puts me just over a fifth of the way through the first hundred thousand. So I'm in the slow part. The bit where it looks like nothing's happening.
 
-And I'll be straight with you. Right now it's sat in savings. The comfortable option, the one I just told you adds years. So I'm not saying any of this from the finish line.
+And I'll be straight with you. Eighteen thousand of it is sat in savings. Only four is invested: three in my investing account, and one in crypto. So most of my money is in the comfortable option, the one I just told you adds years. I'm not saying any of this from the finish line.
 
-I'm putting away between a thousand and fifteen hundred a month, which is the big lever I showed you. At a thousand a month, left in cash, the first hundred thousand is about six years off. Invested, at seven percent, it's about five. At fifteen hundred a month it's under four. And I already know what the dangerous moment looks like, because I've sold in it once.
+I'm putting away between a thousand and fifteen hundred a month, which is the big lever I showed you. At a thousand a month, if it all stays in cash, the first hundred thousand is about six years off. Invested, at seven percent, it's about five. At fifteen hundred a month it's under four. And I already know what the dangerous moment looks like, because I've sold in it once.
 
 So this time the only plan is to still be here for the boring years.
 
