@@ -76,6 +76,10 @@ Three more rules are yours to keep. The command cannot check them.
 - No picture made by AI. The `real/` folder and its licence list are there to keep those out.
 - No drawing of Jeffrey.
 - No personal balance or holding as the figure.
+- The viewer must feel they are missing out (Jeffrey, 22 Dec 2026: "really interesting, they need to give people
+  FOMO"). A thumbnail that only restates the title, or that reads as a neat chart, fails. Show what the viewer is
+  losing or what other people are already getting, in the fewest words: a loss in red, or a pay-off they are not
+  getting yet. It must still be true to the video; no promise the video does not keep.
 
 ## The credit line
 
