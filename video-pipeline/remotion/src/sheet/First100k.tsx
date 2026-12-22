@@ -164,14 +164,14 @@ const Opening: React.FC<{t: number}> = ({t}) => {
         </>
       ) : null}
       {/* seventeen months, stamped along the eleven years: each one stays where it lands */}
-      {t >= stamp && t < game ? Array.from({length: 7}, (_, k) => (t < stamp + k * 0.3 ? null : <div key={k} style={{position: 'absolute', left: X0 + 8 + k * (gw + 8), top: 214, width: gw, height: 130, borderRadius: 12, background: GRN, opacity: out, transform: `scale(${1 + 0.2 * (1 - up(t, stamp + k * 0.3, 0.18))})`}} />)) : null}
+      {t >= stamp && t < game ? Array.from({length: 7}, (_, k) => (t < stamp + k * 0.3 ? null : <div key={k} style={{position: 'absolute', left: X0 + 8 + k * (gw + 8), top: 214, width: gw, height: 130, borderRadius: 12, background: GRN, opacity: 1 - up(t, game - 0.85, 0.3), transform: `scale(${1 + 0.2 * (1 - up(t, stamp + k * 0.3, 0.18))})`}} />)) : null}
       {t >= game - 0.35 ? (
         <>
           <div style={{...T, left: X0, top: 64, fontSize: 104, opacity: up(t, game - 0.35, 0.3)}}>The whole game is the first one</div>
           <div style={{...T, left: X0, top: 352, fontSize: 60, opacity: up(t, game + 2.0)}}>11 years</div>
           <div style={{...T, left: X0 + WD - 500, width: 500, textAlign: 'right', top: 352, fontSize: 60, color: GRN, opacity: up(t, game + 2.0)}}>17 months</div>
           <Road y={430} h={170} labels={false} shown={0} quit={up(t, at('quit in the middle'))} me={up(t, at('where i am'))} meText="me?" />
-          <Pop t={t} at={at("it's not pretty") - 0.1} style={{left: X0 + 330, top: 730, fontSize: 44, color: DIM}}>my spot on this line: at the end of the video</Pop>
+          <Pop t={t} at={at("it's not pretty") - 0.1} style={{left: X0, top: 752, fontSize: 56}}>my spot on this line: at the end of the video</Pop>
         </>
       ) : null}
     </>
@@ -226,7 +226,7 @@ const Ten: React.FC<{t: number}> = ({t}) => {
       <Pop t={t} at={49.7} until={sum - 0.15} style={{left: X0 + WD - 800, width: 800, textAlign: 'right', top: 664, fontSize: 60, color: GRN}}>still £500 a month</Pop>
       {t >= sum && t < pot ? (
         <>
-          <Pop t={t} at={sum + 0.4} style={{left: X0, width: WD, textAlign: 'center', top: 668, fontSize: 72}}>{`about ${Math.round(lerp(1, 36, up(t, sum + 0.4, 1.0)))} years`}</Pop>
+          <Pop t={t} at={sum + 0.4} style={{left: X0, width: WD, textAlign: 'center', top: 668, fontSize: 72}}>{up(t, sum + 0.4, 1.0) < 1 ? `${Math.round(lerp(1, 36, up(t, sum + 0.4, 1.0)))} years` : 'about 36 years'}</Pop>
           {t >= third ? <div style={{position: 'absolute', left: X0, top: 610, width: ((M[0] / TOTAL) * WD - 5) * up(t, third, 0.4), height: 18, borderLeft: `6px solid ${INK}`, borderRight: `6px solid ${INK}`, borderBottom: `6px solid ${INK}`, borderRadius: '0 0 8px 8px', boxSizing: 'border-box'}} /> : null}
           <Pop t={t} at={third} style={{left: X0, top: 764, fontSize: 80}}>nearly a third of the time</Pop>
           <Pop t={t} at={at('first tenth of the money') - 0.2} style={{left: X0, top: 856, fontSize: 80, color: DIM}}>for the first tenth of the money</Pop>
@@ -242,7 +242,7 @@ const Ten: React.FC<{t: number}> = ({t}) => {
             {t >= at('nearly as much') ? <div style={{opacity: up(t, at('nearly as much'), 0.4)}}><Curve upTo={300} c="transparent" w={0} fill="#0f172a16" /></div> : null}
             {t >= couple ? <div style={{position: 'absolute', left: potX(0), top: POT_Y - 80, width: potX(36) - potX(0), height: 80, border: `${6 / zs}px solid ${INK}`, borderRadius: 12 / zs, boxSizing: 'border-box', opacity: up(t, couple, 0.2)}} /> : null}
           </div>
-          <div style={{opacity: 1 - z}}>
+          <div style={{opacity: 1 - up(t, look - 0.25, 0.2) * (1 - up(t, wend + 0.75, 0.3))}}>
             {marks.map(([a, n, v, yr]) => (
               <React.Fragment key={n}>
                 {t >= a + 1.2 ? <div style={{position: 'absolute', left: potX(n) - 9, top: potY(bal(500, 0.07, n)) - 9, width: 18, height: 18, borderRadius: 9, background: INK}} /> : null}
@@ -274,7 +274,7 @@ const Slow: React.FC<{t: number}> = ({t}) => {
     return (
       <>
         <div style={{...T, left: x - 60, width: 420, textAlign: 'center', top: B + 18, fontSize: 40}}>{title}</div>
-        <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: `${x + 150}px ${B}px`, transform: `scale(${1 + 0.03 * Math.sin(Math.PI * cl((t - pa) / 0.5))})`}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: `${x + 150}px ${B}px`, transform: `scale(${1 + 0.02 * Math.sin(Math.PI * cl((t - pa) / 0.5))})`}}>
           <Jar id={`jar${x}`} x={x} y={B - Hc} w={300} h={Hc} t={t} layers={[{f: py / Hc, c: INK}, {f: pg / Hc, c: GRN}]} />
         </div>
         <Pop t={t} at={a1} style={{left: x + 324, top: B - Math.max(120, (Hc * you) / 2 + 40), fontSize: 56}}>{lab1}</Pop>
@@ -297,8 +297,8 @@ const Slow: React.FC<{t: number}> = ({t}) => {
         <>
           {col(X0 + 60, 'The first £100,000', 0.665, at('about sixty-six grand') - 0.2, at('only a third'), '£66,500', '£33,500', at('at the start') - 0.1)}
           {t >= at('now look at the last') ? col(X0 + 900, 'The last £100,000', 0.085, at('eight and a half grand') - 0.3, at('the other ninety-one') - 0.1, '£8,500', '£91,500', at('the money is') - 0.1) : null}
-          <Pop t={t} at={at('at the start') - 0.1} style={{left: X0 + 60, top: 208, fontSize: 60}}>you do the work</Pop>
-          <Pop t={t} at={at('the money is') - 0.1} style={{left: X0 + 900, top: 208, fontSize: 60, color: GRN}}>the money does</Pop>
+          <Pop t={t} at={at('at the start') - 0.1} style={{left: X0 + 60, top: 222, fontSize: 60}}>you do the work</Pop>
+          <Pop t={t} at={at('the money is') - 0.1} style={{left: X0 + 900, top: 222, fontSize: 60, color: GRN}}>the money does</Pop>
         </>
       ) : (
         <>
@@ -483,7 +483,10 @@ const Crash: React.FC<{t: number}> = ({t}) => {
           {p180 > 0.9 ? <div style={{position: 'absolute', left: x10 - 4, top: 516, width: 8, height: 44, borderRadius: 4, background: RED}} /> : null}
           <Pop t={t} at={at('people have stopped looking') - 0.3} style={{left: X0 + WD - 700, width: 700, textAlign: 'right', top: 770, fontSize: 48, color: DIM}}>nobody is looking</Pop>
           {t >= at('the panic is at') ? <div style={{...T, left: 360, top: 752, width: 270, height: 78, borderRadius: 39, background: RED, color: '#fff', fontSize: 44, textAlign: 'center', lineHeight: '78px', transformOrigin: 'left center', transform: `scale(${1 + 0.2 * (1 - up(t, at('the panic is at'), 0.2))})`}}>the panic</div> : null}
-          {t >= at("i'm sat right in") ? <div style={{position: 'absolute', left: X0 + (M[0] / TOTAL) * WD * 0.22 - 70, top: 565, width: 140, height: 140, borderRadius: 70, border: '6px solid #9ee0bd', boxSizing: 'border-box', opacity: 1 - cl((t - at("i'm sat right in")) / 0.9), transform: `scale(${0.4 + 1.2 * cl((t - at("i'm sat right in")) / 0.9)})`}} /> : null}
+          {[0, 0.5].map((d) => {
+            const q = (t - at('sat right in') - d) / 0.8;
+            return q <= 0 || q >= 1 ? null : <div key={d} style={{position: 'absolute', left: X0 + (M[0] / TOTAL) * WD * 0.22 - 70, top: 565, width: 140, height: 140, borderRadius: 70, border: `8px solid ${GRN}`, boxSizing: 'border-box', opacity: 1 - q, transform: `scale(${0.4 + 1.2 * q})`}} />;
+          })}
         </>
       ) : null}
       <div style={{opacity: 1 - k}}>
@@ -530,12 +533,12 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
         ) : (
           <Rect x={BX} y={y} w={w} h={72} c={c} r={10} />
         )}
-        <div style={{...T, left: BX + w + 20, top: y + 10, fontSize: 52, color: c === GRN ? GRN : INK, opacity: mN >= 1 ? 1 : 0}}>{ym(Math.round(mN))}</div>
+        <div style={{...T, left: BX + w + 20, top: y + 10, fontSize: 52, color: c === GRN ? GRN : INK, opacity: g2 > 0.995 ? 1 : 0}}>{ym(months)}</div>
         {note ? <Pop t={t} at={noteAt ?? a + 0.9} style={{left: BX + w + 20 + 300, top: y + 12, fontSize: 46, color: noteC ?? RED}}>{note}</Pop> : null}
       </div>
     );
   };
-  const chair = at('the comfortable option') - 0.5;
+  const chair = at('the comfortable option') - 0.5, so = at('so the shortcuts exist');
   const jag = at('for a global tracker') - 0.3, hor = at('some years are horrible');
   const feeA = at('same one percent every year') - 0.4, feeB = at('by the end it has cost') - 0.1;
   const m200 = monthsTo(200, 0.07, 100000), m300 = monthsTo(300, 0.07, 100000), m1000 = monthsTo(1000, 0.07, 100000), cash = monthsTo(500, 0.03, 100000), fee = monthsTo(500, 0.06, 100000), head = monthsTo(500, 0.07, 100000, 10000);
@@ -571,7 +574,8 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
       ) : null}
       {t < one ? null : <Head t={t} at={one} kicker="Time to the first £100,000" big={t < two ? '1. How much goes in' : t < three ? '2. Where it sits' : t < four ? '3. The fee' : t < fast ? '4. A head start' : t < disc ? 'Faster costs more' : '7% is an average, not a promise'} />}
       {t < two ? (
-        <div style={{opacity: up(t, stops[0][0], 0.3)}}>
+        <div style={{opacity: up(t, one + 0.3, 0.3)}}>
+          <div style={{opacity: up(t, stops[0][0], 0.3)}}>
           <div style={{...T, left: SX, top: 248, fontSize: 84, color: amt >= 999 ? GRN : INK}}>{`£${(Math.round(amt / 10) * 10).toLocaleString('en-GB')} a month`}</div>
           <Rect x={SX} y={400} w={mo * SPX} h={150} c={amt >= 999 ? GRN : INK} r={18} />
           <div style={{...T, left: SX + 800, top: 248, fontSize: 84, color: amt >= 999 ? GRN : INK}}>{ym(mo)}</div>
@@ -581,6 +585,7 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
               <div style={{...S, left: SX + n * SPX - 300, width: 296, textAlign: 'right', top: 560, fontSize: 28}}>{ym(n)}</div>
             </React.Fragment>
           ) : null))}
+          </div>
           <div style={{position: 'absolute', left: SX, top: 706, width: SW, height: 14, borderRadius: 7, background: PALE}} />
           <div style={{position: 'absolute', left: SX, top: 706, width: ((amt - 200) / 800) * SW, height: 14, borderRadius: 7, background: amt >= 999 ? GRN : INK}} />
           {stops.map(([, v]) => <div key={v} style={{...S, left: SX + ((v - 200) / 800) * SW - 100, width: 200, textAlign: 'center', top: 744, fontSize: 30}}>{`£${v.toLocaleString('en-GB')}`}</div>)}
@@ -589,7 +594,7 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
         </div>
       ) : null}
       <div style={{opacity: 1 - up(t, disc - 0.3, 0.3)}}>
-      <div style={{opacity: lerp(1, 0.25, up(t, fast, 0.4))}}>
+      <div style={{opacity: lerp(1, 0.25, up(t, fast, 0.4)) * (1 - up(t, so, 0.3))}}>
       {t >= two ? row(280, '£500 a month', M[0], two - 0.7, INK) : null}
       {row(390, 'in cash at 3%', cash, at('in cash at three percent') - 0.2, INK, 1, M[0], '+2½ years', undefined, at('two and a half years added') - 0.1, at('takes thirteen and a half') - 0.4)}
       {t >= chair && t < three ? <Img src={staticFile('first100k/chair.png')} style={{position: 'absolute', left: 1330, top: 560, width: 360, height: 331, opacity: 1 - up(t, three - 0.3, 0.3), transformOrigin: 'center bottom', transform: `scale(${1 + 0.16 * (1 - up(t, chair, 0.22))})`}} /> : null}
@@ -620,7 +625,7 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
             <div style={{...T, left: X0, width: 350, textAlign: 'right', top: 626, fontSize: 38}}>£10,000 to start</div>
             <Rect x={BX} y={610} w={Math.max(44 * up(t, a, 0.3), head * PXY * g)} h={72} c={GRN} r={10} />
             {t >= ne ? <div style={{position: 'absolute', left: BX + head * PXY + 4, top: 610, width: (M[0] - head) * PXY - 4, height: 72, borderRadius: 10, border: `4px dashed ${GREY}`, boxSizing: 'border-box', opacity: up(t, ne, 0.25)}} /> : null}
-            {g > 0 ? <div style={{...T, left: end + 20, top: 620, fontSize: 52, color: GRN}}>{ym(Math.round(head * g))}</div> : null}
+            {g > 0.995 ? <div style={{...T, left: end + 20, top: 620, fontSize: 52, color: GRN}}>{ym(head)}</div> : null}
             <Pop t={t} at={at('worth about a year') + 0.2} style={{left: end + 320, top: 622, fontSize: 46, color: GRN}}>1½ years sooner</Pop>
           </>
         );
@@ -629,7 +634,8 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
       {t >= fast ? (
         <>
           <div style={{...S, left: X0, top: 706, fontSize: 34}}>To get there in</div>
-          <Pop t={t} at={at("they're just expensive")} style={{left: X0 + 330, top: 696, fontSize: 44}}>They're just expensive.</Pop>
+          <Pop t={t} at={so + 0.15} style={{left: X0, top: 400, fontSize: 52, color: DIM}}>The shortcuts exist.</Pop>
+          <Pop t={t} at={at("they're just expensive")} style={{left: X0, top: 474, fontSize: 96}}>They're just expensive.</Pop>
           {([[at('in ten years you need'), '10 years', '£580 a month'], [at('in seven years about'), '7 years', '£930 a month'], [at('in five years about'), '5 years', '£1,400 a month']] as [number, string, string][]).map(([a, y, v], i) => (
             <React.Fragment key={y}>
               <Pop t={t} at={a} style={{left: X0 + i * 560, top: 750, fontSize: 44, color: DIM}}>{y}</Pop>
@@ -662,7 +668,8 @@ const Shorter: React.FC<{t: number}> = ({t}) => {
 const Stop: React.FC<{t: number}> = ({t}) => {
   const go = at('twenty-five years later'), thirty = at('thirty years later'), CX = X0 + 60, CW = 1400, CB = 840, CH = 480;
   const vx = (y: number) => CX + (y / 30) * CW, vy = (v: number) => CB - (v / 1000000) * CH, grow = (y: number) => 100000 * Math.pow(1 + 0.07 / 12, y * 12);
-  const buy = at("you're not saving a hundred"), rest = at('that makes the rest') - 0.2;
+  const buy = at("you're not saving a hundred"), rest = at('that makes the rest') - 0.2, halt = at('and then you stop') + 0.4;
+  const seen = t < halt ? lerp(0.22, 0.47, cl((t - C7 - 0.5) / 1.8)) : lerp(0.47, 1, up(t, halt, 0.5));
   const yr = t < go ? 0 : t < thirty ? lerp(0, 25, up(t, go, 2.6)) : lerp(25, 30, up(t, thirty, 1.2));
   const pts: string[] = [];
   for (let y = 0; y <= yr + 0.001; y += 0.25) pts.push(`${vx(y)},${vy(grow(y))}`);
@@ -670,7 +677,7 @@ const Stop: React.FC<{t: number}> = ({t}) => {
     <>
       <Head t={t} at={C7} kicker="You reach £100,000, and then you stop" big={t < at("isn't a tenth of a million") ? 'What the first one is worth' : "It isn't a tenth of a million"} />
       <div style={{position: 'absolute', left: CX, top: CB, width: lerp(560, CW, up(t, go - 0.3, 0.5)), height: 4, background: '#c9cdd6'}} />
-      {t < go ? <Img src={staticFile('first100k/tree-a.png')} style={{position: 'absolute', left: 840, top: 262, width: 1000, height: 562.5, opacity: 1 - up(t, go - 0.4, 0.4), transformOrigin: '70% 60%', transform: `scale(${1 + 0.05 * cl((t - C7) / (go - C7))})`}} /> : null}
+      {t < go ? <Img src={staticFile('first100k/tree-a.png')} style={{position: 'absolute', left: 840, top: 262, width: 1000, height: 562.5, opacity: 1 - up(t, go - 0.4, 0.4), clipPath: `inset(0 ${(1 - seen) * 100}% 0 0)`, transformOrigin: '70% 60%', transform: `scale(${1 + 0.05 * cl((t - C7) / (go - C7))})`}} /> : null}
       <div style={{position: 'absolute', left: CX, top: vy(1000000), width: CW, height: 0, borderTop: `4px dashed ${GREY}`, opacity: up(t, go - 0.3, 0.3)}} />
       <div style={{...S, left: CX + CW + 16, top: vy(1000000) - 18, fontSize: 32, opacity: up(t, go - 0.3, 0.3)}}>£1,000,000</div>
       <div style={{position: 'absolute', left: vx(0) - 12, top: vy(100000) - 12, width: 24, height: 24, borderRadius: 12, background: INK}} />
@@ -709,7 +716,7 @@ const Stop: React.FC<{t: number}> = ({t}) => {
 const Late: React.FC<{t: number}> = ({t}) => {
   const a = at('start at twenty-five'), b = at('start at thirty-five'), AX = X0 + 60, AW = 1560, ax = (age: number) => AX + ((age - 25) / 36.5) * AW;
   const turns = at('a hundred grand turns up'), notThese = at('off the start') - 0.9;
-  const off = at('ten years off the end') - 0.4, track = (y: number, startAge: number, upto: number, p: number, lost: boolean) =>
+  const says = at("they'll start properly") - 0.1, off = at('ten years off the end') - 0.4, track = (y: number, startAge: number, upto: number, p: number, lost: boolean) =>
     M.map((m, i) => {
       const s = CUM[i], e = Math.min(CUM[i] + m, upto);
       if (e <= s) return null;
@@ -737,7 +744,9 @@ const Late: React.FC<{t: number}> = ({t}) => {
       {track(344, 25, TOTAL, up(t, a + 0.3, 3.0), t >= off)}
       {/* the ten years between the two starts: nothing is paid in here on the second line */}
       <div style={{position: 'absolute', left: ax(25), top: 602, width: (ax(35) - ax(25) - 6) * up(t, C8 + 0.9, 0.7), height: 110, borderRadius: 10, border: `4px dashed ${GREY}`, boxSizing: 'border-box'}} />
-      <Pop t={t} at={C8 + 1.5} style={{left: ax(25), width: ax(35) - ax(25) - 6, textAlign: 'center', top: 634, fontSize: 40, color: '#5d6470'}}>ten years late</Pop>
+      <Pop t={t} at={C8 + 1.5} until={says} style={{left: ax(25), width: ax(35) - ax(25) - 6, textAlign: 'center', top: 634, fontSize: 40, color: '#5d6470'}}>ten years late</Pop>
+      <Pop t={t} at={says} style={{left: ax(25), width: ax(35) - ax(25) - 6, textAlign: 'center', top: 620, fontSize: 34, color: '#5d6470'}}>"I'll start when</Pop>
+      <Pop t={t} at={says} style={{left: ax(25), width: ax(35) - ax(25) - 6, textAlign: 'center', top: 660, fontSize: 34, color: '#5d6470'}}>I'm earning more"</Pop>
       {t >= notThese && t < at("that's the price") ? (
         <div style={{opacity: up(t, notThese, 0.2)}}>
           <div style={{position: 'absolute', left: ax(25), top: 464, width: ax(35) - ax(25) - 6, height: 6, borderRadius: 3, background: GREY}} />
@@ -767,8 +776,8 @@ const Through: React.FC<{t: number}> = ({t}) => {
   const s1 = at('first take the decision'), s2 = at('second make it boring'), s3 = at('third stop measuring'), raise = at('and when a raise comes');
   const pd = at('the day you get paid'), pk = Math.floor((t - pd) / 0.95), ph = t - pd - pk * 0.95, tink = at('nothing to tinker with');
   // the counter lands on twelve, twenty-four and thirty-six as he says each one
-  const m12 = at('twelve twenty-four'), m24 = m12 + 0.8, m36 = m12 + 1.4, three = at('three things'), meas = at('measure it in months'), isa = at('stocks and shares'), tax = at("isn't taxed") - 0.2, e1 = s2 + 1.6, e2 = isa + 0.9;
-  const filled = t < pd ? 0 : t < s2 ? Math.min(9, pk + (ph >= 0.45 ? 1 : 0)) : t < m12 ? 9 + (t >= e1 + 0.45 ? 1 : 0) + (t >= e2 + 0.45 ? 1 : 0) : t < m24 ? lerp(11, 12, up(t, m12, 0.2)) : t < m36 ? lerp(12, 24, up(t, m24, 0.22)) : lerp(24, 36, up(t, m36, 0.22));
+  const m12 = at('twelve twenty-four'), m24 = m12 + 0.8, m36 = m12 + 1.4, three = at('three things'), meas = at('measure it in months'), isa = at('stocks and shares'), tax = at("isn't taxed") - 0.2, e1 = s2 + 1.6, e2 = isa + 0.9, ma = at('on the monthly amount') + 0.3, lever = at("that's the lever") + 0.4;
+  const filled = t < pd ? 0 : t < s2 ? Math.min(9, pk + (ph >= 0.45 ? 1 : 0)) : t < m12 ? 9 + (t >= e1 + 0.45 ? 1 : 0) + (t >= e2 + 0.45 ? 1 : 0) : t < m24 ? lerp(11, 12, up(t, m12, 0.2)) : t < m36 ? lerp(12, 24, up(t, m24, 0.22)) : t < ma ? lerp(24, 36, up(t, m36, 0.22)) : lerp(36, 60, cl((t - ma) / 1.2));
   const snap = Math.max(...[m12, m24, m36].map((x) => (t >= x ? 1 - cl((t - x) / 0.25) : 0)));
   const RX = 1260, line = (y: number, a: number, n: string, big: string, small: string, smallAt = a + 1.2) => (
     <>
@@ -786,16 +795,16 @@ const Through: React.FC<{t: number}> = ({t}) => {
   return (
     <>
       <Head t={t} at={C9} kicker="None of it is clever" big="Getting through the first one" />
-      <Tiles x={X0} y={270} filled={Math.round(filled)} mark={119} markO={up(t, at('the pot out-earns you') - 0.6)} />
+      <Tiles x={X0} y={270} filled={Math.round(filled)} mark={t < lever ? 119 : 116} markO={up(t, at('the pot out-earns you') - 0.6)} />
       <Pop t={t} at={at('the pot out-earns you') - 0.6} style={{left: X0, top: 270 + 7 * (TS + TG) + 10, fontSize: 32, color: GRN}}>year 10: the pot out-earns you</Pop>
-      {t >= meas ? <div style={{...T, left: X0 + 640, top: 270 + 7 * (TS + TG) + 2, fontSize: 52, transformOrigin: 'left center', transform: `scale(${1 + 0.18 * Math.max(snap, 1 - cl((t - meas) / 0.2))})`}}>{t < m12 ? 'months paid' : `${Math.round(filled)} payments in`}</div> : null}
+      {t >= meas && t < raise ? <div style={{...T, left: X0 + 640, top: 270 + 7 * (TS + TG) + 2, fontSize: 52, transformOrigin: 'left center', transform: `scale(${1 + 0.18 * Math.max(snap, 1 - cl((t - meas) / 0.2))})`}}>{t < m12 ? 'months paid' : `${Math.round(filled)} payments in`}</div> : null}
       {line(270, s1, '1', 'Pay in on payday', 'automatic, gone before you see it')}
       {line(430, s2, '2', 'Make it boring', t < isa ? 'low-cost tracker' : 'low-cost tracker, stocks and shares ISA', at('a low-cost tracker'))}
       {[e1, e2].map((e, j) => {
         const k = 9 + j, q = (t - e) / 0.45;
         return q < 0 || q >= 1 ? null : <div key={j} style={{...T, left: lerp(1130, X0 + (k % TC) * (TS + TG) - 30, ease(q)), top: lerp(440, 270 + Math.floor(k / TC) * (TS + TG) - 6, ease(q)), opacity: cl(q * 5), width: 120, height: 60, borderRadius: 30, background: GRN, color: '#fff', fontSize: 34, textAlign: 'center', lineHeight: '60px'}}>£500</div>;
       })}
-      {t >= tax && t < s3 ? <div style={{...T, left: X0, top: 270 + 7 * (TS + TG) + 6, width: 400, height: 58, borderRadius: 29, background: GRN, color: '#fff', fontSize: 32, textAlign: 'center', lineHeight: '58px', transformOrigin: 'left center', transform: `scale(${1 + 0.15 * (1 - up(t, tax, 0.2))})`}}>growth isn't taxed</div> : null}
+      {t >= tax && t < at('i lost six and a half grand') + 0.2 ? <div style={{...T, left: X0, top: 270 + 7 * (TS + TG) + 6, width: 400, height: 58, borderRadius: 29, background: GRN, color: '#fff', fontSize: 32, textAlign: 'center', lineHeight: '58px', transformOrigin: 'left center', transform: `scale(${1 + 0.15 * (1 - up(t, tax, 0.2))})`}}>growth isn't taxed</div> : null}
       {t >= pd - 0.4 && t < s2 ? (
         <>
           <div style={{position: 'absolute', left: X0, top: 730, width: 300, height: 88, borderRadius: 44, background: INK, opacity: up(t, pd - 0.4, 0.2)}} />
@@ -901,6 +910,12 @@ const Me: React.FC<{t: number}> = ({t}) => {
       ) : (
         <>
           <div style={{...T, left: RX, top: 262, fontSize: 40}}>From £22,000 to the first £100,000</div>
+          {t < b1 ? (
+            <div style={{opacity: 1 - up(t, b1 - 0.25, 0.2)}}>
+              <Pop t={t} at={at('between a thousand and fifteen') + 0.3} style={{left: RX, top: 356, fontSize: 84}}>£1,000 <span style={{opacity: t >= at('and fifteen hundred a month') + 0.15 ? 1 : 0}}>to £1,500 a month</span></Pop>
+              {t >= at('the big lever') ? <div style={{...T, left: RX, top: 474, width: 300, height: 62, borderRadius: 31, background: GRN, color: '#fff', fontSize: 34, textAlign: 'center', lineHeight: '62px', transformOrigin: 'left center', transform: `scale(${1 + 0.15 * (1 - up(t, at('the big lever'), 0.2))})`}}>the big lever</div> : null}
+            </div>
+          ) : null}
           {bar(330, b1, '£1,000 a month, all in cash', m1, GREY, 'about 6 years')}
           {bar(470, b2, '£1,000 a month, invested', m2, INK, 'about 5')}
           {bar(610, b3, '£1,500 a month, invested', m3, GRN, 'under 4')}

@@ -911,3 +911,34 @@ period. Search is small but it is the audience that stays; the feed is large and
   the later, larger group watched three times as long. Read the curve at day 7 to 10, when it covers 100+ viewers.
 - This container was replaced on 21 Dec: the private outputs (final mp4, six Shorts) are gone and need a re-render
   if Jeffrey has not downloaded them.
+
+## first-100k: "Your First £100,000 Takes 11 Years. The Last Takes 17 Months" (built 22 Dec 2026)
+- Format: the ladder. Ten £100,000 blocks, each faster, drawn once as a road that then sits along the foot of every
+  page; his own place on it (£22,000, mostly in savings) is the reveal. No phone, no screenshots, no people. One
+  code-built composition (`remotion/src/sheet/First100k.tsx`), 8:29, voice by the pipeline (-16 LUFS at the mux).
+- Jeffrey, mid-build: "more can be done, don't become a one trick pony" (the first look was all flat bars and
+  type). He picked generated drawings with no people. Five are in: the road, the rollercoaster, the money tree, the
+  near-empty bag, the armchair. The best one is the rollercoaster with a code-drawn cart riding it on his words.
+- Jeffrey: "ensure it's an 8 across the board". Four rounds instead of two:
+  Review: editor 6.5, animator 6.5, retention 7, director 6 (round 1);
+  Review: editor 7, animator 7.5, retention 7.5, director 7 (round 2);
+  Review: editor 7.5, animator 8, retention 8, director 7.5 (round 3);
+  Review: editor 8, animator 8.5, retention 8.5, director 8 (round 4). Round four's two must-fixes ("They're just
+  expensive." on its own line; his monthly figure on screen at 7:49) were applied afterwards and checked on stills.
+- What moved the scores, in order: every result landing on the word that says it (not when its bar finishes);
+  no frozen stretch over about 4 s (a still page got a push-in, a chip, a strike, a tag); one drawing with a moving
+  part beats five still ones; a ghost of the whole picture first, colour on the word; nothing counting through
+  figures the voice never says; a second of silence before the comment question.
+- Checks worth scripting before the next review (each cost a round here): a blank-frame scan (darkest pixel of
+  every frame), text crossing the frame edge during a camera move, two text boxes sharing a line, a figure landing
+  more than 0.5 s before its word.
+- Retention reviewer's prediction to test against the real curve: about 50% at 0:30, average view about 2:15
+  (26 to 27%). It expects dips at 0:08 (title answered), 1:00, 2:45 (his story arrives late), 5:07 and 6:27.
+- For the next recording (all four agree on most): the title is answered by 0:08 and restated at 0:11, so put his
+  own stake in the first 10 seconds; say three durations, not ten; his story before 1:00, not 2:45; "in a minute"
+  was paid three and a half minutes later; two levers, not four, and the disclaimer as a clause; no counted list
+  near the end; pick one of "six" and "six and a half" years; end on one line that names the next video.
+- Open for Jeffrey: exact figures on bars where the voice rounds ("11 yrs 1 m", "13 yrs 7 m", "£66,500",
+  "133 monthly payments"); whether end-screen elements cover the last card (if not, trim it to about 3 s).
+- Not verified at source (gov.uk cannot be fetched here): nothing new in this video; the sums are £500 a month at
+  7% a year compounded monthly, cash at 3%, checked month by month by the editor.
