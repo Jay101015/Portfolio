@@ -21,6 +21,11 @@ On £500 a month, your first £100,000 takes about 11 years. The last £100,000 
 6:26 Getting through the first one
 7:21 Where I am
 
+Which one are you on: still in the first £100,000, or past it? If you're past it, tell me in the comments how long the first one took you.
+
+Watch next: 7,730 People in the UK Did This. Why Haven't You?
+https://youtu.be/nEdwJBNV-GQ
+
 The sums: £500 a month, growing at 7% a year, added monthly. 7% is a long-run average for a global tracker, not a promise, and some years are much worse. Cash is worked at 3% a year.
 
 This is education, not financial advice. Do your own research before you invest; your capital is at risk.
