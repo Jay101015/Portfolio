@@ -924,7 +924,9 @@ period. Search is small but it is the audience that stays; the feed is large and
   Review: editor 7, animator 7.5, retention 7.5, director 7 (round 2);
   Review: editor 7.5, animator 8, retention 8, director 7.5 (round 3);
   Review: editor 8, animator 8.5, retention 8.5, director 8 (round 4). Round four's two must-fixes ("They're just
-  expensive." on its own line; his monthly figure on screen at 7:49) were applied afterwards and checked on stills.
+  expensive." on its own line; his monthly figure on screen at 7:49) were then built; on the final file the editor
+  and the director each confirmed theirs and moved to 8.5. The animator and retention did not re-score the final
+  file (their 8.5 is for the round-4 render).
 - What moved the scores, in order: every result landing on the word that says it (not when its bar finishes);
   no frozen stretch over about 4 s (a still page got a push-in, a chip, a strike, a tag); one drawing with a moving
   part beats five still ones; a ghost of the whole picture first, colour on the word; nothing counting through
