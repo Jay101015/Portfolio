@@ -964,3 +964,20 @@ retention side is still to be read at day 7.
   better than the phone-on-white look. That is the day-7 retention read, against the prediction of about 50% at 0:30.
 - Next topics should be chosen by this shape first: a milestone figure, the viewer's question, a gap. No series
   names, no news, no title about Jeffrey.
+
+## first-100k: first retention read (24 Dec 2026, Jeffrey's Studio screenshot, about a day in)
+- The curve moves in steps of about 6 points, so it is built on roughly 16 viewers while the video shows 640
+  views: retention lags the view count. Treat every figure below as provisional until the day-7 read.
+- 43% still watching at 0:30 ("typical" by YouTube); 31% at 0:57; about 19% from 1:35; about 12% from 3:00 to the
+  end. A quarter are gone by 0:12. My estimate of the average view from the graph: about 1:30, 17 to 18%.
+- Against the review's prediction (about 50% at 0:30, 2:15 average): lower on both. Four rounds to 8 on the picture
+  did not lift the opening above typical. The reviewers' scores measured the picture; the loss is in the script.
+- Where it is lost matches what all four flagged for the next recording, not the picture: the title is answered by
+  0:08 and then restated (the first quarter leaves by 0:12), and 0:30 to 1:35 lists ten durations before any story
+  (43% falls to 19%).
+- What holds: of those still there at 1:35, about two thirds reach the end. Small rises sit just after the chapter
+  marks at 3:54 (the levers), 5:16, 5:47 and 7:21 (where I am): viewers use the chapters to jump to the practical
+  parts and to his own number.
+- For the next script: do not give the title's answer in the first line; open on the stake and hold the answer;
+  his story before 1:00; three durations, not ten. Other videos at 0:30 for comparison: Gen Z house 62%,
+  retire-a-millionaire-uk 53%, this one 43%, retire-1-million-uk 39%.
