@@ -38,7 +38,7 @@ That's me, by the way. Eighteen of my twenty-two thousand is sat in savings. Fou
 
 And I get why. Cash feels safe, because the number never goes down. I'm not telling you to empty your savings either. Money you need in the next few years belongs in savings. But money you won't touch for ten years has done a lot better invested, over most long stretches. That's history, it's not a promise.
 
-And invested doesn't have to mean picking shares. I don't pick any. Most of mine is one fund that tracks the S&P 500, which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
+And invested doesn't have to mean picking shares. I don't pick any. [Most of what I've got invested is in one fund that tracks the S&P 500], which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
 
 You put it inside a stocks and shares ISA, so anything it grows by is yours and not the taxman's. Everyone gets a twenty thousand pound ISA allowance each tax year, and whatever you don't use by the fifth of April is just gone. Most of us are nowhere near twenty grand, and that's fine. The point is to have one open with something in it.
 
