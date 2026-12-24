@@ -945,3 +945,22 @@ period. Search is small but it is the audience that stays; the feed is large and
   "133 monthly payments"); whether end-screen elements cover the last card (if not, trim it to about 3 s).
 - Not verified at source (gov.uk cannot be fetched here): nothing new in this video; the sums are £500 a month at
   7% a year compounded monthly, cash at 3%, checked month by month by the editor.
+
+## What gets pushed and what doesn't (24 Dec 2026, after first-100k reached 640 views in about a day)
+Jeffrey: "This should tell you everything that works and what doesn't." Read from the scoreboard, views only; the
+retention side is still to be read at day 7.
+- Pushed to strangers (hundreds of views each): first-100k (640 in about a day), retire-1-million-uk (797),
+  retire-a-millionaire-uk (538), isa-millionaires (446 at day 4), the Gen Z house video. What they share: the title
+  is the viewer's own question about their own money; it carries one big milestone figure (£100,000, £1 million,
+  "millionaire", 7,730 people); it sets up a gap the viewer wants closed (11 years against 17 months; they did it,
+  why haven't you; is it enough); it is about the UK; it does not date.
+- Not pushed (under 30 views each): both Road to £100K episodes and the Nvidia video. What they share: the title is
+  about someone else (Jeffrey, a chief executive), carries a series name or an episode number, or is news.
+- So his own story belongs inside the video as the reveal, never in the title. first-100k did exactly that: the
+  title is the viewer's, his £22,000 is the pay-off at 7:21.
+- The fastest starts are also the two with a FOMO package: "Why Haven't You?" and the miner walking away from the
+  gold. Rule kept in docs/thumbnails.md.
+- Not yet known from views: whether the new picture (the road, the drawings, four review rounds to 8) holds people
+  better than the phone-on-white look. That is the day-7 retention read, against the prediction of about 50% at 0:30.
+- Next topics should be chosen by this shape first: a milestone figure, the viewer's question, a gap. No series
+  names, no news, no title about Jeffrey.
