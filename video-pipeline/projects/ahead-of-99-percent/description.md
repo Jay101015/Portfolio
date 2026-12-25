@@ -8,7 +8,7 @@ Other options:
 
 # Description
 
-Take a hundred people in the UK. Five steps, and by the last one there is one person left. None of the five is hard and the last one costs nothing. Watch for the step you go out on
+Take a hundred people in the UK. Five steps, and by the last one there is one person left. None of the five is hard and the last one costs nothing. Watch for the step you go out on.
 
 0:00 A hundred people, five steps
 0:31 Step 1: £1,000 you don't touch

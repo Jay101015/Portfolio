@@ -1019,3 +1019,19 @@ retention side is still to be read at day 7.
   "the day after payday", "four times a year"): the phrase check now lists every phrase with more than one match.
 - Still unverified at source: the FCA, YouGov and press pages cannot be opened from the build session, so the
   figures are checked by search only.
+- Review round 1 (editor 6, animator 6, retention 6.5, director 6): all four named the same faults. Each count
+  (69, 35, 11, 4, 1) flashed by in under a second; "my estimate" sat beside the 11; frame 0 was pale; the opening
+  was one picture for 25 seconds; nine places where type and a moving part crossed. Fixed: every count lands on its
+  word and holds 2.3 s or more with a strike card ("35 → 11"); five numbered discs play the game in the opening; a
+  tally page says which counts are surveyed and which are his estimate; a small "about N still in" chip on every
+  page that is not the block; each of the five things is shown large in the last window before it goes to the sill.
+- Review round 2: the two must-fixes all agreed on (a footnote over the balloon labels, "Morningstar measured it."
+  16 px from the right edge) came in with the round-1 fixes, so a fix needs its own still before the render.
+  Also fixed after round 2: the printed "That's it." (muted, it reads as the end 76 s early), the "Next: what I'm
+  setting up for 2027" banner at 46 px, the planner showing "2027" before it fills. Still time fell from 89 s to 45 s.
+- Overruled: the first-100k thumbnail in the end box (it shows a person); a red "£0" at the end of the month (the
+  voice says no figure there); motion "on twos" (not this video's look). Retention predicts 44% at 0:30, 32% at
+  1:00, 17% at 4:12, average view 1:45: read these against the real curve.
+- Next recording: one teaser, not seven, and step one by 0:12; half a second after each count; say "about" with
+  69, 35 and 11; step 5 opens on the £100,000 gap; no "That's it." before the end; a 20-second recap.
+Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
