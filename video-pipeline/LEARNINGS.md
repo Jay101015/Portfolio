@@ -981,3 +981,6 @@ retention side is still to be read at day 7.
 - For the next script: do not give the title's answer in the first line; open on the stake and hold the answer;
   his story before 1:00; three durations, not ten. Other videos at 0:30 for comparison: Gen Z house 62%,
   retire-a-millionaire-uk 53%, this one 43%, retire-1-million-uk 39%.
+- 25 Dec (Jeffrey, Studio): 705 views, about 2,000 thumbnail impressions. Views cannot be divided by impressions
+  to get a click rate: retire-1-million-uk had 514 views on 2.6k impressions at a 4.0% CTR, so most counted views
+  there were feed autoplays, not clicks. The thumbnail's score is the CTR figure beside the impressions; not read yet.
