@@ -1035,3 +1035,8 @@ retention side is still to be read at day 7.
 - Next recording: one teaser, not seven, and step one by 0:12; half a second after each count; say "about" with
   69, 35 and 11; step 5 opens on the £100,000 gap; no "That's it." before the end; a 20-second recap.
 Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
+- Thumbnail, 25 Dec: three drawn in code (steps, a lit window, a crowd) got "Try to use fair use images if you can,
+  your drawings are bad." Rule: no thumbnail art drawn in code; use real free-licence photos (the Gather real
+  material job, real/wanted.json) and compose from those. The fetcher now pauses and retries on 429 and can order
+  by relevance. Photos of identifiable people (runners with sponsor bibs) were left out; the commuters are cropped
+  to people seen from behind.

@@ -8,10 +8,14 @@ Other options:
 
 # Thumbnail
 
-Three options in private/thumbs/ (pick-sheet.png shows them side by side and at phone size):
-1. "99 STOP HERE. 1 GETS THIS." Five steps, people walking back down, one person at the top beside the gold.
-2. "99 GAVE UP. 1 DIDN'T." The block of flats from the video, one window lit with one person in it.
-3. "99 MISS OUT. 1 DOESN'T." A grey crowd looking up at one person on a stack of coins.
+Three options in private/thumbs/, made from free-licence photos (real/, credits in real/sources.json; real/make_thumbs.py
+builds them). pick-sheet.png shows them side by side and at phone size:
+1. "99 STOP HERE. 1 GETS THIS." Commuters at King's Cross in grey, a pile of gold bars beside them.
+2. "99 GAVE UP. 1 DIDN'T." The same commuters, and one figure leaping over two gold bars.
+3. "99 MISS THIS. 1 DOESN'T." The gold bars alone.
+
+Options 1 and 2 use a CC BY-SA photo, so this line goes in the description if one of them is used:
+Thumbnail photo: "Commuters walking past a train at London Kings Cross" by Will Melbourne, CC BY-SA 4.0, via Wikimedia Commons (cropped, in grey).
 
 # Description
 
