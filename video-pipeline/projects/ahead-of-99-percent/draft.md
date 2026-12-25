@@ -1,6 +1,6 @@
 # How to Get Ahead of 99% of People in 2027 (draft for Jeffrey to approve; no voice is made until he says yes)
 
-Read the plain text. Bold lines are section names and are not spoken. [BRACKETS] are things about you that I have guessed and you need to confirm or change. Sums: £300 a month, growing 7% a year, added monthly, worked out in code. Sources are in docs/research/ahead-of-99-percent.md.
+Read the plain text. Bold lines are section names and are not spoken. [BRACKETS] are what you will be doing in 2027 as I have guessed it: confirm or change them. Your own story and figures are not in this script (Jeffrey, 25 Dec: "We don't need my story, just what I will be doing"). Sums: £300 a month, growing 7% a year, added monthly, worked out in code. Sources are in docs/research/ahead-of-99-percent.md.
 
 **Opening: the game, not the answer**
 
@@ -8,9 +8,9 @@ Take a hundred people in this country. I'm going to cross off ninety-nine of the
 
 And none of the five is hard. You don't need a big salary for any of them. Most people still go out in the first three.
 
-I know, because I ran myself through it. I've got about twenty-two grand put away, which sounds alright, and I go out at step three.
+So watch for the step you go out on. Each one's got a real number on it, how many people in this country actually do it, and some of them surprised me.
 
-So watch for the step you go out on. I'll show you mine, and what I'm changing for twenty twenty-seven. And stay for the last one, because it costs you nothing and almost nobody does it.
+At the end I'll tell you exactly what I'm setting up for twenty twenty-seven. And stay for the last step, because it costs you nothing and almost nobody does it.
 
 **Step one: a thousand pounds you don't touch (100 down to 69)**
 
@@ -34,11 +34,11 @@ Same survey. Thirty-five people in a hundred hold any investments at all. So abo
 
 And here's the bit I find mad. Take the people who've got more than ten grand they could invest. Six in ten of them keep at least three quarters of it in cash.
 
-That's me, by the way. Eighteen of my twenty-two thousand is sat in savings. Four is invested. So I only just get through this one.
+Think about that. These are people who've done the hard part. They've got the money. And most of it is sat there.
 
 And I get why. Cash feels safe, because the number never goes down. I'm not telling you to empty your savings either. Money you need in the next few years belongs in savings. But money you won't touch for ten years has done a lot better invested, over most long stretches. That's history, it's not a promise.
 
-And invested doesn't have to mean picking shares. I don't pick any. [Most of what I've got invested is in one fund that tracks the S&P 500], which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
+And invested doesn't have to mean picking shares. I don't pick any. [What I'm using is one fund that tracks the S&P 500], which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
 
 You put it inside a stocks and shares ISA, so anything it grows by is yours and not the taxman's. Everyone gets a twenty thousand pound ISA allowance each tax year, and whatever you don't use by the fifth of April is just gone. Most of us are nowhere near twenty grand, and that's fine. The point is to have one open with something in it.
 
@@ -50,9 +50,9 @@ This is the big cut. J.P. Morgan's investing business looked at this, and only e
 
 And even among the people who do invest, fewer than one in four have it set up to go out automatically.
 
-So thirty-five becomes eleven. And this is where I go out.
+So thirty-five becomes eleven.
 
-I put away between a thousand and fifteen hundred a month. But I'll be straight with you, [right now it lands in savings, and it only gets invested when I get round to moving it]. That's not this step.
+And loads of people nearly do this one. They save every month, it lands in a savings account, and it gets invested when they get round to moving it. Which is hardly ever. That's not this step.
 
 This step is a standing order, the day after payday, into the same boring fund every month. So there's no decision to make.
 
@@ -82,13 +82,13 @@ And it's not usually laziness. It's one of two things. Either something breaks a
 
 And it will drop. Stay invested long enough and you get a year where the account is down twenty percent. On ten grand that's two thousand pounds gone off the screen, and every headline is telling you it's going to get worse. That's the moment. That's the one that takes people out.
 
-I've done the second one. I turned about three grand into eleven in crypto, watched it slide to four and a half, and sold. Pure emotion.
+And think about what selling there actually does. It turns a number on a screen into a real loss. And then you've got a second decision to make, which is when to get back in. Most people get back in after it's already gone up again.
 
 And that has a price even in ordinary funds. Morningstar measured it in America, over the ten years to the end of twenty twenty-five. The average investor made about one point two percent a year less than the funds they were actually in. Same funds. They just kept moving in and out at the wrong times.
 
 One point two doesn't sound like much. On three hundred a month over twenty years, it's about twenty-one thousand pounds. For fiddling.
 
-So the rule I'm setting myself is dull. [I look at it four times a year], and I don't sell because of a headline.
+So the rule I'm setting myself for next year is dull. [I look at it four times a year], and I don't sell because of a headline.
 
 **Step five: the pay rise (4 down to 1)**
 
@@ -118,11 +118,11 @@ And if three hundred a month isn't happening right now, do it with fifty. I mean
 
 So it's not the amount that puts you ahead. It's that hardly anyone does all five in the same year.
 
-**Me, in 2027**
+**What I'm doing in 2027**
 
-So, me. I get through one and two, and I go out at three.
+So here's what I'm setting up for twenty twenty-seven. It's the same five.
 
-For twenty twenty-seven I'm fixing that one. [A standing order, the day after payday, straight into the S&P 500, before I've had a chance to think about it. And when my pay goes up, it goes up that month.]
+[The thousand stays where it is, in its own account, and I don't touch it. There's a standing order going out the day after payday, straight into the S&P 500, before I've had a chance to think about it. I look at it four times a year and that's it. And when my pay goes up, the standing order goes up that month.]
 
 I'm not a financial adviser. I'm just telling you what I'm doing, and I'll show you on here whether I actually did it.
 
