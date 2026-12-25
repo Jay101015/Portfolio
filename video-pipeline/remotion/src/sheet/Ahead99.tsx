@@ -770,7 +770,7 @@ const Step4: React.FC<{t: number}> = ({t}) => {
     // three lists of New Year's resolutions: one is kept, two are dropped
     return (
       <AbsoluteFill>
-        <Head t={t} a={yg - 0.15} k="Step 4 of 5 · what the estimate is built on" big="New Year&rsquo;s resolutions" b={yg} />
+        <Head t={t} a={yg - 1} k="Step 4 of 5 · what the estimate is built on" big="New Year&rsquo;s resolutions" b={yg} />
         <Svg>
           {[0, 1, 2].map((i) => {
             const pop = bounce((t - yg - i * 0.18) / 0.45), kept = i === 0, d = t >= third ? ease((t - third - i * 0.25) / 0.6) : 0;
