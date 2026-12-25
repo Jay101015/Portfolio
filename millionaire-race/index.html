@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Race to £1M</title>
+<meta name="claude:search" content="A simulator that searches 252 routes to a net worth of £1 million in the UK from a small starting sum, covering careers, businesses and investments. Three risk personas (cautious, balanced, bold) each get the best plan for their appetite, with years to reach the target and the odds. Change the starting money, salary, living costs and business assumptions and re-run. A wealth-building Monte Carlo calculator with plan cards, a probability chart and a route league table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a working tool. Inputs in one row on top, the verdict, three plan cards
+   side by side, then one chart and one league table, with assumptions folded at the end. */
+:root {
+  --bg: #f1f4f2;
+  --surface: #ffffff;
+  --ink: #16211d;
+  --muted: #5b6863;
+  --line: #d9e0dc;
+  --accent: #0b5c4a;
+  --accent-ink: #ffffff;
+  --warn: #a4510a;
+  --s-cautious: #257de0;
+  --s-balanced: #f47230;
+  --s-bold: #00b894;
+  --font-display: "Bricolage Grotesque", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #101412; --surface: #191919; --ink: #ecf1ee; --muted: #9aa6a1; --line: #2d3531;
+    --accent: #58c9ae; --accent-ink: #06241c; --warn: #e9a15c;
+    --s-cautious: #338ced; --s-balanced: #e76624; --s-bold: #00a888;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101412; --surface: #191919; --ink: #ecf1ee; --muted: #9aa6a1; --line: #2d3531;
+  --accent: #58c9ae; --accent-ink: #06241c; --warn: #e9a15c;
+  --s-cautious: #338ced; --s-balanced: #e76624; --s-bold: #00a888;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 16px/1.5 var(--font-body); font-variant-numeric: tabular-nums;
+}
+main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 56px; display: flex; flex-direction: column; gap: 22px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; font-weight: 600; }
+h3 { font-size: 1.15rem; font-weight: 600; }
+p { margin: 0; }
+.lede { max-width: 65ch; color: var(--muted); margin-top: 8px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+
+/* inputs */
+form { display: flex; flex-wrap: wrap; gap: 14px 16px; align-items: flex-end; }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 132px; flex: 1 1 132px; }
+.field label { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+input[type="number"], select {
+  font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 8px 10px; width: 100%;
+}
+.check { display: flex; align-items: center; gap: 8px; flex: 1 1 180px; padding-bottom: 9px; font-size: 0.9rem; }
+button {
+  font: 600 1rem var(--font-body); color: var(--accent-ink); background: var(--accent);
+  border: 0; border-radius: 6px; padding: 10px 18px; cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: progress; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#progress { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; margin-top: 14px; visibility: hidden; }
+#progress.on { visibility: visible; }
+#bar { height: 100%; width: 0; background: var(--accent); }
+#status { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+/* verdict */
+#verdict { border-left: 4px solid var(--accent); }
+#verdict h2 { margin-bottom: 6px; }
+#verdict p { max-width: 75ch; }
+#verdict p + p { margin-top: 6px; color: var(--muted); }
+
+/* plan cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 12px; border-top: 4px solid var(--key); }
+.card .who { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.pill { font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--accent); color: var(--accent); white-space: nowrap; }
+.judged { font-size: 0.82rem; color: var(--muted); }
+.card ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 0.93rem; }
+.years { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
+.years div { display: flex; flex-direction: column; }
+.years b { font: 700 1.5rem var(--font-display); line-height: 1.1; }
+.years span, .odds dt { font-size: 0.76rem; color: var(--muted); }
+.odds { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin: 0; font-size: 0.9rem; }
+.odds dd { margin: 0; text-align: right; font-weight: 500; }
+
+/* chart */
+.chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; align-items: baseline; margin-bottom: 4px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.85rem; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 16px; height: 0; border-top: 3px solid var(--key); border-radius: 2px; }
+.sub { font-size: 0.88rem; color: var(--muted); max-width: 70ch; }
+#chartWrap { position: relative; margin-top: 10px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font: 400 12px var(--font-body); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.grid { stroke: var(--line); stroke-width: 1; }
+.series { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.dot { stroke: var(--surface); stroke-width: 2; }
+#hair { stroke: var(--muted); stroke-width: 1; visibility: hidden; }
+#tip {
+  position: absolute; top: 0; left: 0; pointer-events: none; visibility: hidden; min-width: 150px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+  font-size: 0.82rem; box-shadow: 0 4px 14px rgb(0 0 0 / 0.14);
+}
+#tip .t { color: var(--muted); margin-bottom: 4px; }
+#tip .r { display: flex; align-items: center; gap: 6px; }
+#tip .r i { width: 12px; border-top: 3px solid var(--key); }
+#tip .r b { margin-left: auto; padding-left: 12px; }
+#tip .r span { color: var(--muted); }
+
+/* tables */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th, td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 500; color: var(--muted); font-size: 0.78rem; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 260px; }
+details summary { cursor: pointer; font-weight: 500; }
+details[open] summary { margin-bottom: 12px; }
+.notes { display: flex; flex-direction: column; gap: 8px; max-width: 75ch; font-size: 0.92rem; }
+.notes ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.small { font-size: 0.82rem; color: var(--muted); max-width: 80ch; }
+.stale { opacity: 0.45; transition: opacity 0.2s; }
+@media (prefers-reduced-motion: reduce) { .stale { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Race to £1M</h1>
+    <p class="lede">Three people start in the UK in 2026 with the same money. Each picks the route that suits their appetite for risk. The model tries every combination of career, business and investment, plays each one out thousands of times, and shows who gets to £1 million first.</p>
+  </header>
+
+  <section class="panel" aria-label="Your starting point">
+    <form id="inputs">
+      <div class="field"><label for="startCapital">Starting money (£)</label><input type="number" id="startCapital" min="0" step="500" value="5000"></div>
+      <div class="field"><label for="startSalary">Current salary (£ a year)</label><input type="number" id="startSalary" min="12000" step="1000" value="38000"></div>
+      <div class="field"><label for="livingCosts">Living costs (£ a month)</label><input type="number" id="livingCosts" min="500" step="50" value="1850"></div>
+      <div class="field"><label for="lifestyleCreep">Share of each pay rise you spend</label>
+        <select id="lifestyleCreep"><option value="0.1">10% (very frugal)</option><option value="0.3" selected>30%</option><option value="0.5">50%</option><option value="0.7">70%</option></select></div>
+      <div class="field"><label for="businessOptimism">Business outlook</label>
+        <select id="businessOptimism"><option value="0.7">Pessimistic</option><option value="1" selected>Base case</option><option value="1.4">Optimistic</option></select></div>
+      <div class="field"><label for="sims">Futures per route</label>
+        <select id="sims"><option value="200">200 (fast)</option><option value="500" selected>500</option><option value="1500">1,500 (slow)</option></select></div>
+      <label class="check" for="countPension"><input type="checkbox" id="countPension" checked> Count workplace pension towards the £1M</label>
+      <button type="submit" id="run">Run the race</button>
+    </form>
+    <div id="progress"><div id="bar"></div></div>
+    <p id="status"></p>
+  </section>
+
+  <div id="results">
+    <section class="panel" id="verdict"></section>
+  </div>
+  <section class="cards" id="cards"></section>
+
+  <section class="panel">
+    <div class="chart-head">
+      <h2>Chance of having reached £1M, year by year</h2>
+      <div class="legend" id="legend"></div>
+    </div>
+    <p class="sub" id="chartNote"></p>
+    <div id="chartWrap">
+      <svg id="chart" viewBox="0 0 960 380" role="img" aria-label="Line chart of the chance each persona has reached one million pounds by each year"></svg>
+      <div id="tip"></div>
+    </div>
+    <details style="margin-top:12px"><summary>Show the chart as a table</summary><div class="scroll"><table id="chartTable"></table></div></details>
+  </section>
+
+  <section class="panel">
+    <h2>Fastest routes in the typical future</h2>
+    <p class="sub" style="margin:4px 0 12px">The top 12 of every route tested, ignoring risk limits. Years to £1M; a dash means not reached within 40 years.</p>
+    <div class="scroll"><table id="league"></table></div>
+  </section>
+
+  <section class="panel">
+    <details>
+      <summary>What the model assumes</summary>
+      <div class="notes" id="assumptions"></div>
+    </details>
+  </section>
+
+  <p class="small">This is a simulation for comparing routes. It is not a forecast and not financial advice. Business success rates, pay growth after retraining and investment returns are judgement calls; change the inputs to see how much the answer depends on them. All amounts are in today's pounds.</p>
+</main>
+
+<script src="engine.js"></script>
+<script src="default-results.js"></script>
+<script>
+(function () {
+  "use strict";
+  const E = window.RaceEngine;
+  const $ = (id) => document.getElementById(id);
+  const KEYS = { cautious: "var(--s-cautious)", balanced: "var(--s-balanced)", bold: "var(--s-bold)" };
+  const yrs = (v) => (v == null ? "–" : v.toFixed(1));
+  const pct = (v) => (v > 0 && v < 0.005 ? "<1%" : Math.round(v * 100) + "%");
+  const money = (v) => "£" + Math.round(v).toLocaleString("en-GB");
+
+  function el(tag, attrs, text) {
+    const n = document.createElement(tag);
+    for (const k in attrs || {}) n.setAttribute(k, attrs[k]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function svgEl(tag, attrs) {
+    const n = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const k in attrs || {}) n.setAttribute(k, attrs[k]);
+    return n;
+  }
+
+  // ------------------------------------------------------------- verdict
+  function renderVerdict(s) {
+    const box = $("verdict"); box.replaceChildren();
+    const by = Object.fromEntries(s.picks.map((p) => [p.key, p]));
+    const w = by[s.winner];
+    const reached = w.stats.p50 != null;
+    box.append(el("h2", null, reached
+      ? w.name + " gets there first in the typical future: " + yrs(w.stats.p50) + " years"
+      : "Nobody reaches " + money(s.cfg.target) + " in the typical future"));
+    const others = s.picks.filter((p) => p !== w)
+      .map((p) => p.name + " takes " + (p.stats.p50 == null ? "more than " + s.cfg.horizonYears : yrs(p.stats.p50)) + " years").join(" and ");
+    box.append(el("p", null, others + ". Doing nothing special (same job, index funds) takes " +
+      (s.baseline.p50 == null ? "more than " + s.cfg.horizonYears : yrs(s.baseline.p50)) + " years in the typical future."));
+    const fastest = s.picks.slice().sort((a, b) => (a.stats.p10 ?? 999) - (b.stats.p10 ?? 999))[0];
+    box.append(el("p", null, "With luck on its side, the fastest plan is " + fastest.name + "'s: 1 future in 10 reaches the target within " +
+      yrs(fastest.stats.p10) + " years. " + s.routes + " routes were tested, " + s.cfg.sims.toLocaleString("en-GB") + " futures each."));
+  }
+
+  // --------------------------------------------------------------- cards
+  function renderCards(s) {
+    const wrap = $("cards"); wrap.replaceChildren();
+    for (const p of s.picks) {
+      const c = el("article", { class: "panel card", style: "--key:" + KEYS[p.key] });
+      const who = el("div", { class: "who" });
+      who.append(el("h3", null, p.name));
+      if (p.key === s.winner && p.stats.p50 != null) who.append(el("span", { class: "pill" }, "First in the typical future"));
+      c.append(who, el("p", { class: "judged" }, "Picks the route that is fastest " + p.luck + "."));
+      const ol = el("ol");
+      p.steps.forEach((t) => ol.append(el("li", null, t)));
+      c.append(ol);
+      const y = el("div", { class: "years" });
+      [["Lucky", p.stats.p10], ["Typical", p.stats.p50], ["Unlucky", p.stats.p90]].forEach(([k, v]) => {
+        const d = el("div");
+        d.append(el("b", null, v == null ? "40+" : yrs(v)), el("span", null, k + ", years"));
+        y.append(d);
+      });
+      c.append(y);
+      const dl = el("dl", { class: "odds" });
+      [["£1M within 10 years", pct(p.stats.within10)], ["Within 15 years", pct(p.stats.within15)],
+       ["Within 20 years", pct(p.stats.within20)], ["Runs out of cash at some point", pct(p.stats.wipeOut)]]
+        .forEach(([k, v]) => dl.append(el("dt", null, k), el("dd", null, v)));
+      c.append(dl);
+      wrap.append(c);
+    }
+  }
+
+  // --------------------------------------------------------------- chart
+  const W = 960, H = 380, M = { l: 46, r: 18, t: 14, b: 40 };
+  function renderChart(s) {
+    const svg = $("chart"); svg.replaceChildren();
+    const years = s.cfg.horizonYears;
+    const x = (y) => M.l + (y / years) * (W - M.l - M.r);
+    const yy = (v) => H - M.b - v * (H - M.t - M.b);
+    for (let g = 0; g <= 4; g++) {
+      const v = g / 4;
+      svg.append(svgEl("line", { class: "grid", x1: M.l, x2: W - M.r, y1: yy(v), y2: yy(v) }));
+      const t = svgEl("text", { x: M.l - 8, y: yy(v) + 4, "text-anchor": "end" }); t.textContent = v * 100 + "%"; svg.append(t);
+    }
+    for (let y = 0; y <= years; y += 5) {
+      const t = svgEl("text", { x: x(y), y: H - M.b + 18, "text-anchor": "middle" }); t.textContent = y; svg.append(t);
+    }
+    const xl = svgEl("text", { x: (M.l + W - M.r) / 2, y: H - 4, "text-anchor": "middle" }); xl.textContent = "Years from now"; svg.append(xl);
+    for (const p of s.picks) {
+      const d = p.curve.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + yy(v).toFixed(1)).join("");
+      svg.append(svgEl("path", { class: "series", d, style: "stroke:" + KEYS[p.key] }));
+    }
+    const hair = svgEl("line", { id: "hair", y1: M.t, y2: H - M.b }); svg.append(hair);
+    const dots = s.picks.map((p) => { const c = svgEl("circle", { class: "dot", r: 5, style: "fill:" + KEYS[p.key], visibility: "hidden" }); svg.append(c); return c; });
+    const hit = svgEl("rect", { x: M.l, y: M.t, width: W - M.l - M.r, height: H - M.t - M.b, fill: "transparent", tabindex: 0, "aria-label": "Chart area. Use left and right arrow keys to read values." });
+    svg.append(hit);
+
+    const tip = $("tip");
+    let at = 10;
+    function show(year) {
+      at = Math.max(0, Math.min(years, year));
+      hair.setAttribute("x1", x(at)); hair.setAttribute("x2", x(at)); hair.style.visibility = "visible";
+      tip.replaceChildren(el("div", { class: "t" }, "By year " + at));
+      s.picks.forEach((p, i) => {
+        dots[i].setAttribute("cx", x(at)); dots[i].setAttribute("cy", yy(p.curve[at])); dots[i].setAttribute("visibility", "visible");
+        const r = el("div", { class: "r", style: "--key:" + KEYS[p.key] });
+        r.append(el("i"), el("span", null, p.name), el("b", null, pct(p.curve[at])));
+        tip.append(r);
+      });
+      const box = svg.getBoundingClientRect(), px = (x(at) / W) * box.width;
+      tip.style.visibility = "visible";
+      const tw = tip.offsetWidth;
+      tip.style.transform = "translate(" + (px + 14 + tw > box.width ? px - tw - 14 : px + 14) + "px, 12px)";
+    }
+    function hide() { tip.style.visibility = "hidden"; hair.style.visibility = "hidden"; dots.forEach((d) => d.setAttribute("visibility", "hidden")); }
+    hit.addEventListener("pointermove", (e) => {
+      const box = svg.getBoundingClientRect();
+      show(Math.round((((e.clientX - box.left) / box.width) * W - M.l) / (W - M.l - M.r) * years));
+    });
+    hit.addEventListener("pointerleave", hide);
+    hit.addEventListener("focus", () => show(at));
+    hit.addEventListener("blur", hide);
+    hit.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { show(at + 1); e.preventDefault(); }
+      if (e.key === "ArrowLeft") { show(at - 1); e.preventDefault(); }
+    });
+
+    const legend = $("legend"); legend.replaceChildren();
+    s.picks.forEach((p) => { const sp = el("span", { style: "--key:" + KEYS[p.key] }); sp.append(el("i"), document.createTextNode(p.name)); legend.append(sp); });
+    const same = s.duels.filter((d) => d.same).map((d) => d.a + " and " + d.b);
+    $("chartNote").textContent = "Each line is the share of simulated futures in which that persona's plan has hit the target by that year. A steep early rise means a fast plan; a line that flattens below 100% means some futures never get there." +
+      (same.length ? " " + same.join("; ") + " chose the same route, so their lines overlap." : "");
+
+    const table = $("chartTable"); table.replaceChildren();
+    const head = el("tr"); head.append(el("th", null, "By year"));
+    s.picks.forEach((p) => head.append(el("th", null, p.name)));
+    table.append(head);
+    for (let y = 5; y <= years; y += 5) {
+      const tr = el("tr"); tr.append(el("td", null, String(y)));
+      s.picks.forEach((p) => tr.append(el("td", null, pct(p.curve[y]))));
+      table.append(tr);
+    }
+  }
+
+  // -------------------------------------------------------------- league
+  function renderLeague(s) {
+    const table = $("league"); table.replaceChildren();
+    const head = el("tr");
+    ["Route", "Lucky", "Typical", "Unlucky", "£1M in 10 years", "Runs out of cash"].forEach((h) => head.append(el("th", null, h)));
+    table.append(head);
+    s.top.forEach((r) => {
+      const tr = el("tr");
+      tr.append(el("td", null, r.steps.join(" → ")), el("td", null, yrs(r.stats.p10)), el("td", null, yrs(r.stats.p50)),
+        el("td", null, yrs(r.stats.p90)), el("td", null, pct(r.stats.within10)), el("td", null, pct(r.stats.wipeOut)));
+      table.append(tr);
+    });
+  }
+
+  // --------------------------------------------------------- assumptions
+  function renderAssumptions() {
+    const box = $("assumptions");
+    const list = (title, items) => { const ul = el("ul"); items.forEach((t) => ul.append(el("li", null, t))); box.append(el("p", null, title), ul); };
+    box.append(el("p", null, "A person counts as a millionaire when savings, investments, property equity, pension (if ticked) and the after-tax sale value of any business add up to the target. Business value is counted at 70% of an estimated sale price."));
+    list("How the personas choose", E.PERSONAS.map((p) => p.name + ": fastest route " + p.luck + (p.maxWipeOut < 1 ? ", with at most a " + pct(p.maxWipeOut) + " chance of running out of cash." : ", with no limit on risk.")));
+    list("Careers (pay growth above inflation)", [
+      "Same job: +1.5% a year.",
+      "Promotions and switching employers: +6% a year up to a ceiling near £75,000.",
+      "Retraining: £3,000 and 12 months, 55% chance of a job at £50,000 that then grows 9% a year to a ceiling near £105,000. Otherwise the promotions path.",
+    ]);
+    list("Businesses (chance of first customers, typical monthly profit ceiling, chance of failing each year)",
+      Object.values(E.BUSINESSES).map((b) => b.label + ": " + pct(b.traction) + " within " + b.window + " months, " + money(b.ceilingMedian) + ", " + pct(b.failPerYear) + ". " +
+        (b.saleMultiple ? "Sells for about " + b.saleMultiple + " times yearly profit." : "No sale value.")));
+    list("Running a business", [
+      "A side business grows more slowly, peaks at 45% of its full-time size and slows career progress.",
+      "Up to three attempts, each a little more likely to work than the last.",
+      "Going full-time means living on savings until the business pays. If the money runs out, it closes and the founder goes back to a job.",
+    ]);
+    list("Where the money is kept (yearly return above inflation, typical swing)", [
+      "Global index funds: 5%, swing 16%. The first £20,000 a year goes in an ISA.",
+      "Rental property with a mortgage: 8% on the cash put in, swing 20%, bought in £45,000 chunks with 20% lost to stamp duty and fees.",
+      "Speculative bets: 4% on average, swing 70%. Most futures lose money; a few win big.",
+    ]);
+    list("Tax", ["Income tax, National Insurance, corporation tax and dividend tax at 2026/27 rates for England, Wales and Northern Ireland.", "Business sales taxed at 18%."]);
+  }
+
+  function render(s) {
+    renderVerdict(s); renderCards(s); renderChart(s); renderLeague(s);
+  }
+
+  // ----------------------------------------------------------------- run
+  function readInputs() {
+    const n = (id) => Number($(id).value);
+    return {
+      startCapital: Math.max(0, n("startCapital")), startSalary: Math.max(12000, n("startSalary")),
+      livingCosts: Math.max(500, n("livingCosts")), lifestyleCreep: n("lifestyleCreep"),
+      businessOptimism: n("businessOptimism"), sims: n("sims"), countPension: $("countPension").checked,
+    };
+  }
+  let running = false;
+  $("inputs").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (running) return;
+    running = true;
+    const search = E.createSearch(readInputs());
+    const stale = [$("results"), $("cards")];
+    stale.forEach((n) => n.classList.add("stale"));
+    $("run").disabled = true; $("progress").classList.add("on"); $("bar").style.width = "0";
+    $("status").textContent = "Testing " + search.total + " routes…";
+    function tick() {
+      let out;
+      try { out = search.step(4); }
+      catch (err) { finish("The run failed: " + err.message + ". Check the inputs and try again."); return; }
+      $("bar").style.width = (search.done / search.total) * 100 + "%";
+      if (!out) { setTimeout(tick, 0); return; }
+      render(E.summarise(out));
+      finish("Showing your inputs. Results shift slightly between runs with fewer futures per route.");
+    }
+    function finish(msg) {
+      running = false; $("run").disabled = false; $("progress").classList.remove("on");
+      stale.forEach((n) => n.classList.remove("stale")); $("status").textContent = msg;
+    }
+    setTimeout(tick, 30);
+  });
+
+  renderAssumptions();
+  if (window.RACE_DEFAULT) {
+    render(window.RACE_DEFAULT);
+    $("status").textContent = "Showing the base case: £5,000 start, £38,000 salary. Change the inputs and run the race again.";
+  } else {
+    $("inputs").requestSubmit();
+  }
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
