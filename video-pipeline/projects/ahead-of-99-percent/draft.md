@@ -1,6 +1,6 @@
 # How to Get Ahead of 99% of People in 2027 (draft for Jeffrey to approve; no voice is made until he says yes)
 
-Read the plain text. Bold lines are section names and are not spoken. [BRACKETS] are what you will be doing in 2027 as I have guessed it: confirm or change them. Your own story and figures are not in this script (Jeffrey, 25 Dec: "We don't need my story, just what I will be doing"). Sums: £300 a month, growing 7% a year, added monthly, worked out in code. Sources are in docs/research/ahead-of-99-percent.md.
+Read the plain text. Bold lines are section names and are not spoken. [BRACKETS] were what you will be doing in 2027 as I guessed it; they are voiced as written after "Start working on the new video" (26 Dec), and a chunk can be re-made if one is wrong. Your own story and figures are not in this script (Jeffrey, 25 Dec: "We don't need my story, just what I will be doing"). Sums: £300 a month, growing 7% a year, added monthly, worked out in code. Sources are in docs/research/ahead-of-99-percent.md.
 
 **Opening: the game, not the answer**
 
@@ -38,7 +38,7 @@ Think about that. These are people who've done the hard part. They've got the mo
 
 And I get why. Cash feels safe, because the number never goes down. I'm not telling you to empty your savings either. Money you need in the next few years belongs in savings. But money you won't touch for ten years has done a lot better invested, over most long stretches. That's history, it's not a promise.
 
-And invested doesn't have to mean picking shares. I don't pick any. [What I'm using is one fund that tracks the S&P 500], which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
+And invested doesn't have to mean picking shares. I don't pick any. What I'm using is one fund that tracks the S&P 500, which is five hundred of the biggest American companies in one go. It's boring, it's broad, and it does the heavy lifting. A fund like that charges a small fraction of one percent a year.
 
 You put it inside a stocks and shares ISA, so anything it grows by is yours and not the taxman's. Everyone gets a twenty thousand pound ISA allowance each tax year, and whatever you don't use by the fifth of April is just gone. Most of us are nowhere near twenty grand, and that's fine. The point is to have one open with something in it.
 
@@ -46,7 +46,7 @@ You put it inside a stocks and shares ISA, so anything it grows by is yours and 
 
 Step three. You invest every month, and it happens without you.
 
-This is the big cut. J.P. Morgan's investing business looked at this, and only eleven percent of UK adults invest consistently. Eleven in a hundred.
+This is the big cut. J.P. Morgan's investing business looked at this, and only eleven percent of UK adults say they invest regularly. Eleven in a hundred.
 
 And even among the people who do invest, fewer than one in four have it set up to go out automatically.
 
@@ -88,7 +88,7 @@ And that has a price even in ordinary funds. Morningstar measured it in America,
 
 One point two doesn't sound like much. On three hundred a month over twenty years, it's about twenty-one thousand pounds. For fiddling.
 
-So the rule I'm setting myself for next year is dull. [I look at it four times a year], and I don't sell because of a headline.
+So the rule I'm setting myself for next year is dull. I look at it four times a year, and I don't sell because of a headline.
 
 **Step five: the pay rise (4 down to 1)**
 
@@ -122,7 +122,7 @@ So it's not the amount that puts you ahead. It's that hardly anyone does all fiv
 
 So here's what I'm setting up for twenty twenty-seven. It's the same five.
 
-[The thousand stays where it is, in its own account, and I don't touch it. There's a standing order going out the day after payday, straight into the S&P 500, before I've had a chance to think about it. I look at it four times a year and that's it. And when my pay goes up, the standing order goes up that month.]
+The thousand stays where it is, in its own account, and I don't touch it. There's a standing order going out the day after payday, straight into the S&P 500, before I've had a chance to think about it. I look at it four times a year and that's it. And when my pay goes up, the standing order goes up that month.
 
 I'm not a financial adviser. I'm just telling you what I'm doing, and I'll show you on here whether I actually did it.
 

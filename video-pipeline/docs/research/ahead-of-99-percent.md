@@ -36,3 +36,15 @@ Links:
 - https://yougov.com/en-gb/articles/56200-what-new-years-resolutions-are-britons-making-for-2027
 - https://www.morningstar.com/business/insights/research/mind-the-gap
 - https://taxscape.deloitte.com/uk-budget/budget-2026/measures-budget-2026/retaining-the-cash-isa-limit-at-20000.aspx
+
+Second check, 26 December 2026 (before any voice is made):
+- The source pages cannot be opened from the build session (www.fca.org.uk, yougov.com, ifamagazine.com and the
+  other press hosts are outside its network). Checked again by search only.
+- J.P. Morgan Personal Investing, wording found: "Only 11% of adults say they are investing regularly despite 28%
+  recognising that this is a top habit of financially successful people"; "less than a quarter of UK investors
+  (23%) had automated these investments". A J.P. Morgan release in the same results describes a survey of 2,000 UK
+  adults, 5 to 8 June 2026; it is not certain that this is the same release. The script now says "say they invest
+  regularly", not "invest consistently".
+- FCA: "1 in 10 people have no cash savings, and another fifth have less than £1000 put aside" is the FCA's own
+  wording in a second release. The 35% holding any investment is still from AJ Bell's commentary only; the FCA's
+  consumer-investments slides and Annex A hold the figure. Jeffrey or anyone with a browser can confirm it there.
