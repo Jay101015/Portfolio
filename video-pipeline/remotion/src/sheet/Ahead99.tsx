@@ -142,7 +142,7 @@ const Block: React.FC<{t: number; by?: number; v?: (id: number) => number; ghost
             <rect x={x} y={top - 62} width={46} height={50} fill="#e8ecf3" stroke={LINE} strokeWidth={5} />
             <rect x={x - 6} y={top - 72} width={58} height={12} rx={3} fill="#cfd6e2" stroke={LINE} strokeWidth={5} />
             {i % 2 === 0 ? <path d={`M${x + 120} ${top - 14} v-70 m-22 14 h44 m-34 16 h24`} fill="none" stroke={LINE} strokeWidth={4} strokeLinecap="round" /> : null}
-            {i % 2 === 1 ? [0, 1, 2].map((j) => {
+            {i === 3 ? [0, 1, 2].map((j) => {
               const q = (t * 0.33 + j / 3 + i * 0.2) % 1; // smoke: somebody is home
               return <circle key={j} cx={x + 23 + Math.sin(q * 5 + j) * 14 + q * 26} cy={top - 84 - q * 120} r={10 + q * 20} fill="#e8ecf3" stroke="#c4ccd9" strokeWidth={3} opacity={(1 - q) * 0.95} />;
             }) : null}
@@ -363,9 +363,9 @@ const Opening: React.FC<{t: number}> = ({t}) => {
 // the page a step opens on: its number, the same token the comment question ends on
 const StepCard: React.FC<{t: number; a: number; n: number; note?: string; noteAt?: number}> = ({t, a, n, note, noteAt}) => (
   <AbsoluteFill>
-    <div style={{...T, left: 420, top: 330, width: 420, height: 420, lineHeight: '404px', textAlign: 'center', borderRadius: 220, fontSize: 250, background: n === 5 ? GRN : HI, border: `10px solid ${LINE}`, transform: `scale(${bounce((t - a + 0.2) / 0.45)}) rotate(${Math.sin(t * 3) * 2}deg)`}}>{n}</div>
-    <div style={{...T, left: 930, top: 440, fontSize: 130, opacity: up(t, a - 0.1, 0.2)}}>Step {n}</div>
-    <div style={{...S, left: 936, top: 590, fontSize: 52, opacity: up(t, a - 0.1, 0.2)}}>of 5</div>
+    <div style={{...T, left: 420, top: 330, width: 420, height: 420, lineHeight: '404px', textAlign: 'center', borderRadius: 220, fontSize: 250, background: n === 5 ? GRN : HI, border: `10px solid ${LINE}`, transform: `scale(${0.55 + 0.45 * bounce((t - a + 0.3) / 0.45)}) rotate(${Math.sin(t * 3) * 2}deg)`}}>{n}</div>
+    <div style={{...T, left: 930, top: 440, fontSize: 130}}>Step {n}</div>
+    <div style={{...S, left: 936, top: 590, fontSize: 52}}>of 5</div>
     {note && noteAt !== undefined && t >= noteAt ? <div style={{...T, left: 1090, top: 586, fontSize: 52, color: GRNINK}}>{note}</div> : null}
   </AbsoluteFill>
 );
@@ -591,8 +591,8 @@ const Step3: React.FC<{t: number}> = ({t}) => {
     return (
       <AbsoluteFill>
         <Head t={t} a={s3} k="Step 3 of 5" big="Every month, on its own" b={every} />
-        <Svg><At x={550} y={380}><Timer t={t} d={[1, 1, 1]} lid={1} /></At>{drip(without, 1.1, 960, 770)}</Svg>
-        <Tx t={t} a={without} x={0} w={1920} align="center" y={950} size={56}>It happens without you.</Tx>
+        <Svg><At x={450} y={330} s={1.25}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={1} /></At>{drip(without, 1.1, 962, 810, 120)}</Svg>
+        <Tx t={t} a={without} x={0} w={1920} align="center" y={950} size={64}>It happens without you.</Tx>
       </AbsoluteFill>
     );
   }
@@ -738,7 +738,7 @@ const Paper: React.FC<{x: number; y: number; r: number; s?: number}> = ({x, y, r
 );
 const Step4: React.FC<{t: number}> = ({t}) => {
   const s4 = A('step four', 2), still = A("you're still doing it"), decm = A('in december'), honest = A('i have to be honest'), stops = A('the proper counting stops here'), nobody = A('nobody surveys');
-  const est = A('my estimate'), yg = A('you gov asks'), third = A('about a third kept'), four = A('eleven becomes about four', 1, true) - 0.3;
+  const est = A('my estimate'), yg = A('you gov asks'), made = A('of the people who made one'), third = A('about a third kept'), athird = A('a third', 2), inv = A('if investors are anything like'), four = A('eleven becomes about four', 1, true) - 0.3;
   const lazy = A("it's not usually laziness"), two = A("it's one of two things"), breaks = A('something breaks'), need = A('you need the money'), s1 = A('which is what the thousand pounds');
   const drops = A('or the market drops'), red = A("everything's red"), will = A('and it will drop'), d20 = A('down twenty percent'), k2 = A('two thousand pounds gone'), head = A('every headline'), moment = A("that's the moment"), takes = A('takes people out');
   const sell = A('what selling there'), num = A('turns a number'), real = A('a real loss'), second = A('a second decision'), getin = A('most people get back in'), back = A("after it's already gone up again"), price = A('that has a price');
@@ -766,6 +766,37 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       </AbsoluteFill>
     );
   }
+  if (t >= yg - 0.15 && t < inv - 0.2) {
+    // three lists of New Year's resolutions: one is kept, two are dropped
+    return (
+      <AbsoluteFill>
+        <Head t={t} a={yg - 0.15} k="Step 4 of 5 · what the estimate is built on" big="New Year&rsquo;s resolutions" b={yg} />
+        <Svg>
+          {[0, 1, 2].map((i) => {
+            const pop = bounce((t - yg - i * 0.18) / 0.45), kept = i === 0, d = t >= third ? ease((t - third - i * 0.25) / 0.6) : 0;
+            return (
+              <g key={i} transform={`translate(${330 + i * 440} ${300 + (kept ? -14 * d : 46 * d)}) rotate(${kept ? 0 : (i === 1 ? -5 : 6) * d}) scale(${pop})`} opacity={kept ? 1 : 1 - 0.45 * d}>
+                <rect x={0} y={0} width={360} height={470} rx={16} fill={kept ? '#fff' : d > 0.5 ? '#e8ecf3' : '#fff'} {...K} />
+                <rect x={0} y={0} width={360} height={74} rx={16} fill={LINE} />
+                <text x={180} y={52} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={40} fill="#fff" opacity={t >= made ? 1 : 0}>2026</text>
+                {[0, 1, 2].map((j) => (
+                  <g key={j} transform={`translate(40 ${130 + j * 108})`}>
+                    <rect x={0} y={0} width={56} height={56} rx={10} fill="#fff" stroke={LINE} strokeWidth={5} />
+                    <rect x={84} y={16} width={[210, 170, 190][j]} height={22} rx={11} fill="#c9d1de" />
+                    {kept && d > 0 ? <path d="M10 30 L24 44 L48 12" fill="none" stroke={GRNINK} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - cl(d * 3 - j)} /> : null}
+                    {!kept && d > 0 ? <path d="M70 28 H300" stroke={LINE} strokeWidth={6} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - cl(d * 3 - j)} /> : null}
+                  </g>
+                ))}
+                {kept && t >= athird ? <rect x={-16} y={-16} width={392} height={502} rx={26} fill="none" stroke={GRN} strokeWidth={10} opacity={0.6 + 0.4 * Math.sin((t - athird) * 6)} /> : null}
+              </g>
+            );
+          })}
+        </Svg>
+        <Tx t={t} a={third} x={0} w={1920} align="center" y={860} size={76}>About a third kept all of them.</Tx>
+        <Src t={t} a={yg}>YouGov, UK · resolutions made for 2026</Src>
+      </AbsoluteFill>
+    );
+  }
   if (t < lazy - 0.2) {
     const s = said(t);
     return (
@@ -775,8 +806,7 @@ const Step4: React.FC<{t: number}> = ({t}) => {
         <Block t={t} />
         <Chip t={t} a={stops} until={yg} x={300} y={936} c={LINE}>The surveys stop here</Chip>
         <Chip t={t} a={nobody} until={yg} x={830} y={936} c={PALE} fg={LINE}>Nobody counts who kept the standing order going</Chip>
-        <Chip t={t} a={third} x={300} y={936} c={PALE} fg={LINE}>New Year&rsquo;s resolutions for 2026: about a third kept all of them</Chip>
-        <Src t={t} a={yg}>YouGov, UK</Src>
+        <Chip t={t} a={inv} x={300} y={936} c={PALE} fg={LINE}>If investors are like everybody else</Chip>
         {s ? null : null}
       </AbsoluteFill>
     );
@@ -1106,7 +1136,7 @@ const Close: React.FC<{t: number}> = ({t}) => {
   }
   return (
     <AbsoluteFill>
-      <div style={{...S, left: 110, top: 110, fontSize: 40}}>What those payments turn into, left alone</div>
+      <div style={{...T, left: 110, top: 96, fontSize: 60}}>What those payments turn into</div>
       <Svg>
         {Array.from({length: 12}, (_, i) => <Coin key={i} x={140 + i * 66} y={220 + Math.sin(t * 2.4 - i * 0.5) * 7} r={26 * bounce((t - ifw - i * 0.07) / 0.4)} />)}
         <rect x={1010} y={260} width={800} height={450} rx={24} fill={PALE} stroke={SLATE} strokeWidth={6} strokeDasharray="18 14" />
