@@ -1,4 +1,4 @@
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps, ImageEnhance, ImageChops
 import numpy as np
 import os; R=os.path.dirname(os.path.abspath(__file__))+'/'
 src=Image.open(R+'hiker-01.jpg').convert('L')
