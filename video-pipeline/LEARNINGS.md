@@ -1004,8 +1004,18 @@ retention side is still to be read at day 7.
   2 a safe with a cobweb, then a crate with a band (the ISA); 3 a timer box with three dials; 4 a harbour, the tide
   drops a fifth, one boat hauled out in red; 5 two balloons; then the last lit window as the ending, and a 2027
   wall planner for his plan. Nine drawings asked for: block, case, boiler, safe, crate, timer, harbour, boat, balloon.
-- Built so far: remotion/src/sheet/Ahead99.tsx with the block drawn in code (grid, count, opening, a cut), on
-  estimated word times (projects/ahead-of-99-percent/words-estimate.json) until the voice exists.
-- Blocked, 26 Dec: no voice made (he has not said "approved"; the four 2027-plan lines are my guesses). Canva's image
-  generator refused twice more (it made seven images on 22 Dec, then nothing since). The FCA, YouGov and press pages
-  cannot be opened from the build session, so the figures are checked by search only.
+- Go-ahead, 26 Dec: "Ok so create the video what's the hold up?" Taken as approval of the script and of drawing the
+  art in code (Canva's generator still refuses). Voice made: 8:21, 205 words a minute, six chunks. The word times
+  come straight from voice.json (projects/ahead-of-99-percent/words.json); no transcription step was needed.
+- Built: remotion/src/sheet/Ahead99.tsx, all nine drawings as SVG in code so every part can move: the block (each
+  cut empties it a different way: scattered, a sweep, alternate windows, a sweep, a flicker, one at a time), the glass
+  case with a dust sheet and a crack, the boiler, the safe with a cobweb, the crate with an ISA band, the timer box
+  with three dials and a lid, the harbour (tide down a fifth, one boat tied, one hauled out in red and put back at
+  high water), two balloons, the last window's sill as a shelf for the five things, a 2027 wall planner, five
+  numbered tokens for the comment question. 0.6 s of air added in the voice's own pause before the question.
+- What the build taught: (1) text set from a guessed width ran off the right edge six times; anything right of
+  x 1040 needs its width worked out before the still, not after. (2) A drawing made at its natural size looks lost on
+  a 1920 page: start at 1.2 to 1.5 times and shrink. (3) A phrase used for timing can occur twice ("step four",
+  "the day after payday", "four times a year"): the phrase check now lists every phrase with more than one match.
+- Still unverified at source: the FCA, YouGov and press pages cannot be opened from the build session, so the
+  figures are checked by search only.
