@@ -984,3 +984,8 @@ retention side is still to be read at day 7.
 - 25 Dec (Jeffrey, Studio): 705 views, about 2,000 thumbnail impressions. Views cannot be divided by impressions
   to get a click rate: retire-1-million-uk had 514 views on 2.6k impressions at a 4.0% CTR, so most counted views
   there were feed autoplays, not clicks. The thumbnail's score is the CTR figure beside the impressions; not read yet.
+- 26 Dec, 00:41 (Jeffrey's Reach screenshot, 2 days in): 2.2k thumbnail impressions, 5.6% click-through, 98.4% of
+  views from Browse features (home feed), suggested 0.3%, search nil. Thumbnail in use: thumb-8, the miner with
+  "QUIT HERE. MISS THIS." Best CTR on the channel so far (retire-1-million-uk was 4.0% on 2.6k). About 123 of the
+  700-odd views are clicks; the rest are feed autoplays. Impressions still climbing in a straight line, no plateau.
+  First thumbnail made under the FOMO rule, and the first to carry a person (his ask): keep both for the next one.
