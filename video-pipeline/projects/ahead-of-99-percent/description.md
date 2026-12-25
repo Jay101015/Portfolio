@@ -3,12 +3,21 @@
 How to Get Ahead of 99% of People in 2027
 
 Other options:
-- 5 Money Steps That Put You Ahead of 99% of the UK in 2027
-- Only 1 in 100 People Do All Five of These. Which Step Do You Go Out On?
+- 99 in 100 People Quit Before Step 5. Which Step Do You Go Out On?
+- Only 1 in 100 People Do All 5 of These Money Steps
+
+# Thumbnail
+
+Three options in private/thumbs/ (pick-sheet.png shows them side by side and at phone size):
+1. "99 STOP HERE. 1 GETS THIS." Five steps, people walking back down, one person at the top beside the gold.
+2. "99 GAVE UP. 1 DIDN'T." The block of flats from the video, one window lit with one person in it.
+3. "99 MISS OUT. 1 DOESN'T." A grey crowd looking up at one person on a stack of coins.
 
 # Description
 
-Take a hundred people in the UK. Five steps, and by the last one there is one person left. None of the five is hard and the last one costs nothing. Watch for the step you go out on.
+99 in 100 people in the UK will not do all five of these in 2027. None of them is hard, and the last one costs you nothing. Which step do you go out on?
+
+Take a hundred people. Step by step, real UK survey numbers cross them off: 100, 69, 35, 11, about 4, then 1. At the end I show exactly what I'm setting up for 2027 so I'm the one still standing in December.
 
 0:00 A hundred people, five steps
 0:31 Step 1: £1,000 you don't touch
