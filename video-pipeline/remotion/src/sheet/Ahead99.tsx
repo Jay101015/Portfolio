@@ -36,10 +36,11 @@ const Tx: React.FC<{t: number; a: number; until?: number; x: number; y: number; 
   t < a || (until !== undefined && t >= until) ? null : (
     <div style={{...(dim ? S : T), left: x, top: y, width: w, textAlign: align, fontSize: size, color: c ?? (dim ? SLATE : LINE), transform: `scale(${1 + 0.1 * (1 - up(t, a, 0.18))})`, transformOrigin: align === 'center' ? 'center' : align === 'right' ? 'right center' : 'left center'}}>{children}</div>
   );
-const Head: React.FC<{t: number; a: number; k: string; big: string; b?: number}> = ({t, a, k, big, b}) => (
+const Head: React.FC<{t: number; a: number; k: string; big: string; b?: number; corner?: boolean}> = ({t, a, k, big, b, corner = true}) => (
   <>
     <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em', opacity: up(t, a, 0.2)}}>{k}</div>
     <Tx t={t} a={b ?? a + 0.1} x={110} y={102} size={80}>{big}</Tx>
+    {corner ? <Corner t={t} /> : null}
   </>
 );
 const Src: React.FC<{t: number; a: number; until?: number; x?: number; children: React.ReactNode}> = ({t, a, until, x = 110, children}) =>
@@ -92,8 +93,8 @@ const OUTS: Out[] = [
   {lo: 69, hi: 90, from: A('another fifth have less'), to: A('less than a thousand pounds', 1, true), key: (id) => id % 20},
   {lo: 35, hi: 69, from: A('thirty-five people in a hundred'), to: A('any investments at all', 1, true), key: (id) => (id % 2) * 50 + (id % 20)},
   {lo: 11, hi: 35, from: A('only eleven percent'), to: A('say they invest regularly', 1, true), key: (id) => id % 20},
-  {lo: 4, hi: 11, from: A('eleven becomes about four') - 0.9, to: A('eleven becomes about four', 1, true)},
-  {lo: 1, hi: 4, from: A("and that's the one person left") + 0.1, to: A("that's the one person left", 1, true) - 0.5},
+  {lo: 4, hi: 11, from: A('eleven becomes about four'), to: A('eleven becomes about four') + 0.95},
+  {lo: 1, hi: 4, from: A("and that's the one person left"), to: A('the one person left') + 0.2},
 ];
 const OUT_AT: number[] = (() => {
   const when = Array(100).fill(Infinity);
@@ -110,13 +111,24 @@ const lit = (id: number, t: number) => {
 // the count is only ever a number the voice has said
 const SAID: {n: string; on: number}[] = [
   {n: '100', on: A('take a hundred people')},
-  {n: 'about 69', on: A('down to sixty-nine')},
-  {n: 'about 35', on: A("we're at thirty-five")},
-  {n: 'about 11', on: A('thirty-five becomes eleven', 1, true) - 0.35},
-  {n: 'about 4', on: A('eleven becomes about four', 1, true) - 0.3},
-  {n: '1', on: A("that's the one person left", 1, true) - 0.5},
+  {n: 'about 69', on: A('down to sixty-nine') + 0.3},
+  {n: 'about 35', on: A("we're at thirty-five") + 0.2},
+  {n: 'about 11', on: A('eleven in a hundred')},
+  {n: 'about 4', on: A('eleven becomes about four') + 1.0},
+  {n: '1', on: A('the one person left') + 0.2},
 ];
 const said = (t: number) => SAID.filter((x) => t >= x.on).pop();
+// the score, small, in the corner of every page that is not the block itself
+const Corner: React.FC<{t: number}> = ({t}) => {
+  const s = said(t);
+  if (!s) return null;
+  return (
+    <div style={{...T, right: 110, top: 40, fontSize: 34, background: PALE, borderRadius: 30, padding: '10px 22px 10px 16px', display: 'flex', alignItems: 'center', gap: 12, transform: `scale(${1 + 0.25 * (1 - up(t, s.on, 0.4))})`, transformOrigin: 'right center'}}>
+      <span style={{display: 'inline-block', width: 22, height: 28, borderRadius: 4, background: HI, border: `3px solid ${LINE}`}} />
+      {s.n} <span style={{color: SLATE, fontWeight: 600}}>still in</span>
+    </div>
+  );
+};
 
 const Tree: React.FC<{x: number; y: number; s?: number; t: number}> = ({x, y, s = 1, t}) => (
   <g transform={`translate(${x} ${y}) scale(${s}) rotate(${Math.sin(t * 0.9 + x) * 2.6})`}>
@@ -128,7 +140,7 @@ const Tree: React.FC<{x: number; y: number; s?: number; t: number}> = ({x, y, s 
   </g>
 );
 // `v(id)`: how lit each window is. `mark(id)`: 'ring' a green ring, 'dash' a dashed outline. `cam`: push-in on the kept window.
-const Block: React.FC<{t: number; by?: number; v?: (id: number) => number; ghost?: number; mark?: (id: number) => 'ring' | 'dash' | null; cam?: number}> = ({t, by = 360, v, ghost = 1, mark, cam = 0}) => {
+const Block: React.FC<{t: number; by?: number; v?: (id: number) => number; ghost?: number; mark?: (id: number) => 'ring' | 'dash' | null; cam?: number; smoke?: boolean}> = ({t, by = 360, v, ghost = 1, mark, cam = 0, smoke = true}) => {
   const top = by, foot = by + FH * 5 + 12, k0 = winAt(KEEP, by);
   const z = lerp(1, 2.6, cam), ox = lerp(0, 960 - (k0.x + 25) * z, cam), oy = lerp(0, 540 - (k0.y + 31) * z, cam);
   return (
@@ -142,7 +154,7 @@ const Block: React.FC<{t: number; by?: number; v?: (id: number) => number; ghost
             <rect x={x} y={top - 62} width={46} height={50} fill="#e8ecf3" stroke={LINE} strokeWidth={5} />
             <rect x={x - 6} y={top - 72} width={58} height={12} rx={3} fill="#cfd6e2" stroke={LINE} strokeWidth={5} />
             {i % 2 === 0 ? <path d={`M${x + 120} ${top - 14} v-70 m-22 14 h44 m-34 16 h24`} fill="none" stroke={LINE} strokeWidth={4} strokeLinecap="round" /> : null}
-            {i === 3 ? [0, 1, 2].map((j) => {
+            {i === 3 && smoke ? [0, 1, 2].map((j) => {
               const q = (t * 0.33 + j / 3 + i * 0.2) % 1; // smoke: somebody is home
               return <circle key={j} cx={x + 23 + Math.sin(q * 5 + j) * 14 + q * 26} cy={top - 84 - q * 120} r={10 + q * 20} fill="#e8ecf3" stroke="#c4ccd9" strokeWidth={3} opacity={(1 - q) * 0.95} />;
             }) : null}
@@ -199,13 +211,13 @@ const Case: React.FC<{notes?: number; sheet?: number; crack?: number; c?: string
     <path d="M536 30 q46 40 30 120" fill="none" stroke={SLATE} strokeWidth={4} strokeDasharray="6 7" />
     <g transform="translate(566 150) rotate(18)">
       <rect x={-8} y={0} width={16} height={86} rx={5} fill="#8a6a4a" {...K} strokeWidth={4} />
-      <rect x={-30} y={-22} width={60} height={30} rx={6} fill={RED} {...K} strokeWidth={4} />
+      <rect x={-30} y={-22} width={60} height={30} rx={6} fill="#3B4A6B" {...K} strokeWidth={4} />
     </g>
     {crack > 0 ? <path d="M250 190 l-70 -90 l-40 10 M250 190 l90 -60 l20 -50 M250 190 l-30 110 l-70 40 M250 190 l110 70 l10 70 M250 190 l-120 20" fill="none" stroke={LINE} strokeWidth={5} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - cl(crack)} /> : null}
     {sheet > 0 ? (
       <g>
-        <path d={`M-40 -50 H560 V${-50 + 520 * ease(sheet)} q-50 26 -100 0 q-50 -26 -100 0 q-50 26 -100 0 q-50 -26 -100 0 q-50 26 -100 0 q-50 -26 -100 0 Z`} fill="#f4f6fa" {...K} />
-        <path d={`M60 -40 V${-70 + 500 * ease(sheet)} M300 -40 V${-60 + 500 * ease(sheet)}`} stroke="#dde2ea" strokeWidth={5} />
+        <path d={`M-30 -50 H540 V${-50 + 440 * ease(sheet)} q-47.5 26 -95 0 q-47.5 -26 -95 0 q-47.5 26 -95 0 q-47.5 -26 -95 0 q-47.5 26 -95 0 q-47.5 -26 -95 0 Z`} fill="#cdd5e3" {...K} />
+        <path d={`M70 -40 V${-76 + 440 * ease(sheet)} M200 -40 V${-60 + 440 * ease(sheet)} M330 -40 V${-76 + 440 * ease(sheet)} M450 -40 V${-60 + 440 * ease(sheet)}`} stroke="#aab5c8" strokeWidth={5} strokeLinecap="round" />
       </g>
     ) : null}
   </g>
@@ -287,10 +299,16 @@ const Crate: React.FC<{fill?: number; band?: number; label?: string}> = ({fill =
   </g>
 );
 // a wall timer box, 820 by 400, three dials. d: each dial's turn (0 to 1). labels shown from l[i] > 0. lid: 0 open, 1 shut
-const Timer: React.FC<{d: number[]; l?: number[]; names?: string[]; lid?: number; bump?: number; t: number}> = ({d, l = [0, 0, 0], names = ['amount', 'date', 'fund'], lid = 0, bump = 0, t}) => (
+const Timer: React.FC<{d: number[]; l?: number[]; names?: string[]; lid?: number; bump?: number; t: number; plate?: number}> = ({d, l = [0, 0, 0], names = ['amount', 'date', 'fund'], lid = 0, bump = 0, t, plate = 0}) => (
   <g>
     <rect x={0} y={0} width={820} height={400} rx={28} fill="#f4f6fa" {...K} />
     <rect x={310} y={356} width={200} height={20} rx={8} fill={LINE} />
+    {plate > 0 ? (
+      <g transform={`translate(410 366) scale(${bounce(plate)}) translate(-410 -366)`}>
+        <rect x={210} y={338} width={400} height={52} rx={10} fill={LINE} />
+        <text x={410} y={376} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={34} fill="#fff" letterSpacing="0.08em">STANDING ORDER</text>
+      </g>
+    ) : null}
     {[150, 410, 670].map((cx, i) => (
       <g key={cx}>
         <circle cx={cx} cy={160} r={96} fill="#fff" {...K} />
@@ -333,29 +351,50 @@ const Balloon: React.FC<{c: string; flame?: number}> = ({c, flame = 0}) => (
 const Opening: React.FC<{t: number}> = ({t}) => {
   const a = A('take a hundred people'), hund = A('hundred people'), ninety = A('cross off ninety-nine'), five = A('only takes five steps');
   const hard = A('none of the five is hard'), salary = A("you don't need a big salary"), three = A('go out in the first three'), you = A('watch for the step you go out on');
-  const real = A('a real number on it'), end = A("at the end i'll tell you"), last = A('stay for the last step'), nothing = A('costs you nothing');
+  const real = A('a real number on it'), end = A("at the end i'll tell you"), last = A('stay for the last step'), nothing = A('costs you nothing'), nobody = A('almost nobody does it');
   const hops = [3, 27, 51, 14, 78, 62, 39, 85, 8, 46, 71, 33], hop = t >= you && t < end ? (t - you < 1.8 ? Math.floor((t - you) / 0.15) : 12 + Math.floor((t - you - 1.8) / 0.45)) % hops.length : -1;
   const v = (id: number) => {
     if (t >= ninety && t < five) return id === KEEP ? 1 : 1 - up(t, ninety + RANK[id] * 0.005, 0.1); // a glimpse of the end
     if (t >= three && t < you) return RANK[id] < 11 ? 1 : 1 - up(t, three + (99 - RANK[id]) * 0.008, 0.15);
+    if (t >= nobody) return id === KEEP ? 1 : 1 - up(t, nobody + RANK[id] * 0.006, 0.12); // almost nobody
     const back = t >= you ? up(t, you + (id % 20) * 0.01, 0.1) : t >= five ? up(t, five + (id % 20) * 0.012, 0.1) : 1;
-    return up(t, hund + (id % 20) * 0.02 + Math.floor(id / 20) * 0.008, 0.1) * back;
+    return back; // lit from the first frame
   };
-  const line = (from: number, to: number, s: string, c = LINE) => (t >= from && t < to ? <Tx t={t} a={from} x={0} w={1920} align="center" y={938} size={62} c={c}>{s}</Tx> : null);
+  const line = (from: number, to: number, s: string, c = LINE, size = 68) => (t >= from && t < to ? <Tx t={t} a={from} x={0} w={1920} align="center" y={988} size={size} c={c}>{s}</Tx> : null);
+  // the five steps as numbered discs, the same ones the comment question ends on
+  const disc = (i: number) => {
+    const out = i < 3 && t >= three + i * 0.25 && t < you, mine = t >= you && t < real, green = i === 4 && t >= last;
+    const pulse = mine ? 1 + 0.2 * Math.max(0, Math.sin((t - you) * 6 - i * 0.9)) : green ? 1.18 + 0.05 * Math.sin((t - last) * 5) : 1;
+    return (
+      <div key={i} style={{...T, left: 540 + i * 180, top: 842, width: 124, height: 124, lineHeight: '114px', textAlign: 'center', borderRadius: 70, fontSize: 76, background: out ? '#dfe4ec' : green ? GRN : HI, color: out ? '#9aa5b8' : LINE, border: `7px solid ${out ? '#9aa5b8' : LINE}`, transform: `scale(${bounce((t - five - i * 0.12) / 0.45) * pulse})`}}>{i + 1}</div>
+    );
+  };
   return (
     <AbsoluteFill>
       <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>A hundred people in the UK</div>
-      {t >= ninety && t < five ? <Count t={t} n="99" a={ninety} label="crossed off" /> : <Count t={t} n="100" a={hund} />}
-      <Block t={t} v={v} ghost={up(t, a, 0.35)} mark={(id) => (hop >= 0 && id === hops[hop] ? 'ring' : null)} />
+      {t >= ninety && t < five ? <Count t={t} n="99" a={ninety} label="crossed off" /> : <Count t={t} n="100" a={hund - 9} />}
+      <AbsoluteFill style={{transform: 'scale(0.86)', transformOrigin: '960px 250px'}}>
+        <Block t={t} v={v} mark={(id) => (hop >= 0 && id === hops[hop] ? 'ring' : null)} />
+      </AbsoluteFill>
+      {t >= five ? [0, 1, 2, 3, 4].map(disc) : null}
+      {t < five ? <div style={{...T, left: 0, width: 1920, textAlign: 'center', top: 880, fontSize: 84}}>99 of them get crossed off. One step at a time.</div> : null}
       {line(five, hard, 'Five steps.')}
       {line(hard, salary, 'None of the five is hard.')}
       {line(salary, three, 'No big salary needed.')}
       {line(three, you, 'Most people go out in the first three.')}
-      {line(you, real, 'Which step do you go out on?', GRNINK)}
-      {line(real, end, 'A real UK number on every step.')}
-      <Chip t={t} a={end} x={300} y={940} c={PALE} fg={LINE}>At the end: what I&rsquo;m setting up for 2027</Chip>
-      <Chip t={t} a={nothing} x={1180} y={940} c={GRN} fg={LINE}>Step 5 costs you nothing</Chip>
-      {t >= last && t < nothing ? <Tx t={t} a={last} x={1180} y={952} size={40} dim>and the last step&hellip;</Tx> : null}
+      {line(you, real, 'Which step do you go out on?', GRNINK, 76)}
+      {line(real, end, 'Real UK survey numbers on the way.')}
+      {line(end, last, 'At the end: what I\u2019m setting up for 2027')}
+      {line(last, nothing, 'And stay for the last step\u2026')}
+      {line(nothing, 1e9, 'Step 5 costs you nothing. Almost nobody does it.', GRNINK)}
+      {t >= end && t < last ? (
+        <div style={{...T, left: 1470, top: 836, width: 150, height: 136, borderRadius: 14, background: '#fff', border: `6px solid ${LINE}`, overflow: 'hidden', transform: `scale(${bounce((t - end) / 0.45)}) rotate(3deg)`}}>
+          <div style={{background: LINE, color: '#fff', fontSize: 34, textAlign: 'center', lineHeight: '46px'}}>2027</div>
+          <div style={{display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 8, padding: '10px 14px'}}>
+            {Array.from({length: 12}, (_, i) => <span key={i} style={{width: 20, height: 20, borderRadius: 12, background: t >= end + 0.5 + i * 0.12 ? GRN : PALE, border: `2px solid ${LINE}`}} />)}
+          </div>
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -367,6 +406,7 @@ const StepCard: React.FC<{t: number; a: number; n: number; note?: string; noteAt
     <div style={{...T, left: 930, top: 440, fontSize: 130}}>Step {n}</div>
     <div style={{...S, left: 936, top: 590, fontSize: 52}}>of 5</div>
     {note && noteAt !== undefined && t >= noteAt ? <div style={{...T, left: 1090, top: 586, fontSize: 52, color: GRNINK}}>{note}</div> : null}
+    <Corner t={t} />
   </AbsoluteFill>
 );
 
@@ -386,16 +426,16 @@ const Step1: React.FC<{t: number}> = ({t}) => {
         <Svg><At x={330} y={340} s={1.5}><Case notes={((t - k) / 1.3) * 10} /></At></Svg>
         <Tx t={t} a={k + 0.25} x={1250} y={470} size={190} c={GRNINK}>£1,000</Tx>
         <Tx t={t} a={A('that you don\'t touch')} x={1258} y={690} size={56} dim>in cash, behind glass</Tx>
-        <Tx t={t} a={whole} x={1258} y={790} size={64}>That&rsquo;s the whole step.</Tx>
+        <Tx t={t} a={whole} x={1258} y={790} size={50}>That&rsquo;s the whole step.</Tx>
       </AbsoluteFill>
     );
   }
-  if (t < why - 0.25) {
-    const s = said(t);
+  if (t < why + 0.9) {
+    const on69 = d69 + 0.3;
     return (
       <AbsoluteFill>
-        <Head t={t} a={t31 - 0.25} k="Step 1 of 5" big={t < d69 ? 'Who goes out' : ''} b={t31 - 0.25} />
-        {s && t >= d69 ? <Count t={t} n={s.n} a={d69} /> : null}
+        <Head t={t} a={t31 - 0.25} k="Step 1 of 5 · who goes out" big="" corner={false} />
+        {t >= on69 ? <Count t={t} n="about 69" a={on69} /> : <Count t={t} n="31" a={t31 + 0.4} label="go out at step 1" />}
         <Block t={t} mark={(id) => (RANK[id] >= 69 && t >= t31 && t < OUT_AT[id] ? 'dash' : null)} />
         <Chip t={t} a={ten} x={300} y={936} c={PALE} fg={LINE}>1 in 10: no savings at all</Chip>
         <Chip t={t} a={fifth} x={900} y={936} c={PALE} fg={LINE}>about another fifth: under £1,000</Chip>
@@ -407,7 +447,7 @@ const Step1: React.FC<{t: number}> = ({t}) => {
     const fly = cl((t - sell) / 0.9);
     return (
       <AbsoluteFill>
-        <Head t={t} a={why - 0.25} k="Step 1 of 5" big="Why it comes first" b={why} />
+        <Head t={t} a={why - 0.25} k="Step 1 of 5" big="Why it comes first" b={why + 0.9} />
         <Svg>
           <At x={230} y={400}><Case notes={10 - (t >= sell ? 3 * ease(fly) : 0)} /></At>
           {t >= sell && fly < 1 ? <Note x={lerp(490, 1280, io(fly))} y={lerp(560, 520, io(fly)) - Math.sin(fly * Math.PI) * 180} w={210} r={fly * 200} /> : null}
@@ -434,13 +474,13 @@ const Step1: React.FC<{t: number}> = ({t}) => {
   return (
     <AbsoluteFill>
       <Head t={t} a={ifs - 0.25} k="Step 1 of 5" big="If this is your step" b={ifs} />
-      <Svg><At x={300} y={400} s={1.15}><Case notes={n} sheet={t >= bank ? 0.72 * cl((t - bank) / 0.7) : 0} /></At></Svg>
+      <Svg><At x={300} y={400} s={1.15}><Case notes={n} sheet={t >= bank ? cl((t - bank) / 0.7) : 0} /></At></Svg>
       <Tx t={t} a={year} until={e85} x={1060} y={470} size={72}>This is your whole year.</Tx>
       <Tx t={t} a={e85} x={1060} y={420} size={120} c={GRNINK}>£85 a month</Tx>
       <Tx t={t} a={dec} x={1066} y={566} size={56}>£1,000 by December</Tx>
       <Tx t={t} a={bank} x={1066} y={670} size={48} dim>in a different bank, out of sight</Tx>
       <Tx t={t} a={penny} x={1066} y={750} size={48} dim>nothing invested until it&rsquo;s there</Tx>
-      <Chip t={t} a={passed} x={1060} y={860} c={GRN} fg={LINE}>31 people in 100 behind you</Chip>
+      <Tx t={t} a={passed} x={1066} y={850} size={56} c={GRNINK}>31 people in 100 behind you</Tx>
     </AbsoluteFill>
   );
 };
@@ -467,11 +507,12 @@ const Step2: React.FC<{t: number}> = ({t}) => {
       </AbsoluteFill>
     );
   }
-  if (t < mad - 0.2) {
+  if (t < mad + 0.9) {
+    const in100 = A('thirty-five people in a hundred'), on35 = at35 + 0.2;
     return (
       <AbsoluteFill>
-        <Head t={t} a={same - 0.2} k="Step 2 of 5" big={t < at35 ? 'Who holds any investments at all' : ''} b={same - 0.2} />
-        <Count t={t} n="about 35" a={at35} />
+        <Head t={t} a={same - 0.2} k="Step 2 of 5 · who holds any investments" big={t < in100 ? 'Who holds any investments at all' : ''} b={same - 0.2} corner={false} />
+        {t >= on35 ? <Count t={t} n="about 35" a={on35} /> : <Count t={t} n="35 in 100" a={in100} label="hold any investments" />}
         <Block t={t} />
         <Src t={t} a={same}>FCA Financial Lives survey, 2024</Src>
       </AbsoluteFill>
@@ -481,7 +522,7 @@ const Step2: React.FC<{t: number}> = ({t}) => {
     const z = 1 + 0.1 * io((t - sat) / 4);
     return (
       <AbsoluteFill>
-        <Head t={t} a={mad - 0.2} k="Step 2 of 5" big="The bit I find mad" b={mad} />
+        <Head t={t} a={mad - 0.2} k="Step 2 of 5" big="The bit I find mad" b={mad + 0.9} />
         <Svg><g transform={`translate(1500 600) scale(${z}) translate(-1500 -600)`}><At x={1270} y={300}><Safe shelves={[0, 1, 2, 3].map((i) => (i < 3 ? cl((t - tq - i * 0.25) / 0.5) : 0.34 * up(t, tq + 0.9, 0.4)))} web={t >= sat ? (t - sat) / 2.2 : 0} t={t} /></At></g></Svg>
         <Tx t={t} a={ten} x={110} y={330} size={44} dim>people with £10,000 or more to invest</Tx>
         <Tx t={t} a={six} x={110} y={410} size={170}>6 in 10</Tx>
@@ -574,9 +615,9 @@ const Step2: React.FC<{t: number}> = ({t}) => {
 // ------------------------------------------------------------------------------------------------------ step three
 const Step3: React.FC<{t: number}> = ({t}) => {
   const s3 = A('step three'), every = A('you invest every month'), without = A('it happens without you'), big = A('this is the big cut'), jp = A("j.p. morgan's");
-  const among = A('even among the people who do invest'), four = A('fewer than one in four'), d11 = A('thirty-five becomes eleven', 1, true) - 0.35;
+  const among = A('even among the people who do invest'), four = A('fewer than one in four'), d11 = A('eleven in a hundred'), was = A('thirty-five becomes eleven');
   const loads = A('loads of people nearly do this one'), save = A('they save every month'), lands = A('lands in a savings account'), round = A('get round to moving it'), hardly = A('which is hardly ever'), not = A("that's not this step");
-  const so = A('this step is a standing order'), payday = A('the day after payday'), nodec = A('no decision to make'), tenm = A('about ten minutes');
+  const so = A('this step is a standing order'), payday = A('the day after payday'), boring = A('the same boring fund'), nodec = A('no decision to make'), tenm = A('about ten minutes');
   const amt = A('pick the amount'), date = A('pick the date'), fund = A('pick the fund'), lastt = A("that's the last time you think about it");
   const day = A('make it the day after payday'), endm = A('not the end of the month'), left = A("investing what's left"), never = A('never anything left');
   const because = A('because the months you have to decide'), bad = A('a bad month at work'), hol = A('a holiday coming up'), news = A('all over the news'), vote = A('none of that gets a vote');
@@ -591,17 +632,18 @@ const Step3: React.FC<{t: number}> = ({t}) => {
     return (
       <AbsoluteFill>
         <Head t={t} a={s3} k="Step 3 of 5" big="Every month, on its own" b={every} />
-        <Svg><At x={450} y={330} s={1.25}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={1} /></At>{drip(without, 1.1, 962, 810, 120)}</Svg>
+        <Svg><At x={450} y={330} s={1.25}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={1} /></At>{drip(without, 1.1, 962, 830, 110)}</Svg>
         <Tx t={t} a={without} x={0} w={1920} align="center" y={950} size={64}>It happens without you.</Tx>
       </AbsoluteFill>
     );
   }
-  if (t < loads - 0.2) {
+  if (t < loads + 1.0) {
     return (
       <AbsoluteFill>
-        <Head t={t} a={big - 0.2} k="Step 3 of 5" big={t < d11 ? 'The big cut: who invests every month' : ''} b={big} />
+        <Head t={t} a={big - 0.2} k="Step 3 of 5 · the big cut" big={t < d11 ? 'The big cut: who invests every month' : ''} b={big} corner={false} />
         <Count t={t} n="about 11" a={d11} />
-        <Block t={t} />
+        <Tx t={t} a={was} x={1090} y={112} size={120}><span style={{color: SLATE, textDecoration: 'line-through', textDecorationThickness: 8}}>35</span> &rarr; <span style={{color: GRNINK}}>11</span></Tx>
+        <Block t={t} smoke={false} />
         <Chip t={t} a={A('only eleven percent')} until={four} x={300} y={936} c={PALE} fg={LINE}>Only 11% say they invest regularly</Chip>
         <Chip t={t} a={four} x={300} y={936} c={PALE} fg={LINE}>Even among investors: fewer than 1 in 4 have it automatic</Chip>
         <Src t={t} a={jp} until={among}>J.P. Morgan Personal Investing survey of UK adults</Src>
@@ -611,13 +653,13 @@ const Step3: React.FC<{t: number}> = ({t}) => {
   if (t < so - 0.2) {
     return (
       <AbsoluteFill>
-        <Head t={t} a={loads - 0.2} k="Step 3 of 5" big="Nearly doing it" b={loads} />
+        <Head t={t} a={loads - 0.2} k="Step 3 of 5" big="Nearly doing it" b={loads + 1.0} />
         <Svg><g transform="translate(-170 -150) scale(1.18)">
           <rect x={300} y={640} width={620} height={90} rx={14} fill={PALE} {...K} />
           {Array.from({length: 6}, (_, i) => <Coin key={i} x={360 + i * 100} y={lerp(420, 612, bounce((t - save - i * 0.12) / 0.5))} r={34} o={t >= save + i * 0.12 ? 1 : 0} />)}
           <path d="M1080 700 h340" stroke={LINE} strokeWidth={10} strokeLinecap="round" />
           <path d="M1250 700 L1180 470" stroke={LINE} strokeWidth={16} strokeLinecap="round" />
-          <circle cx={1180} cy={470} r={34} fill={RED} {...K} />
+          <circle cx={1180} cy={470} r={34} fill="#3B4A6B" {...K} />
           <rect x={1190} y={690} width={120} height={40} rx={10} fill="#cfd6e2" {...K} />
           {t >= hardly ? (
             <g fill="none" stroke={SLATE} strokeWidth={3.5} strokeLinecap="round">
@@ -629,8 +671,8 @@ const Step3: React.FC<{t: number}> = ({t}) => {
         </g></Svg>
         <Tx t={t} a={save} x={190} y={290} size={56}>Saved every month.</Tx>
         <Tx t={t} a={lands} x={190} y={750} size={44} dim>it lands in a savings account</Tx>
-        <Tx t={t} a={round} x={1010} y={290} size={56}>Invested when they</Tx>
-        <Tx t={t} a={round} x={1010} y={354} size={56}>get round to it.</Tx>
+        <Tx t={t} a={round} x={1310} y={330} size={56}>Invested when they</Tx>
+        <Tx t={t} a={round} x={1310} y={394} size={56}>get round to it.</Tx>
         <Tx t={t} a={hardly} x={1110} y={750} size={44} dim>which is hardly ever</Tx>
         <Tx t={t} a={not} x={0} w={1920} align="center" y={900} size={64}>That&rsquo;s not this step.</Tx>
       </AbsoluteFill>
@@ -642,39 +684,57 @@ const Step3: React.FC<{t: number}> = ({t}) => {
       <AbsoluteFill>
         <Head t={t} a={so - 0.2} k="Step 3 of 5" big="A standing order" b={so} />
         <Svg>
-          <At x={250} y={370} s={1.12}><Timer t={t} d={d} l={d} lid={t >= lastt ? (t - lastt) / 0.6 : 0} /></At>
-          {drip(lastt + 0.8, 1.3, 710, 800, 110)}
+          <At x={250} y={370} s={1.12}><Timer t={t} d={d} l={d} lid={t >= lastt ? (t - lastt) / 0.6 : 0} plate={(t - so) / 0.45} /></At>
+          {/* the fund it pays into, and the route the money takes on its own */}
+          {t >= boring ? <At x={1500} y={720} s={0.6 * bounce((t - boring) / 0.45)}><Crate fill={cl(0.08 + (t - boring) / 30)} /></At> : null}
+          {t >= boring && t < day ? (
+            <g>
+              <path d="M710 822 V884 H1656 V790" fill="none" stroke={SLATE} strokeWidth={5} strokeDasharray="14 12" strokeDashoffset={-t * 40} opacity={up(t, boring + 0.3, 0.5)} />
+              {[0, 1, 2].map((k) => {
+                const u = (t - boring - 1.1) / 1.8 - k / 3;
+                if (u < 0) return null;
+                const L = (u % 1) * 1128, x = L < 62 ? 710 : L < 1008 ? 710 + (L - 62) : 1656, y = L < 62 ? 822 + L : L < 1008 ? 884 : 884 - (L - 1008);
+                return <Coin key={k} x={x} y={y} r={22} />;
+              })}
+            </g>
+          ) : null}
           {t >= day ? (
             <g>
-              <path d="M360 940 H1560" stroke={LINE} strokeWidth={8} strokeLinecap="round" />
-              <path d="M360 915 V965 M1560 915 V965" stroke={LINE} strokeWidth={8} strokeLinecap="round" />
-              <Coin x={lerp(360, 430, bounce((t - day) / 0.5))} y={890} r={30} c={GRN} />
-              {t >= endm ? <circle cx={1500} cy={890} r={30} fill="none" stroke={SLATE} strokeWidth={5} strokeDasharray="10 8" /> : null}
+              <path d="M360 920 H1240" stroke={LINE} strokeWidth={8} strokeLinecap="round" />
+              <path d="M360 895 V945 M1240 895 V945" stroke={LINE} strokeWidth={8} strokeLinecap="round" />
+              <Coin x={lerp(360, 440, bounce((t - day) / 0.5))} y={868} r={30} c={GRN} />
+              {t >= endm ? Array.from({length: 8}, (_, i) => {
+                const goneAt = left + i * ((never - left) / 8), o = 1 - up(t, goneAt, 0.25);
+                return o <= 0 ? null : <Coin key={i} x={540 + i * 78} y={874} r={20} o={o * up(t, endm + i * 0.04, 0.2)} />;
+              }) : null}
+              {t >= endm ? <circle cx={1190} cy={868} r={30} fill="none" stroke={SLATE} strokeWidth={5} strokeDasharray="10 8" /> : null}
             </g>
           ) : null}
         </Svg>
         <Tx t={t} a={payday} until={tenm} x={1260} y={440} size={52} dim>the day after payday</Tx>
         <Tx t={t} a={nodec} until={tenm} x={1260} y={520} size={52} dim>no decision to make</Tx>
+        <Tx t={t} a={boring} until={day} x={1500} y={960} size={36} w={312} align="center" dim>the same fund</Tx>
         <Tx t={t} a={tenm} x={1260} y={440} size={72}>Ten minutes.</Tx>
         <Tx t={t} a={lastt} x={1260} y={540} size={72} c={GRNINK}>Set once.</Tx>
-        <Tx t={t} a={day} x={300} y={980} size={38} dim>payday</Tx>
-        <Tx t={t} a={day} x={470} y={866} size={42} c={GRNINK}>the day after: it goes</Tx>
-        <Tx t={t} a={endm} x={1420} y={980} size={38} dim>end of the month</Tx>
-        <Tx t={t} a={never} x={1150} y={866} size={42} dim>nothing left</Tx>
+        <Tx t={t} a={day} x={300} y={960} size={38} dim>payday</Tx>
+        <Tx t={t} a={day} x={450} y={960} size={38} c={GRNINK}>the day after: it goes</Tx>
+        <Tx t={t} a={endm} x={1060} y={960} size={38} dim>end of the month</Tx>
+        <Tx t={t} a={never} x={1250} y={846} size={38} dim>nothing left</Tx>
         {t >= left && t < never ? null : null}
       </AbsoluteFill>
     );
   }
   if (t < on300 - 0.2) {
+    // each excuse flies at the glass, bounces off and waits; all three are struck out together
     const tag = (a: number, y: number, s: string) => {
       if (t < a) return null;
-      const p = (t - a) / 0.9, x = p < 0.45 ? lerp(1900, 1310, ease(p / 0.45)) : lerp(1310, 1400, ease((p - 0.45) / 0.55));
-      return <div style={{...T, left: x, top: y + (p > 0.45 ? (p - 0.45) * 60 : 0), fontSize: 40, background: PALE, padding: '12px 26px', borderRadius: 40, opacity: p > 0.45 ? lerp(1, 0.4, cl((p - 0.45) / 0.55)) : cl(p / 0.15), transform: `rotate(${p > 0.45 ? 7 * cl((p - 0.45) / 0.3) : 0}deg)`, textDecoration: p > 0.6 ? 'line-through' : 'none'}}>{s}</div>;
+      const p = cl((t - a) / 0.7), x = p < 0.4 ? lerp(1940, 1150, ease(p / 0.4)) : lerp(1150, 1230, ease((p - 0.4) / 0.6)), k = up(t, vote, 0.3);
+      return <div style={{...T, left: x, top: y, fontSize: 46, background: PALE, border: `4px solid ${LINE}`, padding: '14px 28px', borderRadius: 44, opacity: 1 - 0.4 * k, transform: `rotate(${p > 0.4 ? -2 + 4 * ((y / 120) % 2) : 0}deg)`, textDecoration: k > 0 ? 'line-through' : 'none', textDecorationThickness: 5}}>{s}</div>;
     };
     return (
       <AbsoluteFill>
         <Head t={t} a={because - 0.2} k="Step 3 of 5" big="The months you&rsquo;d have to decide" b={because} />
-        <Svg><At x={480} y={360}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={1} /></At>{drip(because, 1.2, 890, 750, 140)}</Svg>
+        <Svg><At x={300} y={360}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={1} plate={1} /></At>{drip(because, 1.2, 710, 770, 120)}</Svg>
         {tag(bad, 400, 'a bad month at work')}
         {tag(hol, 520, 'a holiday coming up')}
         {tag(news, 640, 'the market on the news')}
@@ -700,7 +760,7 @@ const Step3: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={twelve} x={880} y={330} size={84}>12 payments</Tx>
       <Tx t={t} a={k37} x={880} y={440} size={150} c={GRNINK}>about £3,700</Tx>
       <Tx t={t} a={life} x={886} y={610} size={46} dim>by next Christmas. Not life-changing.</Tx>
-      <Chip t={t} a={ahead} x={880} y={690} c={GRN} fg={LINE}>ahead of 89 people in 100</Chip>
+      <Tx t={t} a={ahead} x={886} y={690} size={56} c={GRNINK}>ahead of 89 people in 100</Tx>
       <Src t={t} a={undo}>Next: the step that undoes most of the eleven.</Src>
     </AbsoluteFill>
   );
@@ -715,7 +775,7 @@ const Where: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill>
       <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>Three steps in</div>
       <Count t={t} n="about 11" a={a - 0.3} />
-      <Block t={t} mark={(id) => (t >= ten + (RANK[id] - 1) * 0.06 && RANK[id] >= 1 && RANK[id] <= 10 ? 'dash' : null)} />
+      <Block t={t} smoke={false} mark={(id) => (t >= ten + (RANK[id] - 1) * 0.06 && RANK[id] >= 1 && RANK[id] <= 10 ? 'dash' : null)} />
       <Svg>
         {t >= k ? <At x={1010} y={96} s={0.3 * pop(k)}><Case notes={10} /></At> : null}
         {t >= inv ? <At x={1270} y={112} s={0.3 * pop(inv)}><Crate fill={1} band={1} label="ISA" /></At> : null}
@@ -738,12 +798,12 @@ const Paper: React.FC<{x: number; y: number; r: number; s?: number}> = ({x, y, r
 );
 const Step4: React.FC<{t: number}> = ({t}) => {
   const s4 = A('step four', 2), still = A("you're still doing it"), decm = A('in december'), honest = A('i have to be honest'), stops = A('the proper counting stops here'), nobody = A('nobody surveys');
-  const est = A('my estimate'), yg = A('you gov asks'), made = A('of the people who made one'), third = A('about a third kept'), athird = A('a third', 2), inv = A('if investors are anything like'), four = A('eleven becomes about four', 1, true) - 0.3;
+  const est = A('my estimate'), yg = A('you gov asks'), made = A('of the people who made one'), third = A('about a third kept'), athird = A('a third', 2), inv = A('if investors are anything like'), four = A('eleven becomes about four') + 1.0, last2 = A('these last two cuts'), basing = A("i'll show you what i'm basing");
   const lazy = A("it's not usually laziness"), two = A("it's one of two things"), breaks = A('something breaks'), need = A('you need the money'), s1 = A('which is what the thousand pounds');
   const drops = A('or the market drops'), red = A("everything's red"), will = A('and it will drop'), d20 = A('down twenty percent'), k2 = A('two thousand pounds gone'), head = A('every headline'), moment = A("that's the moment"), takes = A('takes people out');
   const sell = A('what selling there'), num = A('turns a number'), real = A('a real loss'), second = A('a second decision'), getin = A('most people get back in'), back = A("after it's already gone up again"), price = A('that has a price');
   const ms = A('morningstar measured'), p12 = A('one point two percent'), same = A('same funds'), inout = A('moving in and out'), sound = A("one point two doesn't sound"), k21 = A('twenty-one thousand'), fid = A('for fiddling');
-  const rule = A("so the rule i'm setting"), look = A('four times a year'), nosell = A("i don't sell because of a headline");
+  const rule = A("so the rule i'm setting"), look = A('four times a year'), nosell = A("i don't sell because of a headline"), avgi = A('average investor');
   if (t < still - 0.05) return <StepCard t={t} a={s4} n={4} />;
   if (t < honest - 0.2) {
     return (
@@ -766,7 +826,37 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       </AbsoluteFill>
     );
   }
-  if (t >= yg - 0.15 && t < inv - 0.2) {
+  if (t < yg - 0.15) {
+    // the tally so far: three cuts counted by a survey, two that nobody has counted
+    const rows = [['£1,000 untouched', 'FCA survey'], ['Some invested', 'FCA survey'], ['Every month, on its own', 'J.P. Morgan survey'], ['Still going in December', ''], ['Up with your pay', '']];
+    return (
+      <AbsoluteFill>
+        <Head t={t} a={honest - 0.2} k="Step 4 of 5 · the count so far" big="Where the surveys stop" b={stops} />
+        <div style={{position: 'absolute', left: 110, top: 250, width: 1060, height: 730, background: '#fff', border: `6px solid ${LINE}`, borderRadius: 22}} />
+        <div style={{position: 'absolute', left: 520, top: 226, width: 240, height: 52, background: '#cfd6e2', border: `6px solid ${LINE}`, borderRadius: 14}} />
+        {rows.map(([name, src], i) => {
+          const counted = i < 3, at2 = counted ? stops + i * 0.3 : nobody + (i - 3) * 0.35, hot = !counted && t >= last2;
+          return (
+            <div key={name} style={{position: 'absolute', left: 150, top: 304 + i * 132, width: 980, height: 108, display: 'flex', alignItems: 'center', gap: 26, borderRadius: 18, background: hot ? '#FFF6C7' : 'transparent', opacity: 0.3 + 0.7 * up(t, at2, 0.25)}}>
+              <div style={{...T, position: 'static', width: 84, height: 84, lineHeight: '78px', textAlign: 'center', borderRadius: 50, fontSize: 50, background: i === 4 ? GRN : HI, border: `5px solid ${LINE}`, flex: 'none', marginLeft: 12}}>{i + 1}</div>
+              <div style={{...T, position: 'static', fontSize: 42, flex: 1}}>{name}</div>
+              {counted ? (t >= at2 ? <div style={{...T, position: 'static', fontSize: 30, color: GRNINK, marginRight: 28, transformOrigin: 'right center', transform: `scale(${bounce((t - at2) / 0.4)})`}}>&#10003; {src}</div> : null) : t >= est ? (
+                <div style={{...S, position: 'static', fontSize: 34, border: `4px dashed ${SLATE}`, borderRadius: 14, padding: '6px 18px', marginRight: 20, transform: `scale(${bounce((t - est - (i - 3) * 0.15) / 0.4)}) rotate(-3deg)`}}>my estimate</div>
+              ) : t >= at2 ? <div style={{...S, position: 'static', fontSize: 34, marginRight: 20}}>no survey</div> : null}
+            </div>
+          );
+        })}
+        <Tx t={t} a={stops} until={nobody} x={1230} y={420} size={64}>The proper</Tx>
+        <Tx t={t} a={stops} until={nobody} x={1230} y={492} size={64}>counting stops.</Tx>
+        <Tx t={t} a={nobody} until={last2} x={1230} y={420} size={50}>Nobody surveys who</Tx>
+        <Tx t={t} a={nobody} until={last2} x={1230} y={480} size={50}>kept it going.</Tx>
+        <Tx t={t} a={last2} x={1230} y={420} size={64}>The last two cuts</Tx>
+        <Tx t={t} a={est} x={1230} y={492} size={64} c={GRNINK}>are my estimate.</Tx>
+        <Tx t={t} a={basing} x={1230} y={600} size={44} dim>Here&rsquo;s what it&rsquo;s built on.</Tx>
+      </AbsoluteFill>
+    );
+  }
+  if (t < inv - 0.2) {
     // three lists of New Year's resolutions: one is kept, two are dropped
     return (
       <AbsoluteFill>
@@ -797,17 +887,15 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       </AbsoluteFill>
     );
   }
-  if (t < lazy - 0.2) {
-    const s = said(t);
+  if (t < two - 0.15) {
     return (
       <AbsoluteFill>
-        <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>Step 4 of 5</div>
-        <Count t={t} n={t >= four ? 'about 4' : 'about 11'} a={t >= four ? four : 0} est={t >= est} />
-        <Block t={t} />
-        <Chip t={t} a={stops} until={yg} x={300} y={936} c={LINE}>The surveys stop here</Chip>
-        <Chip t={t} a={nobody} until={yg} x={830} y={936} c={PALE} fg={LINE}>Nobody counts who kept the standing order going</Chip>
-        <Chip t={t} a={inv} x={300} y={936} c={PALE} fg={LINE}>If investors are like everybody else</Chip>
-        {s ? null : null}
+        <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>Step 4 of 5 · who is still going in December</div>
+        <Count t={t} n={t >= four ? 'about 4' : 'about 11'} a={t >= four ? four : 0} est={t >= four} />
+        <Tx t={t} a={four} x={1290} y={112} size={120}><span style={{color: SLATE, textDecoration: 'line-through', textDecorationThickness: 8}}>11</span> &rarr; <span style={{color: GRNINK}}>4</span></Tx>
+        <Block t={t} smoke={false} />
+        <Chip t={t} a={inv} until={lazy} x={300} y={936} c={PALE} fg={LINE}>If investors are like everybody else: a third</Chip>
+        <Chip t={t} a={lazy} x={300} y={936} c={LINE}>And it&rsquo;s not usually laziness</Chip>
       </AbsoluteFill>
     );
   }
@@ -815,7 +903,7 @@ const Step4: React.FC<{t: number}> = ({t}) => {
     const fly = (i: number) => cl((t - need - i * 0.3) / 0.9);
     return (
       <AbsoluteFill>
-        <Head t={t} a={lazy - 0.2} k="Step 4 of 5" big="Why people stop" b={lazy} />
+        <Head t={t} a={lazy - 0.2} k="Step 4 of 5" big="Why people stop" b={two - 0.15} />
         <Svg>
           <At x={330} y={420}><Case notes={10 - [0, 1, 2].reduce((n, i) => n + (fly(i) > 0 ? 1 : 0), 0)} sheet={1 - up(t, two, 0.5)} crack={t >= breaks ? (t - breaks) / 0.35 : 0} /></At>
           {[0, 1, 2].map((i) => {
@@ -840,18 +928,18 @@ const Step4: React.FC<{t: number}> = ({t}) => {
   const bob = (ph: number) => Math.sin(t * 1.7 + ph) * 9;
   const aY = lvl - 26 + bob(0), bY = lerp(lvl - 26 + bob(2), 380, lift);
   const wave = Array.from({length: 37}, (_, i) => `${i ? 'L' : 'M'}${520 + i * 40} ${lvl + Math.sin(i * 0.9 + t * 2.6) * 10}`).join(' ');
-  const papers = (from: number, n: number) => Array.from({length: n}, (_, i) => {
-    const p = (t - from - i * 0.35) / 2.2;
-    return p <= 0 || p >= 1 ? null : <Paper key={i} x={lerp(2040, -140, p)} y={420 + ((i * 47) % 90) + Math.sin(p * 9 + i) * 20} r={Math.sin(p * 7 + i) * 24} s={0.9} />;
+  const papers = (from: number, n: number, lane = 462) => Array.from({length: n}, (_, i) => {
+    const p = (t - from - i * 0.35) / 2.2, x = lerp(2040, 420, p);
+    return p <= 0 || p >= 1 ? null : <g key={i} opacity={cl((x - 540) / 160)}><Paper x={x} y={lane + ((i * 47) % 14) + Math.sin(p * 9 + i) * 5} r={Math.sin(p * 7 + i) * 14} s={0.66} /></g>;
   });
   const tied = t >= rule;
   return (
     <AbsoluteFill>
       <Head t={t} a={drops - 0.15} k="Step 4 of 5" big={t < price - 0.1 ? '2 · The market drops' : t < rule - 0.1 ? 'What stopping costs' : 'My rule for next year'} b={t < price - 0.1 ? drops : t < rule - 0.1 ? price : rule} />
       <Svg>
-        {[0, 1].map((i) => {
-          const gx = ((t * (70 + i * 25) + i * 900) % 1700) + 500, flap = Math.sin(t * 7 + i * 2);
-          return <path key={i} d={`M-22 0 q11 ${-14 * flap - 4} 22 0 q11 ${-14 * flap - 4} 22 0`} transform={`translate(${gx} ${468 + i * 34 + Math.sin(t * 1.1 + i) * 10})`} fill="none" stroke={LINE} strokeWidth={4} strokeLinecap="round" />;
+        {lift > 0.05 ? null : [0, 1].map((i) => {
+          const tri = Math.abs((((t * (0.11 + i * 0.04) + i * 0.6) % 2) + 2) % 2 - 1), flap = Math.sin(t * 7 + i * 2);
+          return <path key={i} d={`M-22 0 q11 ${-14 * flap - 4} 22 0 q11 ${-14 * flap - 4} 22 0`} transform={`translate(${560 + tri * 420} ${400 + i * 44 + Math.sin(t * 1.1 + i) * 10})`} fill="none" stroke={LINE} strokeWidth={4} strokeLinecap="round" />;
         })}
         {/* the mooring post and the boat that stays tied */}
         <rect x={1622} y={430} width={36} height={660} fill="#8a6a4a" {...K} strokeWidth={5} />
@@ -878,7 +966,13 @@ const Step4: React.FC<{t: number}> = ({t}) => {
         {t >= back + 1.3 && t < ms ? <path d={`M520 ${HI_Y} h-110`} stroke={LINE} strokeWidth={8} strokeLinecap="round" /> : null}
         {t >= back + 1.6 && t < ms ? <path d={`M396 ${HI_Y + 8} V${LO_Y - 8}`} stroke={RED} strokeWidth={7} strokeDasharray="10 9" /> : null}
         {t >= head && t < moment + 1 ? papers(head, 6) : null}
-        {t >= nosell ? papers(nosell, 3) : null}
+        {t >= nosell ? papers(nosell, 3, 690) : null}
+        {t >= avgi && t < inout ? (
+          <g fontFamily="Inter" fontWeight={800} fontSize={34} textAnchor="middle">
+            <text x={1350} y={aY - 26} fill={LINE} opacity={up(t, avgi, 0.3)}>the fund</text>
+            <text x={900} y={bY - 26} fill={RED} opacity={up(t, avgi + 0.3, 0.3)}>the investor</text>
+          </g>
+        ) : null}
       </Svg>
       <Tx t={t} a={red} until={will} x={1100} y={260} size={46} dim>everything&rsquo;s red, and you stop</Tx>
       <Tx t={t} a={will} until={d20} x={1100} y={250} size={72}>And it will drop.</Tx>
@@ -893,11 +987,15 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={second} until={ms} x={1100} y={352} size={42} dim>then: when to get back in?</Tx>
       <Tx t={t} a={back + 1.3} until={ms} x={60} y={HI_Y - 60} size={44}>back in here</Tx>
       <Tx t={t} a={back + 1.6} until={ms} x={50} y={880} size={34} c={RED}>the rise in between: missed</Tx>
+      <Tx t={t} a={ms} until={p12} x={1040} y={214} size={72}>Morningstar measured it.</Tx>
+      <Tx t={t} a={ms + 2.0} until={p12} x={1046} y={310} size={44} dim>US funds, over ten years</Tx>
       <Tx t={t} a={p12} until={k21} x={1040} y={200} size={130} c={RED}>about 1.2%</Tx>
       <Tx t={t} a={p12 + 0.5} until={k21} x={1046} y={346} size={38} dim>a year less than the funds they were in</Tx>
       <Chip t={t} a={same} until={k21} x={1040} y={410} c={PALE} fg={LINE} size={36}>Same funds</Chip>
-      <Tx t={t} a={inout} until={k21} x={50} y={880} size={34} dim>in and out, at the wrong times</Tx>
-      <Tx t={t} a={k21} until={rule - 0.1} x={1040} y={214} size={112} c={RED}>about £21,000</Tx>
+      <Tx t={t} a={inout} until={k21} x={50} y={858} size={40} dim>in and out,</Tx>
+      <Tx t={t} a={inout + 0.9} until={k21} x={50} y={906} size={40} dim>at the wrong times</Tx>
+      <Tx t={t} a={sound + 2.1} until={k21} x={1046} y={452} size={40} dim>on £300 a month, over 20 years&hellip;</Tx>
+      <Tx t={t} a={k21} until={rule - 0.1} x={1040} y={214} size={100} c={RED}>about £21,000</Tx>
       <Tx t={t} a={k21 + 0.5} until={rule - 0.1} x={1046} y={356} size={42} dim>on £300 a month over 20 years</Tx>
       <Tx t={t} a={fid} until={rule - 0.1} x={1046} y={420} size={56}>For fiddling.</Tx>
       <Src t={t} a={ms} until={rule - 0.1} x={560}>Morningstar, Mind the Gap · US funds, ten years to the end of 2025</Src>
@@ -905,7 +1003,8 @@ const Step4: React.FC<{t: number}> = ({t}) => {
         <div key={i} style={{...T, left: 1100 + i * 120, top: 240, width: 92, height: 92, borderRadius: 60, border: `7px solid ${GRNINK}`, color: GRNINK, fontSize: 56, textAlign: 'center', lineHeight: '86px', transform: `scale(${bounce((t - look - i * 0.14) / 0.4)})`}}>&#10003;</div>
       )) : null}
       <Tx t={t} a={look} x={1100} y={366} size={60}>4 looks a year</Tx>
-      <Tx t={t} a={nosell} x={1100} y={450} size={46} dim>no selling because of a headline</Tx>
+      <Tx t={t} a={nosell} x={1100} y={436} size={42} dim>no selling because</Tx>
+      <Tx t={t} a={nosell} x={1100} y={482} size={42} dim>of a headline</Tx>
     </AbsoluteFill>
   );
 };
@@ -923,10 +1022,24 @@ const Step5: React.FC<{t: number}> = ({t}) => {
       <AbsoluteFill>
         <Head t={t} a={s5} k="Step 5 of 5 · the last one" big="Pay goes up, the standing order goes up" b={when} />
         <Svg>
-          <At x={120} y={440} s={0.95}><Timer t={t} d={[1, 1, 1]} l={[1, 1, 1]} lid={t >= same && t < same + 1.2 ? 1 - Math.sin(((t - same) / 1.2) * Math.PI) * 0.25 : 1} bump={io((t - same) / 0.5) + (t >= t25 ? io((t - t25 - 0.6) / 0.5) : 0)} /></At>
           {(() => {
+            // the "amount" dial on its own: one notch up when the pay goes up, and again each January
+            const bump = io((t - same) / 0.5) + (t >= t25 ? io((t - t25 - 0.6) / 0.5) : 0), cx = 500, cy = 610, r = 250;
             const q = ((t - s5) % 1.4) / 0.6;
-            return t < same || q >= 1 ? null : <Coin x={510} y={800 + q * q * 130} o={1 - q * 0.3} />;
+            return (
+              <g>
+                <rect x={cx - 320} y={cy - 320} width={640} height={640} rx={40} fill="#f4f6fa" {...K} />
+                <circle cx={cx} cy={cy - 20} r={r} fill="#fff" {...K} />
+                {Array.from({length: 12}, (_, j) => {
+                  const a = (j * 30 * Math.PI) / 180, on = j === 8 || j === 9 || j === 10, hot = (j === 9 && bump >= 1) || (j === 10 && bump >= 2);
+                  return <line key={j} x1={cx + Math.sin(a) * (r - 46)} y1={cy - 20 - Math.cos(a) * (r - 46)} x2={cx + Math.sin(a) * (r - 14)} y2={cy - 20 - Math.cos(a) * (r - 14)} stroke={hot ? GRN : LINE} strokeWidth={hot ? 16 : on ? 9 : 5} strokeLinecap="round" />;
+                })}
+                <path d={`M${cx} ${cy - 20} L${cx} ${cy - 20 - r + 70}`} stroke={bump > 0 ? GRNINK : LINE} strokeWidth={16} strokeLinecap="round" transform={`rotate(${240 + bump * 30 + (bump % 1 > 0 ? Math.sin(t * 40) * 2 : 0)} ${cx} ${cy - 20})`} />
+                <circle cx={cx} cy={cy - 20} r={24} fill={LINE} />
+                <text x={cx} y={cy + 290} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={54} fill={LINE}>amount</text>
+                {t < same || q >= 1 ? null : <Coin x={cx} y={cy + 330 + q * q * 90} o={1 - q * 0.3} />}
+              </g>
+            );
           })()}
           {t >= rise && t < before ? (
             crumble <= 0 ? <At x={1400} y={560} s={bounce((t - rise) / 0.5)}><Note x={0} y={0} w={380} /><text x={0} y={34} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={100} fill={LINE}>+</text></At> : (
@@ -939,12 +1052,14 @@ const Step5: React.FC<{t: number}> = ({t}) => {
           {t >= before ? (
             <g>
               <At x={1400} y={560} s={bounce((t - before) / 0.5)}><Note x={t >= bit ? 46 * up(t, bit, 0.3) : 0} y={0} w={380} /></At>
-              {slice < 1 ? <rect x={lerp(1170, 190, io(slice))} y={lerp(480, 470, io(slice)) - Math.sin(slice * Math.PI) * 160} width={t >= bit ? 70 : 0} height={160} rx={10} fill={GRN} {...K} strokeWidth={5} transform={`rotate(${slice * -180} ${lerp(1205, 225, io(slice))} ${lerp(560, 550, io(slice))})`} /> : null}
+              {slice < 1 ? <rect x={lerp(1170, 465, io(slice))} y={lerp(480, 510, io(slice)) - Math.sin(slice * Math.PI) * 160} width={t >= bit ? 70 : 0} height={160} rx={10} fill={GRN} {...K} strokeWidth={5} opacity={1 - cl((slice - 0.85) / 0.15)} transform={`rotate(${slice * -180} ${lerp(1205, 500, io(slice))} ${lerp(560, 590, io(slice))})`} /> : null}
             </g>
           ) : null}
         </Svg>
-        <Chip t={t} a={guess} until={rise} x={1090} y={330} c={PALE} fg={LINE}>My guess at the last cut</Chip>
-        <Tx t={t} a={nosurvey} until={rise} x={1096} y={420} size={42} dim>there&rsquo;s no survey for it</Tx>
+        <Tx t={t} a={same} until={guess} x={1010} y={330} size={64}>The same month.</Tx>
+        <Tx t={t} a={guess} until={rise} x={1010} y={330} size={64}>My guess at the last cut.</Tx>
+        <Tx t={t} a={nosurvey} until={rise} x={1016} y={420} size={46} dim>There&rsquo;s no survey for it.</Tx>
+        <Tx t={t} a={normal} until={rise} x={1016} y={560} size={46} dim>But think what normally happens&hellip;</Tx>
         <Tx t={t} a={rise} until={before} x={1090} y={330} size={64}>A pay rise.</Tx>
         <Tx t={t} a={where} until={before} x={1090} y={800} size={56}>Where did it go?</Tx>
         <Tx t={t} a={bit} until={t25} x={1090} y={330} size={56}>Move a bit of it first.</Tx>
@@ -970,18 +1085,20 @@ const Step5: React.FC<{t: number}> = ({t}) => {
           })}
           <path d="M60 920 Q380 740 760 920 Z M820 920 Q1300 790 1860 920 Z" fill="#e2f3e8" stroke="#b9dcc6" strokeWidth={4} />
           <path d="M60 920 H1860" stroke={LINE} strokeWidth={6} strokeLinecap="round" />
-          {t >= k156 ? <path d={`M700 ${yA} H1200`} stroke={SLATE} strokeWidth={4} strokeDasharray="10 10" /> : null}
+          {t >= k156 ? <path d={`M1140 ${yA} H1200`} stroke={SLATE} strokeWidth={4} strokeDasharray="10 10" /> : null}
           {t >= k250 ? <path d={`M1140 ${TOP} H1200`} stroke={GRNINK} strokeWidth={4} strokeDasharray="10 10" /> : null}
           {t >= more ? <path d={`M1196 ${TOP} h26 V${yA} h-26`} fill="none" stroke={GRNINK} strokeWidth={7} strokeLinejoin="round" /> : null}
           <At x={560 + sway(0)} y={yA} s={0.95}><Balloon c="#e3e8f0" /></At>
           <At x={1000 + sway(2)} y={yB} s={0.95}><Balloon c="#9fdcb9" flame={puff} /></At>
         </Svg>
-        <Tx t={t} a={n1} x={300} y={940} size={36} w={520} align="center">£300 a month, never changed</Tx>
-        <Tx t={t} a={n2} x={800} y={940} size={36} w={440} align="center" c={GRNINK}>£300, up £25 each year</Tx>
+        <Tx t={t} a={n1} x={360} y={938} size={36} w={400} align="center">£300 a month</Tx>
+        <Tx t={t} a={n1 + 0.8} x={360} y={982} size={36} w={400} align="center" dim>never changed</Tx>
+        <Tx t={t} a={n2} x={800} y={938} size={36} w={400} align="center" c={GRNINK}>£300 a month</Tx>
+        <Tx t={t} a={n2 + 0.8} x={800} y={982} size={36} w={400} align="center" c={GRNINK}>that goes up</Tx>
         <Tx t={t} a={yrs} x={110} y={330} size={44} dim>20 years</Tx>
         <Tx t={t} a={pc} x={110} y={390} size={44} dim>at 7% a year</Tx>
-        <Tx t={t} a={k156} x={1250} y={yA - 42} size={80}>about £156,000</Tx>
-        <Tx t={t} a={k250} x={1250} y={TOP - 42} size={80} c={GRNINK}>about £250,000</Tx>
+        <Tx t={t} a={k156} x={1250} y={yA - 38} size={72}>about £156,000</Tx>
+        <Tx t={t} a={k250} x={1250} y={TOP - 38} size={72} c={GRNINK}>about £250,000</Tx>
         <Tx t={t} a={more} x={1250} y={(TOP + yA) / 2 - 22} size={44} c={GRNINK}>nearly £100,000 more</Tx>
         <Src t={t} a={poorer}>Money you hadn&rsquo;t got used to yet. An example at 7% a year, not a forecast.</Src>
       </AbsoluteFill>
@@ -990,9 +1107,10 @@ const Step5: React.FC<{t: number}> = ({t}) => {
   const s = said(t);
   return (
     <AbsoluteFill>
-      <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>After step 5</div>
+      <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>{s && s.n === '1' ? 'After step 5' : 'Step 5 of 5 · the last cut'}</div>
+      {s && s.n === '1' ? <Tx t={t} a={s.on} x={1000} y={130} size={96} c={GRNINK}>99 crossed off</Tx> : null}
       <Count t={t} n={s && s.n === '1' ? '1' : 'about 4'} a={s && s.n === '1' ? s.on : 0} est={!(s && s.n === '1')} />
-      <Block t={t} />
+      <Block t={t} smoke={false} />
     </AbsoluteFill>
   );
 };
@@ -1013,6 +1131,8 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
       <AbsoluteFill>
         <Block t={t} cam={cam} by={t < cut ? 360 : 420} v={(id) => (id === KEEP ? 1 : 0)} />
         {t < a + 0.25 ? <Count t={t} n="1" a={0} /> : null}
+        {t < a + 0.25 ? <Tx t={t} a={0} x={1000} y={130} size={96} c={GRNINK}>99 crossed off</Tx> : null}
+        <Chip t={t} a={a + 0.25} until={cut} x={110} y={90} c={LINE} size={56}>1 still in &middot; 99 crossed off</Chip>
         <Chip t={t} a={d31} until={cut} x={110} y={900} c={LINE} size={64}>31 December 2027</Chip>
         <Tx t={t} a={year} until={notamt} x={0} w={1920} align="center" y={130} size={72}>The year is what you can&rsquo;t get back.</Tx>
         <Tx t={t} a={notamt} x={0} w={1920} align="center" y={96} size={60} dim>It&rsquo;s not the amount.</Tx>
@@ -1028,12 +1148,14 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
     if (t < lands[i]) return null;
     const ghost = gone && i !== 2 ? 0.14 : 1, fallen = gone && i === 2 && t >= boil ? io((t - boil) / 0.9) : 0;
     const k = bounce((t - (t >= thats && t < thats + 0.6 ? thats : lands[i])) / 0.5) * small * BIG;
-    return <g key={i} opacity={ghost * cl(1 - fallen * 1.7)} transform={`translate(${IX[i]} ${SILL + fallen * 320}) rotate(${fallen * 70}) scale(${k}) translate(0 ${-h})`}>{el}</g>;
+    const m = io((t - lands[i] - 0.75) / 0.45); // shown large in the pane on its line, then set down on the sill
+    return <g key={i} opacity={ghost * cl(1 - fallen * 1.7)} transform={`translate(${lerp(960, IX[i], m)} ${lerp(690, SILL, m) + fallen * 320}) rotate(${fallen * 70}) scale(${k * lerp(2.0, 1, m)}) translate(0 ${-h})`}>{el}</g>;
   };
   const zoom = 1 + 0.5 * (1 - up(t, cut, 0.5));
   return (
     <AbsoluteFill>
-      <Head t={t} a={cut} k="The one person left" big="31 December 2027" b={cut} />
+      <Head t={t} a={cut} k="The one person left" big="31 December 2027" b={cut} corner={false} />
+      <Chip t={t} a={cut + 0.4} x={1250} y={60} c={PALE} fg={LINE} size={30}>Next: what I&rsquo;m setting up for 2027</Chip>
       <Svg>
         <g transform={`translate(960 520) scale(${zoom}) translate(-960 -520)`}>
           <rect x={250} y={215} width={1420} height={SILL - 215} rx={12} fill={dark > 0 ? '#dfe4ec' : HI} opacity={1} {...K} strokeWidth={10} />
@@ -1045,6 +1167,11 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
           {item(3, <g transform="translate(0 0) scale(0.8)"><Boat /></g>, 53)}
           {item(4, <g transform="translate(0 -6) scale(0.6)"><Balloon c="#9fdcb9" /></g>, 126)}
           {t >= boil && t < thats ? <At x={300} y={300} s={0.9 * bounce((t - boil) / 0.45)}><Boiler t={t} gauge={1} broken={1} /></At> : null}
+          {t >= avg + 2.4 && t < fifty ? (
+            <g>
+              <path d="M1010 330 L1090 270 L1170 350 L1250 290 L1330 380 L1410 300 L1490 260 L1570 340 L1640 300" fill="none" stroke={LINE} strokeWidth={8} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - cl((t - avg - 2.4) / 2.2)} />
+            </g>
+          ) : null}
           <rect x={190} y={SILL} width={1540} height={30} rx={8} fill="#cfd6e2" {...K} />
         </g>
       </Svg>
@@ -1057,14 +1184,16 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={order} until={try3} x={0} w={1920} align="center" y={990} size={50}>In that order.</Tx>
       <Tx t={t} a={try3} until={boil} x={0} w={1920} align="center" y={990} size={46} dim>Start at step 3, with nothing behind it&hellip;</Tx>
       <Tx t={t} a={boil} until={thats} x={0} w={1920} align="center" y={990} size={50}>&hellip;and the first broken boiler takes you out.</Tx>
-      <Chip t={t} a={hustle} until={four} x={470} y={986} c={PALE} fg={LINE} size={34}>No side hustle</Chip>
-      <Chip t={t} a={picks} until={four} x={800} y={986} c={PALE} fg={LINE} size={34}>No stock picks</Chip>
-      <Chip t={t} a={clever} until={four} x={1130} y={986} c={PALE} fg={LINE} size={34}>Nothing clever</Chip>
-      <Tx t={t} a={four} until={avg} x={0} w={1920} align="center" y={990} size={50}>On £300 a month: under £4,000 in the account.</Tx>
+      <Tx t={t} a={thats} until={hustle} x={310} y={240} size={72}>That&rsquo;s it.</Tx>
+      <Tx t={t} a={hustle} until={four} x={310} y={240} size={72}>No side hustle.</Tx>
+      <Tx t={t} a={picks} until={four} x={310} y={326} size={72}>No stock picks.</Tx>
+      <Tx t={t} a={clever} until={four} x={310} y={440} size={72}>Nothing clever.</Tx>
+      <Tx t={t} a={four} until={fifty} x={310} y={246} size={90} c={GRNINK}>under £4,000</Tx>
+      <Tx t={t} a={four + 0.6} until={fifty} x={316} y={356} size={38} dim>in the account, on £300 a month</Tx>
       <Tx t={t} a={avg} until={fifty} x={0} w={1920} align="center" y={994} size={40} dim>7% is a long-run average: some years up 20, some years down 20.</Tx>
-      <Tx t={t} a={fifty} x={300} y={250} size={130} c={GRNINK}>£50 a month</Tx>
-      <Tx t={t} a={mean} until={works} x={308} y={400} size={46} dim>I mean that.</Tx>
-      <Tx t={t} a={works} x={308} y={400} size={46}>All five work exactly the same.</Tx>
+      <Tx t={t} a={fifty} x={310} y={236} size={104} c={GRNINK}>£50 a month</Tx>
+      <Tx t={t} a={mean} until={works} x={316} y={356} size={38} dim>I mean that.</Tx>
+      <Tx t={t} a={works} x={316} y={356} size={38}>All five work exactly the same.</Tx>
       <Tx t={t} a={fix} x={0} w={1920} align="center" y={990} size={46} dim>You can fix the amount later.</Tx>
     </AbsoluteFill>
   );
@@ -1077,7 +1206,7 @@ const Mine: React.FC<{t: number}> = ({t}) => {
   const X0 = 430, CW2 = 96, Y0 = 330;
   return (
     <AbsoluteFill>
-      <Head t={t} a={a} k={t >= same5 ? 'The same five' : 'My plan'} big="What I&rsquo;m setting up for 2027" b={a + 0.1} />
+      <Head t={t} a={a} k={t >= same5 ? 'The same five' : 'My plan'} big="What I&rsquo;m setting up for 2027" b={a + 0.1} corner={false} />
       <Svg>
         <rect x={X0 - 30} y={Y0 - 90} width={CW2 * 12 + 60} height={620} rx={18} fill="#fff" {...K} />
         <rect x={X0 - 30} y={Y0 - 90} width={CW2 * 12 + 60} height={70} rx={18} fill={LINE} />
@@ -1099,7 +1228,7 @@ const Mine: React.FC<{t: number}> = ({t}) => {
         {t >= rise ? <path d={`M${X0 + 40} ${Y0 + 366} H${X0 + CW2 * 12 - 70} m-26 -22 l26 22 l-26 22`} fill="none" stroke={GRNINK} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - up(t, rise, 0.8)} /> : null}
         {t >= k1 ? <At x={96} y={Y0 + 20} s={0.44 * bounce((t - k1) / 0.5)}><Case notes={10} sheet={t >= own ? cl((t - own) / 0.6) : 0} /></At> : null}
       </Svg>
-      <Tx t={t} a={k1} x={60} y={560} size={32} w={300} align="center">£1,000, untouched</Tx>
+      <Tx t={t} a={k1} x={60} y={578} size={32} w={300} align="center">£1,000, untouched</Tx>
       <Tx t={t} a={so} x={X0 + CW2 * 12 + 56} y={Y0 + 76} size={34}>standing order</Tx>
       <Tx t={t} a={pay} x={X0 + CW2 * 12 + 56} y={Y0 + 122} size={28} dim>day after payday</Tx>
       <Tx t={t} a={look} x={X0 + CW2 * 12 + 56} y={Y0 + 232} size={34}>4 looks</Tx>
@@ -1136,12 +1265,17 @@ const Close: React.FC<{t: number}> = ({t}) => {
   }
   return (
     <AbsoluteFill>
-      <div style={{...T, left: 110, top: 96, fontSize: 60}}>What those payments turn into</div>
+      <div style={{...T, left: 110, top: 70, fontSize: 60}}>What those payments turn into</div>
       <Svg>
-        {Array.from({length: 12}, (_, i) => <Coin key={i} x={140 + i * 66} y={220 + Math.sin(t * 2.4 - i * 0.5) * 7} r={26 * bounce((t - ifw - i * 0.07) / 0.4)} />)}
-        <rect x={1010} y={260} width={800} height={450} rx={24} fill={PALE} stroke={SLATE} strokeWidth={6} strokeDasharray="18 14" />
+        {Array.from({length: 10}, (_, i) => {
+          const hot = (i === 0 && t >= y11) || (i === 9 && t >= m17), k = bounce((t - ifw - 0.1 - i * 0.14) / 0.45) * (hot ? 1.12 + 0.06 * Math.sin(t * 5) : 1);
+          return <rect key={i} x={110 + i * 84} y={196} width={70} height={70} rx={12} fill={i === 0 && t >= y11 ? LINE : i === 9 && t >= m17 ? GRN : HI} {...K} strokeWidth={5} transform={`translate(${145 + i * 84} 231) scale(${k}) translate(${-145 - i * 84} -231)`} />;
+        })}
+        <rect x={1010} y={260} width={800} height={450} rx={24} fill={PALE} stroke={SLATE} strokeWidth={6} strokeDasharray="18 14" strokeDashoffset={-t * 24} />
+        <text x={1410} y={330} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={40} fill={SLATE} letterSpacing="0.1em">WATCH NEXT</text>
         <path d="M1370 425 L1470 485 L1370 545 Z" fill="#fff" stroke={SLATE} strokeWidth={6} strokeLinejoin="round" transform={`translate(1410 485) scale(${1 + 0.06 * Math.sin(t * 3)}) translate(-1410 -485)`} />
       </Svg>
+      <Tx t={t} a={A('leave them alone')} until={first} x={110} y={300} size={48} dim>when you leave them alone</Tx>
       <Tx t={t} a={first} x={110} y={300} size={48} dim>your first £100,000</Tx>
       <Tx t={t} a={y11} x={110} y={360} size={150}>11 years</Tx>
       <Tx t={t} a={lastt} x={110} y={570} size={48} dim>your last one</Tx>
