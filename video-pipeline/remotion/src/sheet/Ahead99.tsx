@@ -1,9 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import '../fonts';
-// ESTIMATED word times until the voice is made (projects/ahead-of-99-percent/words-estimate.json is the script's own
-// words at an even pace). Swap this import for words.json once the voice exists; every time below is asked for by phrase.
-import words from '../../../projects/ahead-of-99-percent/words-estimate.json';
+// Times are the voice's own word times (projects/ahead-of-99-percent/words.json, from voice.json);
+import words from '../../../projects/ahead-of-99-percent/words.json';
 import {finder} from './kitDark';
 import {DIM, GRN, INK} from './phoneKit';
 
