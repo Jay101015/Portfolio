@@ -990,11 +990,11 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={ms} until={p12} x={1040} y={214} size={72}>Morningstar measured it.</Tx>
       <Tx t={t} a={ms + 2.0} until={p12} x={1046} y={310} size={44} dim>US funds, over ten years</Tx>
       <Tx t={t} a={p12} until={k21} x={1040} y={200} size={130} c={RED}>about 1.2%</Tx>
-      <Tx t={t} a={p12 + 0.5} until={k21} x={1046} y={346} size={38} dim>a year less than the funds they were in</Tx>
+      <Tx t={t} a={p12 + 0.5} until={sound + 2.1} x={1046} y={346} size={38} dim>a year less than the funds they were in</Tx>
       <Chip t={t} a={same} until={k21} x={1040} y={410} c={PALE} fg={LINE} size={36}>Same funds</Chip>
       <Tx t={t} a={inout} until={k21} x={50} y={858} size={40} dim>in and out,</Tx>
       <Tx t={t} a={inout + 0.9} until={k21} x={50} y={906} size={40} dim>at the wrong times</Tx>
-      <Tx t={t} a={sound + 2.1} until={k21} x={1046} y={452} size={40} dim>on £300 a month, over 20 years&hellip;</Tx>
+      <Tx t={t} a={sound + 2.1} until={k21} x={1046} y={346} size={38} dim>on £300 a month, over 20 years&hellip;</Tx>
       <Tx t={t} a={k21} until={rule - 0.1} x={1040} y={214} size={100} c={RED}>about £21,000</Tx>
       <Tx t={t} a={k21 + 0.5} until={rule - 0.1} x={1046} y={356} size={42} dim>on £300 a month over 20 years</Tx>
       <Tx t={t} a={fid} until={rule - 0.1} x={1046} y={420} size={56}>For fiddling.</Tx>
