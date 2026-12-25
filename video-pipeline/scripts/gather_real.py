@@ -9,18 +9,30 @@ Writes into projects/<name>/real/: <name>.png (top of the page, 1600 wide) and <
 their author and licence in sources.json; sheet.png, one labelled contact sheet to choose from by eye.
 Only CC0, public domain, CC BY and CC BY-SA files are taken; each one's credit goes in the description.
 """
-import json, os, re, subprocess, sys, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 UA = {"User-Agent": "everyday-investor-video-pipeline/1.0 (news explainer research)"}
 OK = re.compile(r"^(cc0|public domain|pd|cc by(-sa)?( \d\.\d)?)", re.I)
 
 
+def fetch(url, timeout=60):
+    """One polite request: a pause before it, and a longer wait and another try when the site says 429."""
+    for wait in (2, 20, 60):
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+    raise RuntimeError("429 three times: " + url[:90])
+
+
 def get_json(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-        return json.load(r)
+    return json.loads(fetch(url, 40))
 
 
-def commons(query, n):
+def commons(query, n, relevance=False):
     api = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": query + " filetype:bitmap|video", "gsrnamespace": 6, "gsrlimit": 40,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
@@ -32,10 +44,12 @@ def commons(query, n):
         if not OK.match(lic.strip()) or (ii.get("width") or 0) < 1000:
             continue
         author = re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")).strip()[:120]
-        out.append({"title": p["title"], "url": ii.get("thumburl") if ii.get("mime", "").startswith("image") else ii.get("url"), "page": ii.get("descriptionurl"),
+        out.append({"rank": p.get("index", 0), "title": p["title"], "url": ii.get("thumburl") if ii.get("mime", "").startswith("image") else ii.get("url"), "page": ii.get("descriptionurl"),
                     "mime": ii.get("mime"), "licence": lic, "author": author, "date": re.sub(r"<[^>]+>", "", (meta.get("DateTimeOriginal") or {}).get("value", ""))[:40],
                     "w": ii.get("width"), "h": ii.get("height")})
-    out.sort(key=lambda h: h["date"], reverse=True)
+    out.sort(key=(lambda h: h["rank"]) if relevance else (lambda h: h["date"]), reverse=not relevance)
+    for h in out:
+        h.pop("rank", None)
     return out[:n]
 
 
@@ -43,17 +57,21 @@ def main(project):
     real = os.path.join(project, "real")
     want = json.load(open(os.path.join(real, "wanted.json")))
     sources, tiles = {}, []
+    try:  # keep the credit of every file from an earlier run that is still in the folder
+        sources = {k: v for k, v in json.load(open(os.path.join(real, "sources.json"))).items() if os.path.exists(os.path.join(real, k))}
+    except Exception:  # noqa: BLE001
+        pass
     for c in want.get("commons", []):
         try:
-            hits = commons(c["query"], int(c.get("n", 10)))
+            hits = commons(c["query"], int(c.get("n", 10)), c.get("order") == "relevance")
         except Exception as e:  # noqa: BLE001
             print("commons failed:", c["query"], e); hits = []
         for i, h in enumerate(hits, 1):
             ext = ".jpg" if h["mime"] in ("image/jpeg", "image/png", "image/webp", "image/tiff") else os.path.splitext(urllib.parse.urlparse(h["url"]).path)[1] or ".bin"
             name = f"{c['name']}-{i:02d}{ext}"
             try:
-                with urllib.request.urlopen(urllib.request.Request(h["url"], headers=UA), timeout=120) as r, open(os.path.join(real, name), "wb") as f:
-                    f.write(r.read())
+                with open(os.path.join(real, name), "wb") as f:
+                    f.write(fetch(h["url"], 120))
             except Exception as e:  # noqa: BLE001
                 print("download failed:", h["title"], e); continue
             sources[name] = h

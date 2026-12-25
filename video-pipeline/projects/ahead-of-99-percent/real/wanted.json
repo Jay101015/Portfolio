@@ -1,14 +1,10 @@
 {"commons": [
- {"name": "gold", "query": "gold bars", "n": 12},
- {"name": "bullion", "query": "gold bullion", "n": 8},
- {"name": "coins", "query": "gold coins", "n": 8},
- {"name": "summit", "query": "summit silhouette", "n": 8},
- {"name": "arms", "query": "arms raised silhouette", "n": 8},
- {"name": "hiker", "query": "hiker summit sunrise", "n": 8},
- {"name": "crowd", "query": "crowd from above", "n": 8},
- {"name": "commuters", "query": "commuters", "n": 8},
- {"name": "rush", "query": "rush hour crowd", "n": 6},
- {"name": "window", "query": "lit window night", "n": 10},
- {"name": "tower", "query": "tower block night", "n": 8},
- {"name": "stairs", "query": "long staircase", "n": 6}
+ {"name": "crowd", "query": "crowd aerial", "n": 6, "order": "relevance"},
+ {"name": "commuters", "query": "commuters London", "n": 6, "order": "relevance"},
+ {"name": "people", "query": "crowd of people street", "n": 6, "order": "relevance"},
+ {"name": "summit", "query": "silhouette summit", "n": 6, "order": "relevance"},
+ {"name": "jump", "query": "silhouette jumping sunset", "n": 6, "order": "relevance"},
+ {"name": "hiker", "query": "hiker arms raised", "n": 6, "order": "relevance"},
+ {"name": "coins", "query": "gold coins", "n": 6, "order": "relevance"},
+ {"name": "bars", "query": "gold bars", "n": 6, "order": "relevance"}
 ]}
