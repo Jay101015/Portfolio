@@ -14,6 +14,10 @@ builds them). pick-sheet.png shows them side by side and at phone size:
 2. "99 GAVE UP. 1 DIDN'T." The same commuters, and one figure leaping over two gold bars.
 3. "99 MISS THIS. 1 DOESN'T." The gold bars alone.
 
+4. The steps (Jeffrey, 25 Dec: "I like the idea of the steps"): "99 STOP HERE. 1 GETS THIS." Five dark steps, real
+   figures in silhouette on the lower four, one leaping at the top beside two gold bars. 5 is the same picture with
+   "99 TURN BACK." Both use only CC0 and public-domain photos, so no credit line is needed (real/make_steps_thumb.py).
+
 Options 1 and 2 use a CC BY-SA photo, so this line goes in the description if one of them is used:
 Thumbnail photo: "Commuters walking past a train at London Kings Cross" by Will Melbourne, CC BY-SA 4.0, via Wikimedia Commons (cropped, in grey).
 
