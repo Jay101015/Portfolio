@@ -93,7 +93,7 @@ const OUTS: Out[] = [
   {lo: 69, hi: 90, from: A('another fifth have less'), to: A('less than a thousand pounds', 1, true), key: (id) => id % 20},
   {lo: 35, hi: 69, from: A('thirty-five people in a hundred'), to: A('any investments at all', 1, true), key: (id) => (id % 2) * 50 + (id % 20)},
   {lo: 11, hi: 35, from: A('only eleven percent'), to: A('say they invest regularly', 1, true), key: (id) => id % 20},
-  {lo: 4, hi: 11, from: A('eleven becomes about four'), to: A('eleven becomes about four') + 0.95},
+  {lo: 4, hi: 11, from: A('eleven becomes about four'), to: A('eleven becomes about four') + 0.7},
   {lo: 1, hi: 4, from: A("and that's the one person left"), to: A('the one person left') + 0.2},
 ];
 const OUT_AT: number[] = (() => {
@@ -123,7 +123,7 @@ const Corner: React.FC<{t: number}> = ({t}) => {
   const s = said(t);
   if (!s) return null;
   return (
-    <div style={{...T, right: 110, top: 40, fontSize: 34, background: PALE, borderRadius: 30, padding: '10px 22px 10px 16px', display: 'flex', alignItems: 'center', gap: 12, transform: `scale(${1 + 0.25 * (1 - up(t, s.on, 0.4))})`, transformOrigin: 'right center'}}>
+    <div style={{...T, right: 110, top: 32, fontSize: 40, background: PALE, borderRadius: 30, padding: '10px 22px 10px 16px', display: 'flex', alignItems: 'center', gap: 12, transform: `scale(${1 + 0.25 * (1 - up(t, s.on, 0.4))})`, transformOrigin: 'right center'}}>
       <span style={{display: 'inline-block', width: 22, height: 28, borderRadius: 4, background: HI, border: `3px solid ${LINE}`}} />
       {s.n} <span style={{color: SLATE, fontWeight: 600}}>still in</span>
     </div>
@@ -372,7 +372,7 @@ const Opening: React.FC<{t: number}> = ({t}) => {
   return (
     <AbsoluteFill>
       <div style={{...S, left: 110, top: 58, fontSize: 34, textTransform: 'uppercase', letterSpacing: '0.08em'}}>A hundred people in the UK</div>
-      {t >= ninety && t < five ? <Count t={t} n="99" a={ninety} label="crossed off" /> : <Count t={t} n="100" a={hund - 9} />}
+      {t >= ninety && t < five ? <Count t={t} n="99" a={ninety} label="crossed off" /> : (t >= three && t < you) || t >= nobody ? null : <Count t={t} n="100" a={hund - 9} />}
       <AbsoluteFill style={{transform: 'scale(0.86)', transformOrigin: '960px 250px'}}>
         <Block t={t} v={v} mark={(id) => (hop >= 0 && id === hops[hop] ? 'ring' : null)} />
       </AbsoluteFill>
@@ -987,7 +987,7 @@ const Step4: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={second} until={ms} x={1100} y={352} size={42} dim>then: when to get back in?</Tx>
       <Tx t={t} a={back + 1.3} until={ms} x={60} y={HI_Y - 60} size={44}>back in here</Tx>
       <Tx t={t} a={back + 1.6} until={ms} x={50} y={880} size={34} c={RED}>the rise in between: missed</Tx>
-      <Tx t={t} a={ms} until={p12} x={1040} y={214} size={72}>Morningstar measured it.</Tx>
+      <Tx t={t} a={ms} until={p12} x={1040} y={220} size={62}>Morningstar measured it.</Tx>
       <Tx t={t} a={ms + 2.0} until={p12} x={1046} y={310} size={44} dim>US funds, over ten years</Tx>
       <Tx t={t} a={p12} until={k21} x={1040} y={200} size={130} c={RED}>about 1.2%</Tx>
       <Tx t={t} a={p12 + 0.5} until={sound + 2.1} x={1046} y={346} size={38} dim>a year less than the funds they were in</Tx>
@@ -1091,16 +1091,16 @@ const Step5: React.FC<{t: number}> = ({t}) => {
           <At x={560 + sway(0)} y={yA} s={0.95}><Balloon c="#e3e8f0" /></At>
           <At x={1000 + sway(2)} y={yB} s={0.95}><Balloon c="#9fdcb9" flame={puff} /></At>
         </Svg>
-        <Tx t={t} a={n1} x={360} y={938} size={36} w={400} align="center">£300 a month</Tx>
-        <Tx t={t} a={n1 + 0.8} x={360} y={982} size={36} w={400} align="center" dim>never changed</Tx>
-        <Tx t={t} a={n2} x={800} y={938} size={36} w={400} align="center" c={GRNINK}>£300 a month</Tx>
-        <Tx t={t} a={n2 + 0.8} x={800} y={982} size={36} w={400} align="center" c={GRNINK}>that goes up</Tx>
+        <Tx t={t} a={n1} x={360} y={930} size={34} w={400} align="center">£300 a month</Tx>
+        <Tx t={t} a={n1 + 0.8} x={360} y={970} size={34} w={400} align="center" dim>never changed</Tx>
+        <Tx t={t} a={n2} x={800} y={930} size={34} w={400} align="center" c={GRNINK}>£300 a month</Tx>
+        <Tx t={t} a={n2 + 0.8} x={800} y={970} size={34} w={400} align="center" c={GRNINK}>that goes up</Tx>
         <Tx t={t} a={yrs} x={110} y={330} size={44} dim>20 years</Tx>
         <Tx t={t} a={pc} x={110} y={390} size={44} dim>at 7% a year</Tx>
         <Tx t={t} a={k156} x={1250} y={yA - 38} size={72}>about £156,000</Tx>
         <Tx t={t} a={k250} x={1250} y={TOP - 38} size={72} c={GRNINK}>about £250,000</Tx>
         <Tx t={t} a={more} x={1250} y={(TOP + yA) / 2 - 22} size={44} c={GRNINK}>nearly £100,000 more</Tx>
-        <Src t={t} a={poorer}>Money you hadn&rsquo;t got used to yet. An example at 7% a year, not a forecast.</Src>
+        <Tx t={t} a={poorer} x={110} y={1030} size={28} dim>Money you hadn&rsquo;t got used to yet. An example at 7% a year, not a forecast.</Tx>
       </AbsoluteFill>
     );
   }
@@ -1149,13 +1149,13 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
     const ghost = gone && i !== 2 ? 0.14 : 1, fallen = gone && i === 2 && t >= boil ? io((t - boil) / 0.9) : 0;
     const k = bounce((t - (t >= thats && t < thats + 0.6 ? thats : lands[i])) / 0.5) * small * BIG;
     const m = io((t - lands[i] - 0.75) / 0.45); // shown large in the pane on its line, then set down on the sill
-    return <g key={i} opacity={ghost * cl(1 - fallen * 1.7)} transform={`translate(${lerp(960, IX[i], m)} ${lerp(690, SILL, m) + fallen * 320}) rotate(${fallen * 70}) scale(${k * lerp(2.0, 1, m)}) translate(0 ${-h})`}>{el}</g>;
+    return <g key={i} opacity={ghost * cl(1 - fallen * 1.7)} transform={`translate(${lerp(i < 2 ? 960 : i === 4 ? 1500 : 1330, IX[i], m)} ${lerp(i < 2 ? 690 : i === 4 ? 740 : 650, SILL, m) + fallen * 320}) rotate(${fallen * 70}) scale(${k * lerp(2.0, 1, m)}) translate(0 ${-h})`}>{el}</g>;
   };
   const zoom = 1 + 0.5 * (1 - up(t, cut, 0.5));
   return (
     <AbsoluteFill>
       <Head t={t} a={cut} k="The one person left" big="31 December 2027" b={cut} corner={false} />
-      <Chip t={t} a={cut + 0.4} x={1250} y={60} c={PALE} fg={LINE} size={30}>Next: what I&rsquo;m setting up for 2027</Chip>
+      <Chip t={t} a={cut + 0.4} x={900} y={58} c={LINE} size={46}>Next: what I&rsquo;m setting up for 2027</Chip>
       <Svg>
         <g transform={`translate(960 520) scale(${zoom}) translate(-960 -520)`}>
           <rect x={250} y={215} width={1420} height={SILL - 215} rx={12} fill={dark > 0 ? '#dfe4ec' : HI} opacity={1} {...K} strokeWidth={10} />
@@ -1184,7 +1184,6 @@ const Dec31: React.FC<{t: number}> = ({t}) => {
       <Tx t={t} a={order} until={try3} x={0} w={1920} align="center" y={990} size={50}>In that order.</Tx>
       <Tx t={t} a={try3} until={boil} x={0} w={1920} align="center" y={990} size={46} dim>Start at step 3, with nothing behind it&hellip;</Tx>
       <Tx t={t} a={boil} until={thats} x={0} w={1920} align="center" y={990} size={50}>&hellip;and the first broken boiler takes you out.</Tx>
-      <Tx t={t} a={thats} until={hustle} x={310} y={240} size={72}>That&rsquo;s it.</Tx>
       <Tx t={t} a={hustle} until={four} x={310} y={240} size={72}>No side hustle.</Tx>
       <Tx t={t} a={picks} until={four} x={310} y={326} size={72}>No stock picks.</Tx>
       <Tx t={t} a={clever} until={four} x={310} y={440} size={72}>Nothing clever.</Tx>
@@ -1210,6 +1209,7 @@ const Mine: React.FC<{t: number}> = ({t}) => {
       <Svg>
         <rect x={X0 - 30} y={Y0 - 90} width={CW2 * 12 + 60} height={620} rx={18} fill="#fff" {...K} />
         <rect x={X0 - 30} y={Y0 - 90} width={CW2 * 12 + 60} height={70} rx={18} fill={LINE} />
+        {t >= a + 1.6 && t < so ? <text x={X0 + CW2 * 6} y={Y0 + 350} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={320} fill="#e9edf4" opacity={up(t, a + 1.6, 0.4) * (1 - up(t, so - 0.4, 0.4))}>2027</text> : null}
         <circle cx={X0 + 200} cy={Y0 - 96} r={14} fill={HI} stroke={LINE} strokeWidth={4} />
         <circle cx={X0 + CW2 * 12 - 200} cy={Y0 - 96} r={14} fill={HI} stroke={LINE} strokeWidth={4} />
         {'JFMAMJJASOND'.split('').map((m, i) => {
