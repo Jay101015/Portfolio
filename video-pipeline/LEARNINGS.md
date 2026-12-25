@@ -989,3 +989,23 @@ retention side is still to be read at day 7.
   "QUIT HERE. MISS THIS." Best CTR on the channel so far (retire-1-million-uk was 4.0% on 2.6k). About 123 of the
   700-odd views are clicks; the rest are feed autoplays. Impressions still climbing in a straight line, no plateau.
   First thumbnail made under the FOMO rule, and the first to carry a person (his ask): keep both for the next one.
+
+## ahead-of-99-percent: "How to Get Ahead of 99% of People in 2027" (started 24 Dec 2026)
+- Script: a hundred people, five steps, 100 to 69 to 35 to 11 to about 4 to 1; the last two cuts are said aloud to
+  be an estimate. Jeffrey, 25 Dec: "We don't need my story, just what I will be doing": his figures and the crypto
+  story are out, his 2027 plan stays. Built on the first-100k retention read: the opening sets a game and does not
+  give the answer; each step ends on how to do it this week. 1,715 words, about 8 minutes.
+- Jeffrey's brief for the picture, 26 Dec: "really incorporate canva art I like that and it works for the video but
+  try to be fresh and not constantly repeating the same things."
+- Director's plan (26 Dec): "the knockout", a test the viewer takes. One full-page drawing with a moving part per
+  section, type as the guest, no bars and no strip along the foot. The count lives in a block of flats with 100
+  windows lit highlighter yellow that go out to slate (changed from 100 bulbs: windows are homes). The block returns
+  full-frame only for each cut, emptied a different way each time. Steps: 1 a glass emergency case and a boiler;
+  2 a safe with a cobweb, then a crate with a band (the ISA); 3 a timer box with three dials; 4 a harbour, the tide
+  drops a fifth, one boat hauled out in red; 5 two balloons; then the last lit window as the ending, and a 2027
+  wall planner for his plan. Nine drawings asked for: block, case, boiler, safe, crate, timer, harbour, boat, balloon.
+- Built so far: remotion/src/sheet/Ahead99.tsx with the block drawn in code (grid, count, opening, a cut), on
+  estimated word times (projects/ahead-of-99-percent/words-estimate.json) until the voice exists.
+- Blocked, 26 Dec: no voice made (he has not said "approved"; the four 2027-plan lines are my guesses). Canva's image
+  generator refused twice more (it made seven images on 22 Dec, then nothing since). The FCA, YouGov and press pages
+  cannot be opened from the build session, so the figures are checked by search only.
