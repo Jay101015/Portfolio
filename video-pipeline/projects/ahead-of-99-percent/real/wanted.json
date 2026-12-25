@@ -1,0 +1,15 @@
+{"commons": [
+ {"name": "gold", "query": "gold bars bullion stack", "n": 10},
+ {"name": "vault", "query": "gold vault Bank of England bars", "n": 6},
+ {"name": "coins", "query": "pile of gold coins", "n": 6},
+ {"name": "summit", "query": "person arms raised mountain summit", "n": 10},
+ {"name": "cheer", "query": "man celebrating arms raised victory", "n": 8},
+ {"name": "finish", "query": "runner crossing finish line winner marathon", "n": 10},
+ {"name": "lead", "query": "race leader ahead of the pack running", "n": 8},
+ {"name": "crowd", "query": "crowd of commuters London rush hour", "n": 8},
+ {"name": "queue", "query": "long queue of people waiting", "n": 6},
+ {"name": "window", "query": "single lit window night apartment building", "n": 10},
+ {"name": "tower", "query": "tower block at night lit windows", "n": 8},
+ {"name": "stairs", "query": "person climbing long staircase steps", "n": 8},
+ {"name": "away", "query": "man walking away alone from behind", "n": 6}
+]}
