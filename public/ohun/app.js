@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- state ---------- */
 const KEY = 'ohun:v1';
-const S = Object.assign({ lang: 'yo', done: {}, srs: {}, watch: {}, quiz: [], slow: false, hide: false },
+const S = Object.assign({ lang: 'yo', done: {}, srs: {}, watch: {}, quiz: [], slow: false, hide: false, pace: 1 },
   JSON.parse(localStorage.getItem(KEY) || '{}'));
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 const courses = {};
@@ -131,64 +131,75 @@ function deck(c) {
   return { all, due: all.filter(it => !S.srs[it.id] || S.srs[it.id].due <= now) };
 }
 
-/* ---------- lesson session script ---------- */
+/* ---------- lesson session script ----------
+   The narrator fades out of English as the course goes on:
+   unit 1  English narrator, "How do you say ...?" prompts
+   unit 2  narrator's instructions switch to the target language; you also answer lines spoken to you, with an English hint
+   unit 3  no hints: you are spoken to in the language and answer in it; English only cues individual phrases
+   unit 4+ English is heard once per new phrase, to give its meaning; everything else is in the language */
 function buildSession(c, lesson) {
-  const L = c.leadins, steps = [];
-  const narr = (key, text) => steps.push({ kind: 'narr', a: L[key], who: 'Narrator', en: text });
-  const prompt = (it, lead) => {
-    if (!it.direct) steps.push({ kind: 'narr', a: L[lead], who: 'Narrator', en: it.en, quiet: true });
-    steps.push({ kind: 'narr', a: it.q, who: 'Narrator', en: it.en, group: true });
-    steps.push({ kind: 'wait', forA: it.a, mul: 1.3, add: 1.6, who: 'Your turn', en: it.en });
+  const L = c.leadins, T = c.tl, u = lesson.u, steps = [];
+  const narr = key => steps.push(u >= 2 && T[key]
+    ? { kind: 'narr', a: T[key].a, who: 'Narrator', it: T[key] }
+    : { kind: 'narr', a: L[key], who: 'Narrator', en: { welcome: 'Listen to this conversation.', review: 'First, a quick review.', again: 'Listen to the conversation again.', respond: 'Now you take part. Say the reply before you hear it.', done: "Well done. That's the end of this lesson." }[key] });
+  const answer = (it, en) => {
+    steps.push({ kind: 'wait', forA: it.a, mul: 1.15, add: 1.1, who: 'Your turn', en });
     steps.push({ kind: 'say', a: it.a, it, who: 'Answer' });
-    steps.push({ kind: 'wait', forA: it.a, mul: 1.1, add: 0.6, who: 'Repeat', it });
+    steps.push({ kind: 'wait', forA: it.a, mul: 1, add: 0.3, who: 'Repeat', it });
   };
-  const dialogue = () => lesson.dialogue.forEach(d => steps.push({ kind: 'say', a: d.a, it: d, who: 'Speaker ' + d.sp, gap: 500 }));
+  const prompt = it => { // English cue -> you say it
+    steps.push({ kind: 'narr', a: it.qh || it.q, who: 'Narrator', en: it.direct ? it.en : `How do you say: ${it.en}`, start: true });
+    answer(it, it.en);
+  };
+  const shadow = it => { // hear it in the language -> repeat it
+    steps.push({ kind: 'say', a: it.a, it, who: 'Listen and repeat', start: true });
+    steps.push({ kind: 'wait', forA: it.a, mul: 1.1, add: 0.5, who: 'Repeat', it });
+  };
+  const exchange = (a, b) => { // spoken to in the language -> you answer in the language
+    steps.push({ kind: 'say', a: a.a, it: a, who: 'Speaker ' + a.sp, gap: 150, start: true });
+    if (u <= 2) steps.push({ kind: 'narr', a: b.h, who: 'Narrator', en: 'Say: ' + b.en });
+    answer(b, u <= 2 ? b.en : 'Answer in ' + c.name);
+  };
+  const pairs = l => l.dialogue.slice(1).map((b, i) => [l.dialogue[i], b]);
+  const dialogue = () => lesson.dialogue.forEach(d => steps.push({ kind: 'say', a: d.a, it: d, who: 'Speaker ' + d.sp, gap: 250 }));
+  const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+  const earlier = lessonsOf(c).filter(l => l.n < lesson.n);
 
-  narr('welcome', 'Listen to this conversation.');
+  narr('welcome');
   dialogue();
-  // review of earlier lessons: due or weak cards first, then the most recent material
-  const prev = lessonsOf(c).filter(l => l.n < lesson.n).flatMap(l => l.items);
-  if (prev.length) {
-    const now = Date.now();
-    const pool = prev.slice(-40).sort((a, b) => ((S.srs[a.id] || {}).due || 0) - ((S.srs[b.id] || {}).due || 0));
-    const pick = pool.filter(it => !S.srs[it.id] || S.srs[it.id].due <= now + DAY).slice(0, 4);
-    while (pick.length < 4 && pool.length > pick.length) { const it = pool[pool.length - 1 - pick.length]; if (!pick.includes(it)) pick.push(it); else break; }
-    if (pick.length) { narr('review', 'First, a quick review.'); pick.forEach(it => prompt(it, 'remember')); }
+  // review: English-cued recall early on, then conversation in the language
+  if (earlier.length) {
+    narr('review');
+    if (u <= 2) {
+      const now = Date.now(), pool = earlier.flatMap(l => l.items).slice(-40);
+      const due = pool.filter(it => S.srs[it.id] && S.srs[it.id].due <= now + DAY);
+      shuffle(due.length >= 3 ? due : pool).slice(0, 3).forEach(prompt);
+    }
+    if (u >= 2) shuffle(earlier.slice(-4).flatMap(pairs)).slice(0, u === 2 ? 2 : 4).forEach(p => exchange(...p));
   }
-  // new material with graduated-interval recall: each new item comes back after 2 and after 5 more items
+  // new material; each new phrase comes back after 2 more items, and again after 5 in the early units
   const recalls = [];
+  let told = false;
   lesson.items.forEach((it, i) => {
     if (it.k === 'N') {
-      steps.push({ kind: 'narr', a: L.new, who: 'New', en: it.en, quiet: true, start: true });
-      steps.push({ kind: 'narr', a: it.q, who: 'New', en: it.en });
+      steps.push({ kind: 'narr', a: it.q, who: 'New', en: it.en, start: true });
       steps.push({ kind: 'say', a: it.a, it, who: 'Listen', note: true });
-      steps.push({ kind: 'narr', a: L.listen, who: 'Listen and repeat', it, quiet: true });
-      steps.push({ kind: 'say', a: it.a, it, who: 'Listen and repeat', rate: 0.8 });
-      steps.push({ kind: 'wait', forA: it.a, mul: 1.3, add: 0.8, who: 'Repeat', it });
-      steps.push({ kind: 'say', a: it.a, it, who: 'Once more' });
-      steps.push({ kind: 'wait', forA: it.a, mul: 1.1, add: 0.8, who: 'Repeat', it });
-      recalls.push({ at: i + 2, it }, { at: i + 5, it });
-    } else {
-      steps.push({ start: true, kind: 'skip' });
-      prompt(it, 'try');
-    }
-    recalls.filter(r => r.at === i).forEach(r => prompt(r.it, r.at % 2 ? 'how' : 'say'));
+      if (u >= 2 && !told) { told = true; steps.push({ kind: 'narr', a: T.listen.a, who: 'Narrator', it: T.listen }); }
+      steps.push({ kind: 'say', a: it.a, it, who: 'Listen and repeat', rate: u === 1 ? 0.85 : 1 });
+      steps.push({ kind: 'wait', forA: it.a, mul: 1.1, add: 0.5, who: 'Repeat', it });
+      recalls.push({ at: i + 2, it });
+      if (u <= 2) recalls.push({ at: i + 5, it });
+    } else if (u >= 4) shadow(it);
+    else prompt(it);
+    recalls.filter(r => r.at === i).forEach(r => (u >= 4 ? shadow(r.it) : prompt(r.it)));
   });
-  recalls.filter(r => r.at >= lesson.items.length).slice(0, 6).forEach(r => prompt(r.it, 'how'));
-  narr('again', 'Listen to the conversation again.');
+  recalls.filter(r => r.at >= lesson.items.length).slice(0, 4).forEach(r => (u >= 4 ? shadow(r.it) : prompt(r.it)));
+  narr('again');
   dialogue();
-  if (lesson.dialogue.some(d => d.sp === 'B')) {
-    narr('roleplay', 'Now you take part. Say the reply before you hear it.');
-    lesson.dialogue.forEach(d => {
-      if (d.sp === 'A') steps.push({ kind: 'say', a: d.a, it: d, who: 'Speaker A', gap: 300 });
-      else {
-        steps.push({ kind: 'wait', forA: d.a, mul: 1.3, add: 2, who: 'Your turn', en: d.en });
-        steps.push({ kind: 'say', a: d.a, it: d, who: 'Answer', gap: 400 });
-      }
-    });
-  }
-  narr('done', "Well done. That's the end of this lesson.");
-  return steps.filter(s => s.kind !== 'skip' || s.start);
+  narr('respond');
+  pairs(lesson).forEach(p => exchange(...p));
+  narr('done');
+  return steps;
 }
 
 /* ---------- views ---------- */
@@ -203,7 +214,7 @@ views.home = async () => {
   const watched = Object.keys(S.watch).filter(k => k.startsWith(S.lang + ':')).length;
   app.innerHTML = `
     <h1>${esc(c.name)} <span class="mut" lang="${c.lang}">· ${esc(c.native)}</span></h1>
-    <p class="mut">Listen, answer out loud, hear the answer. Each lesson is about 15 minutes and works best with your eyes off the screen.</p>
+    <p class="mut">Listen, answer out loud, hear the answer. The narrator starts in English and hands over to the language unit by unit, until you are simply being spoken to and answering. Works best with your eyes off the screen.</p>
     <div class="stats">
       <div class="stat"><b>${ls.filter(isDone).length}/${ls.length}</b><span>lessons done</span></div>
       <div class="stat"><b>${d.due.length}</b><span>cards due</span></div>
@@ -250,6 +261,7 @@ function runSession(c, lesson) {
       <button class="ic" id="fwd" aria-label="Skip to next item">⏭</button>
     </div>
     <div class="opts">
+      <label>Pace <select id="pace">${[['Relaxed', 1.35], ['Normal', 1], ['Brisk', 0.7]].map(o => `<option value="${o[1]}" ${S.pace === o[1] ? 'selected' : ''}>${o[0]}</option>`).join('')}</select></label>
       <label><input type="checkbox" id="slow" ${S.slow ? 'checked' : ''}> Slower voice</label>
       <label><input type="checkbox" id="hide" ${S.hide ? 'checked' : ''}> Audio only (hide text)</label>
     </div>`;
@@ -282,8 +294,8 @@ function runSession(c, lesson) {
       $('#prog').style.width = (100 * i / steps.length) + '%';
       for (let k = 1; k <= 4; k++) { const n = steps[i + k]; if (n && (n.a || n.forA)) warm(n.a || n.forA); }
       if (s.kind === 'narr') { show(s, !!s.it); await play(s.a); }
-      else if (s.kind === 'say') { show(s, true); await play(s.a, (s.rate || 1) * (S.slow ? 0.85 : 1)); await sleep(s.gap || 250, tk); }
-      else if (s.kind === 'wait') { show(s, !!s.it); const d = await duration(s.forA); await sleep((d * s.mul + s.add) * 1000 * (S.slow ? 1.2 : 1), tk, true); }
+      else if (s.kind === 'say') { show(s, true); await play(s.a, (s.rate || 1) * (S.slow ? 0.85 : 1)); await sleep((s.gap || 150) * S.pace, tk); }
+      else if (s.kind === 'wait') { show(s, !!s.it); const d = await duration(s.forA); await sleep((d * s.mul + s.add * S.pace) * 1000 * (S.slow ? 1.15 : 1), tk, true); }
       if (tk !== token || !alive) return;
       while (paused && tk === token && alive) await new Promise(r => setTimeout(r, 120));
       if (tk !== token || !alive) return;
@@ -306,6 +318,7 @@ function runSession(c, lesson) {
   $('#fwd').onclick = () => jump(1);
   $('#back').onclick = () => jump(-1);
   $('#slow').onchange = e => { S.slow = e.target.checked; save(); };
+  $('#pace').onchange = e => { S.pace = +e.target.value; save(); };
   $('#hide').onchange = e => { S.hide = e.target.checked; save(); };
   function finish() {
     S.done[lesson.id] = Date.now();
