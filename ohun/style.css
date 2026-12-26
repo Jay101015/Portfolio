@@ -84,3 +84,4 @@ p{margin:6px 0}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
 select{font:inherit;color:inherit;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:3px 6px}
+.ic.sk{font-size:12px;font-weight:600}

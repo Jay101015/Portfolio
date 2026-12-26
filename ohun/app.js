@@ -185,7 +185,7 @@ function buildSession(c, lesson) {
       steps.push({ kind: 'narr', a: it.q, who: 'New', en: it.en, start: true });
       steps.push({ kind: 'say', a: it.a, it, who: 'Listen', note: true });
       if (u >= 2 && !told) { told = true; steps.push({ kind: 'narr', a: T.listen.a, who: 'Narrator', it: T.listen }); }
-      steps.push({ kind: 'say', a: it.a, it, who: 'Listen and repeat', rate: u === 1 ? 0.85 : 1 });
+      steps.push({ kind: 'say', a: it.a, it, who: 'Listen and repeat' });
       steps.push({ kind: 'wait', forA: it.a, mul: 1.1, add: 0.5, who: 'Repeat', it });
       recalls.push({ at: i + 2, it });
       if (u <= 2) recalls.push({ at: i + 5, it });
@@ -257,7 +257,9 @@ function runSession(c, lesson) {
     <div class="bar"><i id="prog"></i></div>
     <div class="controls">
       <button class="ic" id="back" aria-label="Back one item">⏮</button>
+      <button class="ic sk" id="b15" aria-label="Back 15 seconds">−15</button>
       <button class="ic main" id="pp" aria-label="Pause">⏸</button>
+      <button class="ic sk" id="f15" aria-label="Forward 15 seconds">+15</button>
       <button class="ic" id="fwd" aria-label="Skip to next item">⏭</button>
     </div>
     <div class="opts">
@@ -315,6 +317,22 @@ function runSession(c, lesson) {
     paused = !paused; $('#pp').textContent = paused ? '▶' : '⏸'; $('#pp').setAttribute('aria-label', paused ? 'Resume' : 'Pause');
     if (paused) stopAudio(); else { token++; loop(); }
   };
+  const stepSecs = async s => s.kind === 'wait' ? (await duration(s.forA)) * s.mul + s.add * S.pace : (await duration(s.a)) / (s.rate || 1) + (s.kind === 'say' ? (s.gap || 150) * S.pace / 1000 : 0);
+  let seeking = false;
+  const seek = async dir => {
+    if (seeking) return;
+    seeking = true;
+    let j = i, t = 0;
+    try {
+      if (dir > 0) { while (j < steps.length && t < 15) t += await stepSecs(steps[j++]); while (j < steps.length && steps[j].kind === 'wait') j++; }
+      else { while (j > 0 && t < 15) t += await stepSecs(steps[--j]); while (j > 0 && steps[j].kind === 'wait') j--; }
+    } finally { seeking = false; }
+    if (!alive) return;
+    i = j; paused = false; $('#pp').textContent = '⏸';
+    stopAudio(); loop();
+  };
+  $('#f15').onclick = () => seek(1);
+  $('#b15').onclick = () => seek(-1);
   $('#fwd').onclick = () => jump(1);
   $('#back').onclick = () => jump(-1);
   $('#slow').onchange = e => { S.slow = e.target.checked; save(); };
