@@ -1040,7 +1040,6 @@ Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
   material job, real/wanted.json) and compose from those. The fetcher now pauses and retries on 429 and can order
   by relevance. Photos of identifiable people (runners with sponsor bibs) were left out; the commuters are cropped
   to people seen from behind.
-
 - Thumbnail, 26 Dec: he liked the steps idea, but the versions that kept the miner thumbnail's white band and
   "99 STOP HERE. 1 GETS THIS." got "stop trying to copy the thumbnail from the last vid". A hit thumbnail is not a
   template: the next one starts from a new photo and new words. Both rules are now in docs/thumbnails.md.
