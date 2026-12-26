@@ -82,3 +82,5 @@ p{margin:6px 0}
 @media(max-width:480px){.clip img{width:96px;height:54px}.stage .big{font-size:24px}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:no-preference){.btn,.lesson,.choice{transition:border-color .15s,background .15s}}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+select{font:inherit;color:inherit;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:3px 6px}
