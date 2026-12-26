@@ -14,7 +14,7 @@ last video's layout (Jeffrey, 26 Dec: "stop trying to copy the thumbnail from th
 A. "ONLY 1% GET HERE" / "99% STOP". Real stone steps in silhouette against a gold sky, one figure leaping on the top step.
 B. "WHICH ONE ARE YOU?" Six real people in silhouette climbing a staircase, gold light at the top.
 
-Each photo needs its credit line in the description:
+Each photo needs its credit line in the description (A's is in the description below; swap it if B is used):
 A. Thumbnail photo: "5 remnants of stairs at junagadh" by Sneha G Gupta, CC BY-SA 4.0, via Wikimedia Commons (cropped and edited).
 B. Thumbnail photo: "Staircase Silhouette" by Randy Robertson, CC BY 2.0, via Wikimedia Commons (cropped and tinted).
 
@@ -42,5 +42,7 @@ Watch next: Your First £100,000 Takes 11 Years. The Last Takes 17 Months
 Where the numbers come from: the FCA's Financial Lives survey (savings and who holds investments), J.P. Morgan Personal Investing (who invests regularly), YouGov (New Year's resolutions) and Morningstar's Mind the Gap study (US funds). The cuts at steps 4 and 5 are my own estimate, and I say so in the video. The sums use £300 a month growing at 7% a year, which is a long-run average and not a promise.
 
 This is education, not financial advice. Do your own research before you invest; your capital is at risk.
+
+Thumbnail photo: "5 remnants of stairs at junagadh" by Sneha G Gupta, CC BY-SA 4.0, via Wikimedia Commons (cropped and edited).
 
 #investing #personalfinance #ukfinance #moneyhabits #2027
