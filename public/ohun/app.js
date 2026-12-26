@@ -101,7 +101,7 @@ function phraseRow(it, opts = {}) {
   return `<div class="phrase">
     <button class="ic" data-play="${it.a}" aria-label="Play">▶</button>
     <div class="tx"><div class="tgt" lang="${S.lang}">${esc(it.t)}</div>${tones(it.t)}
-      <div class="mut">${esc(it.en)}</div>${it.note && !opts.plain ? `<div class="note">${esc(it.note)}</div>` : ''}</div>
+      <div class="mut">${esc(it.en)}</div>${it.unsure ? '<div class="small mut" title="An automatic pronunciation check could not confirm this clip">△ Audio not confirmed by the automatic check. Trust the tone bars and a native speaker over this clip.</div>' : ''}${it.note && !opts.plain ? `<div class="note">${esc(it.note)}</div>` : ''}</div>
     <button class="ic" data-rec="${it.a}" aria-label="Record yourself and compare" title="Listen, record yourself, then compare">🎙</button>
   </div>`;
 }

@@ -27,6 +27,10 @@ LEADINS = {
     "done": "Well done. That's the end of this lesson.",
 }
 todo = {}  # path -> {voice, text}
+# Optional pronunciation check results: clip path -> {engine, score}; score is the share of the clip a
+# Yoruba speech recogniser misheard (0 = heard exactly as written). Written by tools/ohun/qa notes in README.
+QA_FILE = os.path.join(ROOT, "audio_qa.json")
+QA = json.load(open(QA_FILE, encoding="utf-8")) if os.path.exists(QA_FILE) else {}
 
 
 def clip(voice, text):
@@ -74,13 +78,16 @@ def build(lang):
             sp, _, rest2 = rest.partition(": ")
             t, en, _ = fields(rest2)
             voice = meta["voices"][0 if sp == "A" else 1]
-            lesson["dialogue"].append({"sp": sp, "t": t, "en": en, "a": clip(voice, t)})
+            a = clip(voice, t)
+            lesson["dialogue"].append({"sp": sp, "t": t, "en": en, "a": a, **({"unsure": 1} if QA.get(a, {}).get("score", 0) > 0.45 else {})})
         elif tag in ("N", "C"):
             t, en, ex = fields(rest)
             cue = ex.get("cue") or re.sub(r"\s*\([^)]*\)", "", en)
             item = {"id": hashlib.sha1(f"{lang}|{t}".encode()).hexdigest()[:8], "k": tag, "t": t, "en": en,
                     "a": clip(meta["voices"][0], t), "q": clip("en", cue),
                     "direct": bool(re.match(r"(Ask|Tell|Say|Answer)\b", cue))}
+            if QA.get(item["a"], {}).get("score", 0) > 0.45:
+                item["unsure"] = 1
             if ex.get("note"):
                 item["note"] = ex["note"]
             lesson["items"].append(item)
