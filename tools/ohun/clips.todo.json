@@ -1,0 +1,8162 @@
+{
+"audio/en/67a7d53b6e89.mp3": {
+"voice": "en",
+"text": "Listen to this conversation."
+},
+"audio/en/a128a4feb9ad.mp3": {
+"voice": "en",
+"text": "Here's how to say:"
+},
+"audio/en/76c986e1a977.mp3": {
+"voice": "en",
+"text": "Listen and repeat."
+},
+"audio/en/f69cd65e2d9f.mp3": {
+"voice": "en",
+"text": "Say:"
+},
+"audio/en/a61fc4c48a93.mp3": {
+"voice": "en",
+"text": "How do you say:"
+},
+"audio/en/760be89d8c1d.mp3": {
+"voice": "en",
+"text": "Do you remember how to say:"
+},
+"audio/en/68a7c4393520.mp3": {
+"voice": "en",
+"text": "Now try to say:"
+},
+"audio/en/02967beb6438.mp3": {
+"voice": "en",
+"text": "Listen to the conversation again."
+},
+"audio/en/1749878837ed.mp3": {
+"voice": "en",
+"text": "Now you take part. Say the reply before you hear it."
+},
+"audio/en/c1f3aad3a5cf.mp3": {
+"voice": "en",
+"text": "First, a quick review."
+},
+"audio/en/7b6bd769339a.mp3": {
+"voice": "en",
+"text": "Well done. That's the end of this lesson."
+},
+"audio/es-a/1637a21d08ab.mp3": {
+"voice": "es-a",
+"text": "Hola, buenos días."
+},
+"audio/es-b/33681f0e049a.mp3": {
+"voice": "es-b",
+"text": "Buenos días. ¿Cómo estás?"
+},
+"audio/es-a/119223f92f66.mp3": {
+"voice": "es-a",
+"text": "Muy bien, gracias. ¿Y tú?"
+},
+"audio/es-b/7e60cb6976b3.mp3": {
+"voice": "es-b",
+"text": "Bien, gracias."
+},
+"audio/es-a/5854d5e3be25.mp3": {
+"voice": "es-a",
+"text": "Hasta luego."
+},
+"audio/es-b/e791d6e4d2d4.mp3": {
+"voice": "es-b",
+"text": "Adiós."
+},
+"audio/es-a/3fb7ac5f8412.mp3": {
+"voice": "es-a",
+"text": "hola"
+},
+"audio/en/1ffcfa9d4138.mp3": {
+"voice": "en",
+"text": "hello"
+},
+"audio/es-a/4da1b36b5052.mp3": {
+"voice": "es-a",
+"text": "buenos días"
+},
+"audio/en/04891ddbeb15.mp3": {
+"voice": "en",
+"text": "good morning"
+},
+"audio/es-a/3e81b5d36ab8.mp3": {
+"voice": "es-a",
+"text": "¿Cómo estás?"
+},
+"audio/en/55f2f1094696.mp3": {
+"voice": "en",
+"text": "How are you?"
+},
+"audio/es-a/940ad41be87a.mp3": {
+"voice": "es-a",
+"text": "bien"
+},
+"audio/en/6f4da330f816.mp3": {
+"voice": "en",
+"text": "fine"
+},
+"audio/es-a/ed03b9d61ab6.mp3": {
+"voice": "es-a",
+"text": "muy bien"
+},
+"audio/en/80be86ab008c.mp3": {
+"voice": "en",
+"text": "very well"
+},
+"audio/es-a/d28a442593b4.mp3": {
+"voice": "es-a",
+"text": "gracias"
+},
+"audio/en/598598889cdc.mp3": {
+"voice": "en",
+"text": "thank you"
+},
+"audio/es-a/2fa672481030.mp3": {
+"voice": "es-a",
+"text": "¿Y tú?"
+},
+"audio/en/f4cb30febb0d.mp3": {
+"voice": "en",
+"text": "And you?"
+},
+"audio/es-a/c63ca26216eb.mp3": {
+"voice": "es-a",
+"text": "buenas tardes"
+},
+"audio/en/af949b248d1e.mp3": {
+"voice": "en",
+"text": "good afternoon"
+},
+"audio/es-a/4b4e7688bc31.mp3": {
+"voice": "es-a",
+"text": "buenas noches"
+},
+"audio/en/e4c504d9865d.mp3": {
+"voice": "en",
+"text": "good evening"
+},
+"audio/es-a/033065ce6238.mp3": {
+"voice": "es-a",
+"text": "hasta luego"
+},
+"audio/en/cda51737d51a.mp3": {
+"voice": "en",
+"text": "see you later"
+},
+"audio/es-a/888d52031ece.mp3": {
+"voice": "es-a",
+"text": "adiós"
+},
+"audio/en/7775cacb0a28.mp3": {
+"voice": "en",
+"text": "goodbye"
+},
+"audio/es-a/9d84a967b031.mp3": {
+"voice": "es-a",
+"text": "¿Cómo está usted?"
+},
+"audio/en/32fde1189124.mp3": {
+"voice": "en",
+"text": "How are you, speaking formally"
+},
+"audio/es-a/41db0e92613e.mp3": {
+"voice": "es-a",
+"text": "Hola, ¿cómo estás?"
+},
+"audio/en/cc93df7cfe92.mp3": {
+"voice": "en",
+"text": "Hello, how are you?"
+},
+"audio/es-a/dae780e268b5.mp3": {
+"voice": "es-a",
+"text": "Muy bien, ¿y tú?"
+},
+"audio/en/e0bdab6fe454.mp3": {
+"voice": "en",
+"text": "Very well, and you?"
+},
+"audio/es-a/6e68a213ee7c.mp3": {
+"voice": "es-a",
+"text": "Buenas tardes, ¿cómo está usted?"
+},
+"audio/en/2f1cfd6f9070.mp3": {
+"voice": "en",
+"text": "Say good afternoon and ask how I am, formally."
+},
+"audio/es-a/3a1ee76eff6c.mp3": {
+"voice": "es-a",
+"text": "Bien, gracias. ¿Y usted?"
+},
+"audio/en/abc33db78275.mp3": {
+"voice": "en",
+"text": "Say: fine, thank you, and you? Speak formally."
+},
+"audio/es-a/71a40371bd60.mp3": {
+"voice": "es-a",
+"text": "Hola, buenas tardes."
+},
+"audio/en/0579bb83ae37.mp3": {
+"voice": "en",
+"text": "Hello, good afternoon."
+},
+"audio/es-a/d8467ea45755.mp3": {
+"voice": "es-a",
+"text": "Buenas noches, hasta luego."
+},
+"audio/en/da3e7b1861f9.mp3": {
+"voice": "en",
+"text": "Good night, see you later."
+},
+"audio/es-a/d0d9fb2a7c56.mp3": {
+"voice": "es-a",
+"text": "Adiós, muy buenas noches."
+},
+"audio/en/f2c9fed1bf57.mp3": {
+"voice": "en",
+"text": "Goodbye, a very good night."
+},
+"audio/es-a/a5260b6f794a.mp3": {
+"voice": "es-a",
+"text": "Hola, ¿cómo te llamas?"
+},
+"audio/es-b/e067ccaeb97a.mp3": {
+"voice": "es-b",
+"text": "Me llamo Ana. ¿Y tú?"
+},
+"audio/es-a/b55ad31f4eb7.mp3": {
+"voice": "es-a",
+"text": "Me llamo David. Mucho gusto."
+},
+"audio/es-b/e6b311c17fc5.mp3": {
+"voice": "es-b",
+"text": "Mucho gusto. ¿De dónde eres?"
+},
+"audio/es-a/0660bc1eefdd.mp3": {
+"voice": "es-a",
+"text": "Soy de Estados Unidos. ¿Y tú?"
+},
+"audio/es-b/035ac6fc3579.mp3": {
+"voice": "es-b",
+"text": "Yo soy de México."
+},
+"audio/es-a/f1b19c953c59.mp3": {
+"voice": "es-a",
+"text": "¿Cómo te llamas?"
+},
+"audio/en/dfa1d87f157d.mp3": {
+"voice": "en",
+"text": "What's your name?"
+},
+"audio/es-a/577928c11dd9.mp3": {
+"voice": "es-a",
+"text": "Me llamo David."
+},
+"audio/en/b0cc2b87237e.mp3": {
+"voice": "en",
+"text": "My name is David."
+},
+"audio/es-a/955dc7765302.mp3": {
+"voice": "es-a",
+"text": "mucho gusto"
+},
+"audio/en/22d526437c42.mp3": {
+"voice": "en",
+"text": "nice to meet you"
+},
+"audio/es-a/6dc5c9b6e14d.mp3": {
+"voice": "es-a",
+"text": "¿De dónde eres?"
+},
+"audio/en/0e04d4fe7559.mp3": {
+"voice": "en",
+"text": "Where are you from?"
+},
+"audio/es-a/da780732a6b9.mp3": {
+"voice": "es-a",
+"text": "soy"
+},
+"audio/en/83dac3203fb0.mp3": {
+"voice": "en",
+"text": "I am"
+},
+"audio/es-a/3916f718074f.mp3": {
+"voice": "es-a",
+"text": "Soy de Estados Unidos."
+},
+"audio/en/7755275260f2.mp3": {
+"voice": "en",
+"text": "I'm from the United States."
+},
+"audio/es-a/549c1b018bb5.mp3": {
+"voice": "es-a",
+"text": "¿Eres de México?"
+},
+"audio/en/b77bf2c49580.mp3": {
+"voice": "en",
+"text": "Are you from Mexico?"
+},
+"audio/es-a/b4b2ff7d4701.mp3": {
+"voice": "es-a",
+"text": "¿De dónde es usted?"
+},
+"audio/en/4ec434d50d28.mp3": {
+"voice": "en",
+"text": "Where are you from, speaking formally"
+},
+"audio/es-a/3ce81470dc92.mp3": {
+"voice": "es-a",
+"text": "Él es de Colombia."
+},
+"audio/en/9954e4525796.mp3": {
+"voice": "en",
+"text": "He is from Colombia."
+},
+"audio/es-a/02af96dbb1aa.mp3": {
+"voice": "es-a",
+"text": "Ella es de España."
+},
+"audio/en/6050c3826fdb.mp3": {
+"voice": "en",
+"text": "She is from Spain."
+},
+"audio/es-a/83e2241c1552.mp3": {
+"voice": "es-a",
+"text": "también"
+},
+"audio/en/8dc260d06112.mp3": {
+"voice": "en",
+"text": "also"
+},
+"audio/es-a/012173c898a9.mp3": {
+"voice": "es-a",
+"text": "Yo también."
+},
+"audio/en/ed75f643b9d2.mp3": {
+"voice": "en",
+"text": "Me too."
+},
+"audio/es-a/eb25f0fcb377.mp3": {
+"voice": "es-a",
+"text": "Hola, me llamo Ana."
+},
+"audio/en/7057682dca34.mp3": {
+"voice": "en",
+"text": "Hello, my name is Ana."
+},
+"audio/es-a/dc56615cfceb.mp3": {
+"voice": "es-a",
+"text": "¿Eres de Estados Unidos?"
+},
+"audio/en/8de68b5e16a8.mp3": {
+"voice": "en",
+"text": "Ask me if I'm from the United States."
+},
+"audio/es-a/eae89d64792a.mp3": {
+"voice": "es-a",
+"text": "Soy de Colombia, ¿y tú?"
+},
+"audio/en/9792d7188489.mp3": {
+"voice": "en",
+"text": "I'm from Colombia, and you?"
+},
+"audio/es-a/591540d2bf3a.mp3": {
+"voice": "es-a",
+"text": "Buenos días, ¿cómo te llamas?"
+},
+"audio/en/29f378c3fae4.mp3": {
+"voice": "en",
+"text": "Good morning, what's your name?"
+},
+"audio/es-a/37ced9c30e29.mp3": {
+"voice": "es-a",
+"text": "Ella también es de México."
+},
+"audio/en/a6b33383cf20.mp3": {
+"voice": "en",
+"text": "She is also from Mexico."
+},
+"audio/es-a/5d1686b97d28.mp3": {
+"voice": "es-a",
+"text": "¿De dónde es él?"
+},
+"audio/en/306832243ff7.mp3": {
+"voice": "en",
+"text": "Where is he from?"
+},
+"audio/es-a/46f7441f14ef.mp3": {
+"voice": "es-a",
+"text": "Yo soy de España."
+},
+"audio/en/8852ad48dc98.mp3": {
+"voice": "en",
+"text": "Tell me you're from Spain."
+},
+"audio/es-a/ff1a7e9c8586.mp3": {
+"voice": "es-a",
+"text": "Mucho gusto, Ana. Hasta luego."
+},
+"audio/en/8c51e1151d72.mp3": {
+"voice": "en",
+"text": "Nice to meet you, Ana. See you later."
+},
+"audio/es-a/b5c0233e80d0.mp3": {
+"voice": "es-a",
+"text": "Buenas tardes. ¿Habla usted inglés?"
+},
+"audio/es-b/0d1e13a4e664.mp3": {
+"voice": "es-b",
+"text": "No, no hablo inglés. ¿Hablas español?"
+},
+"audio/es-a/379b13a43385.mp3": {
+"voice": "es-a",
+"text": "Un poco, pero no hablo muy bien."
+},
+"audio/es-b/a8a13dafc702.mp3": {
+"voice": "es-b",
+"text": "Hablas muy bien. ¿De dónde eres?"
+},
+"audio/es-a/5bdab722a642.mp3": {
+"voice": "es-a",
+"text": "No entiendo. Más despacio, por favor."
+},
+"audio/es-b/804107acd034.mp3": {
+"voice": "es-b",
+"text": "¿De dónde eres?"
+},
+"audio/es-a/7d87dba3f119.mp3": {
+"voice": "es-a",
+"text": "¿Hablas inglés?"
+},
+"audio/en/b32843361099.mp3": {
+"voice": "en",
+"text": "Do you speak English?"
+},
+"audio/es-a/fbce75e386f1.mp3": {
+"voice": "es-a",
+"text": "hablo"
+},
+"audio/en/ef0918c1d06a.mp3": {
+"voice": "en",
+"text": "I speak"
+},
+"audio/es-a/8f3fe8fa71fe.mp3": {
+"voice": "es-a",
+"text": "No hablo español."
+},
+"audio/en/cda4f1495527.mp3": {
+"voice": "en",
+"text": "I don't speak Spanish."
+},
+"audio/es-a/9d537e3766a7.mp3": {
+"voice": "es-a",
+"text": "un poco"
+},
+"audio/en/2bf59b735128.mp3": {
+"voice": "en",
+"text": "a little"
+},
+"audio/es-a/e8ef2cf2299c.mp3": {
+"voice": "es-a",
+"text": "Hablo un poco de español."
+},
+"audio/en/fa9edeaa842c.mp3": {
+"voice": "en",
+"text": "I speak a little Spanish."
+},
+"audio/es-a/3c03a4bc4472.mp3": {
+"voice": "es-a",
+"text": "¿Entiendes?"
+},
+"audio/en/b2e8c396a6ae.mp3": {
+"voice": "en",
+"text": "Do you understand?"
+},
+"audio/es-a/bc32ed0109c8.mp3": {
+"voice": "es-a",
+"text": "No entiendo."
+},
+"audio/en/77c2d0330474.mp3": {
+"voice": "en",
+"text": "I don't understand."
+},
+"audio/es-a/5ce21c66b428.mp3": {
+"voice": "es-a",
+"text": "Sí, entiendo un poco."
+},
+"audio/en/9f5b13756705.mp3": {
+"voice": "en",
+"text": "Yes, I understand a little."
+},
+"audio/es-a/6e9629577a8b.mp3": {
+"voice": "es-a",
+"text": "pero"
+},
+"audio/en/482698c0978b.mp3": {
+"voice": "en",
+"text": "but"
+},
+"audio/es-a/ec876786d240.mp3": {
+"voice": "es-a",
+"text": "más despacio"
+},
+"audio/en/22fe2c85971d.mp3": {
+"voice": "en",
+"text": "more slowly"
+},
+"audio/es-a/548b64ea14e2.mp3": {
+"voice": "es-a",
+"text": "por favor"
+},
+"audio/en/8daad4cbf7ed.mp3": {
+"voice": "en",
+"text": "please"
+},
+"audio/es-a/05d7e305181e.mp3": {
+"voice": "es-a",
+"text": "¿Habla usted inglés?"
+},
+"audio/en/de9b46f057e3.mp3": {
+"voice": "en",
+"text": "Do you speak English, speaking formally"
+},
+"audio/es-a/cecbf9b196a6.mp3": {
+"voice": "es-a",
+"text": "Hablo inglés y un poco de español."
+},
+"audio/en/a0e00005aa6e.mp3": {
+"voice": "en",
+"text": "I speak English and a little Spanish."
+},
+"audio/es-a/fcea041a88a7.mp3": {
+"voice": "es-a",
+"text": "¿Entiendes español?"
+},
+"audio/en/e84b7a500595.mp3": {
+"voice": "en",
+"text": "Ask me if I understand Spanish."
+},
+"audio/es-a/121bb57515ca.mp3": {
+"voice": "es-a",
+"text": "No entiendo, pero hablo un poco."
+},
+"audio/en/78572544742e.mp3": {
+"voice": "en",
+"text": "I don't understand, but I speak a little."
+},
+"audio/es-a/adcf3e732748.mp3": {
+"voice": "es-a",
+"text": "Ella habla inglés muy bien."
+},
+"audio/en/27383da721a5.mp3": {
+"voice": "en",
+"text": "She speaks English very well."
+},
+"audio/es-a/d366cddfefa1.mp3": {
+"voice": "es-a",
+"text": "Soy de Estados Unidos y no hablo español."
+},
+"audio/en/9d678620fa21.mp3": {
+"voice": "en",
+"text": "I'm from the United States and I don't speak Spanish."
+},
+"audio/es-a/24c7386e3462.mp3": {
+"voice": "es-a",
+"text": "Entiendo, pero más despacio, por favor."
+},
+"audio/en/90e0a8c13a7f.mp3": {
+"voice": "en",
+"text": "I understand, but more slowly, please."
+},
+"audio/es-a/eda01ad187ee.mp3": {
+"voice": "es-a",
+"text": "Yo también hablo un poco de inglés."
+},
+"audio/en/9d7e2478d393.mp3": {
+"voice": "en",
+"text": "I also speak a little English."
+},
+"audio/en/f993307538d6.mp3": {
+"voice": "en",
+"text": "Tell me you don't understand."
+},
+"audio/es-a/6df2d237fae0.mp3": {
+"voice": "es-a",
+"text": "Disculpe, señora. ¿Habla usted inglés?"
+},
+"audio/es-b/99f996fdee8c.mp3": {
+"voice": "es-b",
+"text": "No, lo siento. No hablo inglés."
+},
+"audio/es-a/2e00bff90c91.mp3": {
+"voice": "es-a",
+"text": "Está bien. No hay problema."
+},
+"audio/es-b/ac916360368b.mp3": {
+"voice": "es-b",
+"text": "¿Entiendes español?"
+},
+"audio/es-a/481038f2d4f6.mp3": {
+"voice": "es-a",
+"text": "Sí, un poco. Muchas gracias, señora."
+},
+"audio/es-b/b739994bd992.mp3": {
+"voice": "es-b",
+"text": "De nada. Hasta luego."
+},
+"audio/es-a/73e903389a8b.mp3": {
+"voice": "es-a",
+"text": "sí"
+},
+"audio/en/5f1c5cc57983.mp3": {
+"voice": "en",
+"text": "yes"
+},
+"audio/es-a/607b2488c223.mp3": {
+"voice": "es-a",
+"text": "no"
+},
+"audio/en/b72902727661.mp3": {
+"voice": "en",
+"text": "no"
+},
+"audio/es-a/7cbad0c68ea3.mp3": {
+"voice": "es-a",
+"text": "muchas gracias"
+},
+"audio/en/16af788f70e9.mp3": {
+"voice": "en",
+"text": "thank you very much"
+},
+"audio/es-a/15c3c3366c96.mp3": {
+"voice": "es-a",
+"text": "de nada"
+},
+"audio/en/5540c75e8b7d.mp3": {
+"voice": "en",
+"text": "you're welcome"
+},
+"audio/es-a/8206fbed3d70.mp3": {
+"voice": "es-a",
+"text": "perdón"
+},
+"audio/en/e23cc831bbc8.mp3": {
+"voice": "en",
+"text": "sorry"
+},
+"audio/es-a/c78c41eb96f0.mp3": {
+"voice": "es-a",
+"text": "lo siento"
+},
+"audio/en/13e24a37ebdb.mp3": {
+"voice": "en",
+"text": "I'm sorry"
+},
+"audio/es-a/22ba32eae617.mp3": {
+"voice": "es-a",
+"text": "disculpe"
+},
+"audio/en/3756e80a7a07.mp3": {
+"voice": "en",
+"text": "excuse me"
+},
+"audio/es-a/32ac0d40caaf.mp3": {
+"voice": "es-a",
+"text": "con permiso"
+},
+"audio/en/ef95c50800be.mp3": {
+"voice": "en",
+"text": "excuse me, coming through"
+},
+"audio/es-a/5ec735be1d20.mp3": {
+"voice": "es-a",
+"text": "claro"
+},
+"audio/en/5f33b88f6217.mp3": {
+"voice": "en",
+"text": "of course"
+},
+"audio/es-a/b8356fde1f0f.mp3": {
+"voice": "es-a",
+"text": "no hay problema"
+},
+"audio/en/89f62aabeb2f.mp3": {
+"voice": "en",
+"text": "no problem"
+},
+"audio/es-a/d6730b7b28ab.mp3": {
+"voice": "es-a",
+"text": "está bien"
+},
+"audio/en/2743ed45fecc.mp3": {
+"voice": "en",
+"text": "it's okay"
+},
+"audio/es-a/1b2acf322d3a.mp3": {
+"voice": "es-a",
+"text": "señor, señora"
+},
+"audio/en/424938a22a5c.mp3": {
+"voice": "en",
+"text": "sir, ma'am"
+},
+"audio/es-a/fa5985db51fb.mp3": {
+"voice": "es-a",
+"text": "Perdón, no entiendo."
+},
+"audio/en/b093328e4a34.mp3": {
+"voice": "en",
+"text": "Sorry, I don't understand."
+},
+"audio/es-a/791cc9bd8ffa.mp3": {
+"voice": "es-a",
+"text": "Sí, claro, hablo inglés."
+},
+"audio/en/788ddfa1d76e.mp3": {
+"voice": "en",
+"text": "Yes, of course, I speak English."
+},
+"audio/es-a/9aa0390f611c.mp3": {
+"voice": "es-a",
+"text": "Lo siento, no hablo español muy bien."
+},
+"audio/en/84ee98873eba.mp3": {
+"voice": "en",
+"text": "I'm sorry, I don't speak Spanish very well."
+},
+"audio/es-a/fa283ece3013.mp3": {
+"voice": "es-a",
+"text": "Disculpe, señor, ¿de dónde es usted?"
+},
+"audio/en/fb1be25c6af5.mp3": {
+"voice": "en",
+"text": "Excuse me, sir, where are you from?"
+},
+"audio/es-a/3da5c6dce360.mp3": {
+"voice": "es-a",
+"text": "Con permiso, señora. Gracias."
+},
+"audio/en/e1cb2b9d3c98.mp3": {
+"voice": "en",
+"text": "You need to get past a woman. Say excuse me, ma'am, and thank her."
+},
+"audio/es-a/6b9a12e3bf60.mp3": {
+"voice": "es-a",
+"text": "Claro, no hay problema."
+},
+"audio/en/145ebc17345c.mp3": {
+"voice": "en",
+"text": "Of course, no problem."
+},
+"audio/es-a/dfa826198648.mp3": {
+"voice": "es-a",
+"text": "Perdón, más despacio, por favor."
+},
+"audio/en/b7542cb3d389.mp3": {
+"voice": "en",
+"text": "Say sorry and ask me to speak more slowly, please."
+},
+"audio/es-a/666fae665209.mp3": {
+"voice": "es-a",
+"text": "Muchas gracias, señor. Adiós."
+},
+"audio/en/9bdd7069b93a.mp3": {
+"voice": "en",
+"text": "Thank you very much, sir. Goodbye."
+},
+"audio/es-a/58f6375c0cd8.mp3": {
+"voice": "es-a",
+"text": "¿Cuántos años tienes, Ana?"
+},
+"audio/es-b/c50ad70465c6.mp3": {
+"voice": "es-b",
+"text": "Tengo treinta años. ¿Y tú?"
+},
+"audio/es-a/414a55874d29.mp3": {
+"voice": "es-a",
+"text": "Tengo treinta y cuatro. ¿Cuál es tu número de teléfono?"
+},
+"audio/es-b/a1d286688e7e.mp3": {
+"voice": "es-b",
+"text": "Mi número es cinco, cinco, dos, nueve, cero, uno."
+},
+"audio/es-a/0cb80886cc81.mp3": {
+"voice": "es-a",
+"text": "Otra vez, más despacio, por favor."
+},
+"audio/es-b/3243e831ae8c.mp3": {
+"voice": "es-b",
+"text": "Claro. Cinco, cinco, dos, nueve, cero, uno."
+},
+"audio/es-a/82e65dad35c5.mp3": {
+"voice": "es-a",
+"text": "uno, dos, tres"
+},
+"audio/en/a9d798ad9f9b.mp3": {
+"voice": "en",
+"text": "one, two, three"
+},
+"audio/es-a/db3da0de11da.mp3": {
+"voice": "es-a",
+"text": "cuatro, cinco, seis"
+},
+"audio/en/fae2c912afe8.mp3": {
+"voice": "en",
+"text": "four, five, six"
+},
+"audio/es-a/1dfdebfc9d3d.mp3": {
+"voice": "es-a",
+"text": "siete, ocho"
+},
+"audio/en/b05de9d6206f.mp3": {
+"voice": "en",
+"text": "seven, eight"
+},
+"audio/es-a/064822998b19.mp3": {
+"voice": "es-a",
+"text": "nueve, diez"
+},
+"audio/en/17168caf5fd6.mp3": {
+"voice": "en",
+"text": "nine, ten"
+},
+"audio/es-a/b639aa972dfd.mp3": {
+"voice": "es-a",
+"text": "cero"
+},
+"audio/en/b26701ca3137.mp3": {
+"voice": "en",
+"text": "zero"
+},
+"audio/es-a/0406690c2c42.mp3": {
+"voice": "es-a",
+"text": "veinte, treinta"
+},
+"audio/en/4dd54b0a750e.mp3": {
+"voice": "en",
+"text": "twenty, thirty"
+},
+"audio/es-a/2df97fe3d9b8.mp3": {
+"voice": "es-a",
+"text": "¿Cuántos años tienes?"
+},
+"audio/en/28b423a6917c.mp3": {
+"voice": "en",
+"text": "How old are you?"
+},
+"audio/es-a/ea493f441e18.mp3": {
+"voice": "es-a",
+"text": "Tengo treinta y dos años."
+},
+"audio/en/5fe9d5eab11c.mp3": {
+"voice": "en",
+"text": "I'm thirty-two years old."
+},
+"audio/es-a/c08f1208d4f4.mp3": {
+"voice": "es-a",
+"text": "¿Cuál es tu número de teléfono?"
+},
+"audio/en/5079b5584cd0.mp3": {
+"voice": "en",
+"text": "What's your phone number?"
+},
+"audio/es-a/cf2d70609ae4.mp3": {
+"voice": "es-a",
+"text": "Mi número es ocho, uno, cinco."
+},
+"audio/en/f7c08f4c8896.mp3": {
+"voice": "en",
+"text": "My number is eight, one, five."
+},
+"audio/es-a/133eed5b00d0.mp3": {
+"voice": "es-a",
+"text": "otra vez"
+},
+"audio/en/f762595e2979.mp3": {
+"voice": "en",
+"text": "again"
+},
+"audio/es-a/2bf93d86cacd.mp3": {
+"voice": "es-a",
+"text": "No tengo teléfono."
+},
+"audio/en/7a053f1ca497.mp3": {
+"voice": "en",
+"text": "I don't have a phone."
+},
+"audio/es-a/610bd2b7961b.mp3": {
+"voice": "es-a",
+"text": "Tengo treinta y siete años."
+},
+"audio/en/abe5c2b0b429.mp3": {
+"voice": "en",
+"text": "I'm thirty-seven years old."
+},
+"audio/es-a/baac24c0ac8e.mp3": {
+"voice": "es-a",
+"text": "¿Cuál es tu número?"
+},
+"audio/en/2081277f4205.mp3": {
+"voice": "en",
+"text": "Ask me what my number is."
+},
+"audio/es-a/93f457a03924.mp3": {
+"voice": "es-a",
+"text": "Mi número es ocho, cuatro, seis, tres."
+},
+"audio/en/3881118a5244.mp3": {
+"voice": "en",
+"text": "My number is eight, four, six, three."
+},
+"audio/es-a/84de71f8a6b1.mp3": {
+"voice": "es-a",
+"text": "No entiendo. Otra vez, por favor."
+},
+"audio/en/07205f1095e5.mp3": {
+"voice": "en",
+"text": "I don't understand. Again, please."
+},
+"audio/es-a/d3942996b7d6.mp3": {
+"voice": "es-a",
+"text": "¿Tienes mi número de teléfono?"
+},
+"audio/en/0be51bc545e5.mp3": {
+"voice": "en",
+"text": "Do you have my phone number?"
+},
+"audio/es-a/6db575b6064e.mp3": {
+"voice": "es-a",
+"text": "Sí, tengo tu número."
+},
+"audio/en/c5b8d58bb561.mp3": {
+"voice": "en",
+"text": "Yes, I have your number."
+},
+"audio/es-a/793c7ff2d519.mp3": {
+"voice": "es-a",
+"text": "Tengo treinta y nueve años, ¿y tú?"
+},
+"audio/en/eac35012cdf4.mp3": {
+"voice": "en",
+"text": "I'm thirty-nine years old, and you?"
+},
+"audio/es-a/75078a5ae209.mp3": {
+"voice": "es-a",
+"text": "Perdón, ¿cuántos años tienes?"
+},
+"audio/en/3ef41dd21ba8.mp3": {
+"voice": "en",
+"text": "Say sorry and ask me how old I am."
+},
+"audio/es-a/3ad37cb113f1.mp3": {
+"voice": "es-a",
+"text": "Disculpe, señor. Busco el Hotel Plaza."
+},
+"audio/es-b/0a2b861a3713.mp3": {
+"voice": "es-b",
+"text": "El Hotel Plaza está en el centro, en la calle Juárez."
+},
+"audio/es-a/56532beee4a1.mp3": {
+"voice": "es-a",
+"text": "Gracias. ¿Y hay una farmacia en el centro?"
+},
+"audio/es-b/3d39563e18b5.mp3": {
+"voice": "es-b",
+"text": "Sí, claro. Hay una farmacia y un banco."
+},
+"audio/es-a/f39629eeea7c.mp3": {
+"voice": "es-a",
+"text": "Muchas gracias."
+},
+"audio/es-b/80e035c08d22.mp3": {
+"voice": "es-b",
+"text": "De nada."
+},
+"audio/es-a/b1e956176705.mp3": {
+"voice": "es-a",
+"text": "¿Dónde está?"
+},
+"audio/en/876506ac66ab.mp3": {
+"voice": "en",
+"text": "Where is it?"
+},
+"audio/es-a/cecd6f9728e6.mp3": {
+"voice": "es-a",
+"text": "el baño"
+},
+"audio/en/2ba37d6544cb.mp3": {
+"voice": "en",
+"text": "the bathroom"
+},
+"audio/es-a/375ee32ae00d.mp3": {
+"voice": "es-a",
+"text": "¿Dónde está el hotel?"
+},
+"audio/en/f955d0aab6b0.mp3": {
+"voice": "en",
+"text": "Where is the hotel?"
+},
+"audio/es-a/a7a2da3aacf1.mp3": {
+"voice": "es-a",
+"text": "la farmacia"
+},
+"audio/en/e11c01f69449.mp3": {
+"voice": "en",
+"text": "the pharmacy"
+},
+"audio/es-a/852483fb0093.mp3": {
+"voice": "es-a",
+"text": "el banco"
+},
+"audio/en/8c16177320fb.mp3": {
+"voice": "en",
+"text": "the bank"
+},
+"audio/es-a/2c0bc8ed8eaf.mp3": {
+"voice": "es-a",
+"text": "el restaurante"
+},
+"audio/en/158ffe6f0de1.mp3": {
+"voice": "en",
+"text": "the restaurant"
+},
+"audio/es-a/194e5e0f1bda.mp3": {
+"voice": "es-a",
+"text": "la estación"
+},
+"audio/en/f1f932b86438.mp3": {
+"voice": "en",
+"text": "the station"
+},
+"audio/es-a/5ada5345a039.mp3": {
+"voice": "es-a",
+"text": "el mercado"
+},
+"audio/en/d0db33e98ab4.mp3": {
+"voice": "en",
+"text": "the market"
+},
+"audio/es-a/42a693f05945.mp3": {
+"voice": "es-a",
+"text": "Está en el centro."
+},
+"audio/en/76e587c48788.mp3": {
+"voice": "en",
+"text": "It's downtown."
+},
+"audio/es-a/56a6081ab694.mp3": {
+"voice": "es-a",
+"text": "la calle"
+},
+"audio/en/ec5d7cb9a576.mp3": {
+"voice": "en",
+"text": "the street"
+},
+"audio/es-a/f0b9f7fb6810.mp3": {
+"voice": "es-a",
+"text": "¿Hay un banco?"
+},
+"audio/en/22c7f91016be.mp3": {
+"voice": "en",
+"text": "Is there a bank?"
+},
+"audio/es-a/5afcb43f45e4.mp3": {
+"voice": "es-a",
+"text": "Busco una farmacia."
+},
+"audio/en/a9fd7848142f.mp3": {
+"voice": "en",
+"text": "I'm looking for a pharmacy."
+},
+"audio/es-a/23be612833be.mp3": {
+"voice": "es-a",
+"text": "¿Dónde está la estación?"
+},
+"audio/en/ede3f7d10d20.mp3": {
+"voice": "en",
+"text": "Where is the station?"
+},
+"audio/es-a/f0816d91868d.mp3": {
+"voice": "es-a",
+"text": "Busco un banco, por favor."
+},
+"audio/en/779fced5f717.mp3": {
+"voice": "en",
+"text": "I'm looking for a bank, please."
+},
+"audio/es-a/3714c1edabf6.mp3": {
+"voice": "es-a",
+"text": "¿Hay un restaurante en el hotel?"
+},
+"audio/en/1ec1e4afb80f.mp3": {
+"voice": "en",
+"text": "Is there a restaurant in the hotel?"
+},
+"audio/es-a/c00a6e22b186.mp3": {
+"voice": "es-a",
+"text": "El mercado está en el centro."
+},
+"audio/en/22b9863ccc79.mp3": {
+"voice": "en",
+"text": "The market is downtown."
+},
+"audio/es-a/abd14df96d1e.mp3": {
+"voice": "es-a",
+"text": "Perdón, ¿dónde está la farmacia?"
+},
+"audio/en/03a0bb5efd45.mp3": {
+"voice": "en",
+"text": "Sorry, where is the pharmacy?"
+},
+"audio/es-a/e53902545fa4.mp3": {
+"voice": "es-a",
+"text": "¿Dónde está el banco?"
+},
+"audio/en/4a32fa68a4c7.mp3": {
+"voice": "en",
+"text": "Ask me where the bank is."
+},
+"audio/es-a/36274d20b0db.mp3": {
+"voice": "es-a",
+"text": "Disculpe, ¿hay un mercado en la calle Juárez?"
+},
+"audio/en/c8550a60a37b.mp3": {
+"voice": "en",
+"text": "Excuse me, is there a market on Juárez Street?"
+},
+"audio/es-a/d1f0024fb75e.mp3": {
+"voice": "es-a",
+"text": "Busco el baño."
+},
+"audio/en/116c0ddb65d6.mp3": {
+"voice": "en",
+"text": "Tell me you're looking for the bathroom."
+},
+"audio/es-a/e083b39ded46.mp3": {
+"voice": "es-a",
+"text": "Perdón, ¿dónde está la estación? ¿Está lejos?"
+},
+"audio/es-b/dea039e650dd.mp3": {
+"voice": "es-b",
+"text": "No, está cerca. Está a tres cuadras de aquí."
+},
+"audio/es-a/2cedb928e638.mp3": {
+"voice": "es-a",
+"text": "¿A la derecha?"
+},
+"audio/es-b/5f3457fa6cca.mp3": {
+"voice": "es-b",
+"text": "No. Siga todo derecho y dé vuelta a la izquierda."
+},
+"audio/es-a/e71048925e15.mp3": {
+"voice": "es-a",
+"text": "Todo derecho y a la izquierda. Muchas gracias."
+},
+"audio/es-b/907b5b4f0d1a.mp3": {
+"voice": "es-b",
+"text": "De nada. Está allí, cerca del banco."
+},
+"audio/es-a/0928ea5be8cc.mp3": {
+"voice": "es-a",
+"text": "a la derecha"
+},
+"audio/en/fdacd5bac6a7.mp3": {
+"voice": "en",
+"text": "to the right"
+},
+"audio/es-a/f233542c192b.mp3": {
+"voice": "es-a",
+"text": "a la izquierda"
+},
+"audio/en/0bfce783786e.mp3": {
+"voice": "en",
+"text": "to the left"
+},
+"audio/es-a/93ebc52c6f67.mp3": {
+"voice": "es-a",
+"text": "todo derecho"
+},
+"audio/en/35423556d895.mp3": {
+"voice": "en",
+"text": "straight ahead"
+},
+"audio/es-a/8570ac4fd308.mp3": {
+"voice": "es-a",
+"text": "aquí"
+},
+"audio/en/abce0a23c441.mp3": {
+"voice": "en",
+"text": "here"
+},
+"audio/es-a/e1758cdf709e.mp3": {
+"voice": "es-a",
+"text": "allí"
+},
+"audio/en/7f65a0dd50a1.mp3": {
+"voice": "en",
+"text": "there"
+},
+"audio/es-a/3a33e78d7f35.mp3": {
+"voice": "es-a",
+"text": "cerca"
+},
+"audio/en/d86b900973bd.mp3": {
+"voice": "en",
+"text": "near"
+},
+"audio/es-a/8538911038db.mp3": {
+"voice": "es-a",
+"text": "lejos"
+},
+"audio/en/6371dda67372.mp3": {
+"voice": "en",
+"text": "far"
+},
+"audio/es-a/b59fc419c468.mp3": {
+"voice": "es-a",
+"text": "Está cerca del banco."
+},
+"audio/en/d679c790e336.mp3": {
+"voice": "en",
+"text": "It's near the bank."
+},
+"audio/es-a/d7616252fe20.mp3": {
+"voice": "es-a",
+"text": "Siga derecho."
+},
+"audio/en/2e4975a3c518.mp3": {
+"voice": "en",
+"text": "Go straight."
+},
+"audio/es-a/24cc28bec28f.mp3": {
+"voice": "es-a",
+"text": "Dé vuelta a la izquierda."
+},
+"audio/en/8be2c89dbfb0.mp3": {
+"voice": "en",
+"text": "Turn left."
+},
+"audio/es-a/738283b8d007.mp3": {
+"voice": "es-a",
+"text": "Está a dos cuadras."
+},
+"audio/en/453f375bcff7.mp3": {
+"voice": "en",
+"text": "It's two blocks away."
+},
+"audio/es-a/5ae3969c069c.mp3": {
+"voice": "es-a",
+"text": "No sé."
+},
+"audio/en/f97f6166837f.mp3": {
+"voice": "en",
+"text": "I don't know."
+},
+"audio/es-a/64ad75ac66f4.mp3": {
+"voice": "es-a",
+"text": "El hotel está a la derecha."
+},
+"audio/en/bb16baea7908.mp3": {
+"voice": "en",
+"text": "The hotel is on the right."
+},
+"audio/es-a/9302fbba4603.mp3": {
+"voice": "es-a",
+"text": "¿El banco está lejos de aquí?"
+},
+"audio/en/80deaa3fc0a0.mp3": {
+"voice": "en",
+"text": "Ask me if the bank is far from here."
+},
+"audio/es-a/392ae8cab674.mp3": {
+"voice": "es-a",
+"text": "La farmacia está allí, a la izquierda."
+},
+"audio/en/ce99864fdf08.mp3": {
+"voice": "en",
+"text": "The pharmacy is there, on the left."
+},
+"audio/es-a/d7792d7700ef.mp3": {
+"voice": "es-a",
+"text": "No sé dónde está el mercado."
+},
+"audio/en/5137e8f2de99.mp3": {
+"voice": "en",
+"text": "I don't know where the market is."
+},
+"audio/es-a/1a01f47f0b3f.mp3": {
+"voice": "es-a",
+"text": "Siga derecho cuatro cuadras."
+},
+"audio/en/8d6c6ead64ef.mp3": {
+"voice": "en",
+"text": "Go straight for four blocks."
+},
+"audio/es-a/090e77263a21.mp3": {
+"voice": "es-a",
+"text": "Dé vuelta a la derecha en la calle Juárez."
+},
+"audio/en/9a6417ba5bf2.mp3": {
+"voice": "en",
+"text": "Turn right on Juárez Street."
+},
+"audio/es-a/8e7083aab80d.mp3": {
+"voice": "es-a",
+"text": "El baño está aquí, a la derecha."
+},
+"audio/en/910c57e15009.mp3": {
+"voice": "en",
+"text": "The bathroom is here, on the right."
+},
+"audio/es-a/f8a1ffa0d8c0.mp3": {
+"voice": "es-a",
+"text": "¿Hay un restaurante cerca de aquí?"
+},
+"audio/en/847978f5017d.mp3": {
+"voice": "en",
+"text": "Ask me if there's a restaurant near here."
+},
+"audio/es-a/56d230ad5b6e.mp3": {
+"voice": "es-a",
+"text": "Disculpe, ¿este autobús va al aeropuerto?"
+},
+"audio/es-b/335e9c978a7d.mp3": {
+"voice": "es-b",
+"text": "No, este autobús va al centro."
+},
+"audio/es-a/55227dc9f1f7.mp3": {
+"voice": "es-a",
+"text": "Voy al aeropuerto. ¿Hay un autobús?"
+},
+"audio/es-b/d99861b1ff33.mp3": {
+"voice": "es-b",
+"text": "No, pero hay taxis allí, cerca de la parada."
+},
+"audio/es-a/c5d1b44a3dda.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuesta un taxi al aeropuerto?"
+},
+"audio/es-b/ac4ea99cffa5.mp3": {
+"voice": "es-b",
+"text": "No sé, pero no está muy lejos."
+},
+"audio/es-a/f337fbfcccba.mp3": {
+"voice": "es-a",
+"text": "el autobús"
+},
+"audio/en/bf220afa3b28.mp3": {
+"voice": "en",
+"text": "the bus"
+},
+"audio/es-a/31830c4d42d9.mp3": {
+"voice": "es-a",
+"text": "el taxi"
+},
+"audio/en/f2d44c3794e4.mp3": {
+"voice": "en",
+"text": "the taxi"
+},
+"audio/es-a/992347611d01.mp3": {
+"voice": "es-a",
+"text": "el boleto"
+},
+"audio/en/b1ed23aeb576.mp3": {
+"voice": "en",
+"text": "the ticket"
+},
+"audio/es-a/2edd6b747092.mp3": {
+"voice": "es-a",
+"text": "Voy al centro."
+},
+"audio/en/80cfc02136ff.mp3": {
+"voice": "en",
+"text": "I'm going downtown."
+},
+"audio/es-a/b020818ea338.mp3": {
+"voice": "es-a",
+"text": "¿Adónde vas?"
+},
+"audio/en/86cb50065dc1.mp3": {
+"voice": "en",
+"text": "Where are you going?"
+},
+"audio/es-a/e44eaab1ebef.mp3": {
+"voice": "es-a",
+"text": "el aeropuerto"
+},
+"audio/en/0cbe855298bc.mp3": {
+"voice": "en",
+"text": "the airport"
+},
+"audio/es-a/001c1a81351e.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuesta?"
+},
+"audio/en/79073c1edb63.mp3": {
+"voice": "en",
+"text": "How much does it cost?"
+},
+"audio/es-a/54d5eff3a39a.mp3": {
+"voice": "es-a",
+"text": "Cuesta diez pesos."
+},
+"audio/en/de61e1150827.mp3": {
+"voice": "en",
+"text": "It costs ten pesos."
+},
+"audio/es-a/ceefdc4127f4.mp3": {
+"voice": "es-a",
+"text": "Necesito un taxi."
+},
+"audio/en/177a5021a68e.mp3": {
+"voice": "en",
+"text": "I need a taxi."
+},
+"audio/es-a/35d6bafe5f4e.mp3": {
+"voice": "es-a",
+"text": "la parada de autobús"
+},
+"audio/en/2bfe3112e008.mp3": {
+"voice": "en",
+"text": "the bus stop"
+},
+"audio/es-a/9cd9c17b12d2.mp3": {
+"voice": "es-a",
+"text": "¿Este autobús va al centro?"
+},
+"audio/en/f4e0b591d0ab.mp3": {
+"voice": "en",
+"text": "Does this bus go downtown?"
+},
+"audio/es-a/90935c7b80f8.mp3": {
+"voice": "es-a",
+"text": "Un boleto para Puebla, por favor."
+},
+"audio/en/80d8c7825aab.mp3": {
+"voice": "en",
+"text": "A ticket to Puebla, please."
+},
+"audio/es-a/427b9b30c77f.mp3": {
+"voice": "es-a",
+"text": "¿Dónde está la parada de autobús?"
+},
+"audio/en/c979918d5239.mp3": {
+"voice": "en",
+"text": "Where is the bus stop?"
+},
+"audio/es-a/7d86c52748fa.mp3": {
+"voice": "es-a",
+"text": "Voy a la estación."
+},
+"audio/en/f858b3abac53.mp3": {
+"voice": "en",
+"text": "I'm going to the station."
+},
+"audio/es-a/66414554b95c.mp3": {
+"voice": "es-a",
+"text": "Un boleto para el centro, por favor."
+},
+"audio/en/39ea0f4e42de.mp3": {
+"voice": "en",
+"text": "A ticket to downtown, please."
+},
+"audio/es-a/59f7d8d5a8f3.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuesta el boleto?"
+},
+"audio/en/decc1d38b63b.mp3": {
+"voice": "en",
+"text": "How much does the ticket cost?"
+},
+"audio/es-a/5444889916b5.mp3": {
+"voice": "es-a",
+"text": "Necesito un taxi. Voy al Hotel Plaza."
+},
+"audio/en/1f23873a4d79.mp3": {
+"voice": "en",
+"text": "I need a taxi. I'm going to the Hotel Plaza."
+},
+"audio/es-a/03402858d88d.mp3": {
+"voice": "es-a",
+"text": "¿Vas al mercado?"
+},
+"audio/en/447e8f2e9473.mp3": {
+"voice": "en",
+"text": "Ask me if I'm going to the market."
+},
+"audio/es-a/8454559d398c.mp3": {
+"voice": "es-a",
+"text": "El boleto cuesta ocho pesos."
+},
+"audio/en/38215a873ab2.mp3": {
+"voice": "en",
+"text": "The ticket costs eight pesos."
+},
+"audio/es-a/cce7ddf9fdd4.mp3": {
+"voice": "es-a",
+"text": "No voy al centro, voy al aeropuerto."
+},
+"audio/en/79bc6ae52696.mp3": {
+"voice": "en",
+"text": "Tell me you're not going downtown, you're going to the airport."
+},
+"audio/es-a/4eb2a27eddeb.mp3": {
+"voice": "es-a",
+"text": "Disculpe, ¿qué hora es?"
+},
+"audio/es-b/768acccf7e66.mp3": {
+"voice": "es-b",
+"text": "Son las cuatro y media."
+},
+"audio/es-a/ff19a42a258f.mp3": {
+"voice": "es-a",
+"text": "¿A qué hora sale el autobús para Puebla?"
+},
+"audio/es-b/be0127a7e0b7.mp3": {
+"voice": "es-b",
+"text": "Hoy no hay autobús. Sale mañana en la mañana, a las siete."
+},
+"audio/es-a/a7b24f8efd0e.mp3": {
+"voice": "es-a",
+"text": "Está bien. Un boleto para mañana, por favor."
+},
+"audio/es-b/bb4c1c31303d.mp3": {
+"voice": "es-b",
+"text": "Claro."
+},
+"audio/es-a/f89beee6c13c.mp3": {
+"voice": "es-a",
+"text": "¿Qué hora es?"
+},
+"audio/en/e4a251a0c869.mp3": {
+"voice": "en",
+"text": "What time is it?"
+},
+"audio/es-a/dd162764291f.mp3": {
+"voice": "es-a",
+"text": "Son las tres."
+},
+"audio/en/de37c39565b1.mp3": {
+"voice": "en",
+"text": "It's three o'clock."
+},
+"audio/es-a/c9c1fe659b26.mp3": {
+"voice": "es-a",
+"text": "Es la una y media."
+},
+"audio/en/b5ad215e80df.mp3": {
+"voice": "en",
+"text": "It's half past one."
+},
+"audio/es-a/505872eae84e.mp3": {
+"voice": "es-a",
+"text": "hoy"
+},
+"audio/en/a00e33a40d91.mp3": {
+"voice": "en",
+"text": "today"
+},
+"audio/es-a/284ce70ffb5d.mp3": {
+"voice": "es-a",
+"text": "mañana"
+},
+"audio/en/b8ba939d983b.mp3": {
+"voice": "en",
+"text": "tomorrow"
+},
+"audio/es-a/82aa75d21f73.mp3": {
+"voice": "es-a",
+"text": "ayer"
+},
+"audio/en/893a35d2f55e.mp3": {
+"voice": "en",
+"text": "yesterday"
+},
+"audio/es-a/f89fdd8230b7.mp3": {
+"voice": "es-a",
+"text": "en la mañana"
+},
+"audio/en/bc342265cf1a.mp3": {
+"voice": "en",
+"text": "in the morning"
+},
+"audio/es-a/f713486fa883.mp3": {
+"voice": "es-a",
+"text": "en la tarde, en la noche"
+},
+"audio/en/db83340a7dc3.mp3": {
+"voice": "en",
+"text": "in the afternoon, at night"
+},
+"audio/es-a/b2b2dc3b1c6e.mp3": {
+"voice": "es-a",
+"text": "¿A qué hora sale el autobús?"
+},
+"audio/en/6e6f19ab063b.mp3": {
+"voice": "en",
+"text": "What time does the bus leave?"
+},
+"audio/es-a/273426633b9c.mp3": {
+"voice": "es-a",
+"text": "lunes, martes, miércoles, jueves"
+},
+"audio/en/dd9fd28f5e7e.mp3": {
+"voice": "en",
+"text": "Monday, Tuesday, Wednesday, Thursday"
+},
+"audio/es-a/c139ccddbbae.mp3": {
+"voice": "es-a",
+"text": "viernes, sábado, domingo"
+},
+"audio/en/febaeb655175.mp3": {
+"voice": "en",
+"text": "Friday, Saturday, Sunday"
+},
+"audio/es-a/95c40664e42a.mp3": {
+"voice": "es-a",
+"text": "ahora"
+},
+"audio/en/0d9ada5cf246.mp3": {
+"voice": "en",
+"text": "now"
+},
+"audio/es-a/11f30db5f2e0.mp3": {
+"voice": "es-a",
+"text": "Ahora son las diez."
+},
+"audio/en/c9210fdd718a.mp3": {
+"voice": "en",
+"text": "It's ten o'clock now."
+},
+"audio/es-a/421536cfe62b.mp3": {
+"voice": "es-a",
+"text": "El autobús sale a las seis y media."
+},
+"audio/en/82ca86a77f29.mp3": {
+"voice": "en",
+"text": "The bus leaves at half past six."
+},
+"audio/es-a/f859942917a1.mp3": {
+"voice": "es-a",
+"text": "Voy al mercado mañana en la tarde."
+},
+"audio/en/fad0e3424a7e.mp3": {
+"voice": "en",
+"text": "I'm going to the market tomorrow afternoon."
+},
+"audio/es-a/2e2538fcdd0f.mp3": {
+"voice": "es-a",
+"text": "Hoy es viernes."
+},
+"audio/en/66ea6637b738.mp3": {
+"voice": "en",
+"text": "Today is Friday."
+},
+"audio/es-a/f5c37e626af9.mp3": {
+"voice": "es-a",
+"text": "El sábado voy al centro."
+},
+"audio/en/22b4c17445b8.mp3": {
+"voice": "en",
+"text": "On Saturday I'm going downtown."
+},
+"audio/es-a/f53b653d0fc1.mp3": {
+"voice": "es-a",
+"text": "¿Qué hora es ahora?"
+},
+"audio/en/6c008a1956ed.mp3": {
+"voice": "en",
+"text": "Ask me what time it is now."
+},
+"audio/es-a/cb87d8629192.mp3": {
+"voice": "es-a",
+"text": "Mañana es domingo."
+},
+"audio/en/6e932943a44f.mp3": {
+"voice": "en",
+"text": "Tomorrow is Sunday."
+},
+"audio/es-a/ed1129f7ecb4.mp3": {
+"voice": "es-a",
+"text": "Hoy en la noche voy al restaurante."
+},
+"audio/en/080c7ae5ffa2.mp3": {
+"voice": "en",
+"text": "Tell me that tonight you're going to the restaurant."
+},
+"audio/es-a/717f79960cd9.mp3": {
+"voice": "es-a",
+"text": "Buenas tardes. Un boleto para Oaxaca, por favor. ¿Cuánto es?"
+},
+"audio/es-b/8195d4d1f141.mp3": {
+"voice": "es-b",
+"text": "Son ciento ochenta pesos."
+},
+"audio/es-a/8030c48611df.mp3": {
+"voice": "es-a",
+"text": "¿Aceptan tarjeta?"
+},
+"audio/es-b/919f83b7abaf.mp3": {
+"voice": "es-b",
+"text": "No, lo siento. Solo efectivo."
+},
+"audio/es-a/88081924836b.mp3": {
+"voice": "es-a",
+"text": "No hay problema. Tengo efectivo."
+},
+"audio/es-b/9d55b9d98c1f.mp3": {
+"voice": "es-b",
+"text": "Gracias. El autobús sale a las doce."
+},
+"audio/es-a/aad5409aae7e.mp3": {
+"voice": "es-a",
+"text": "once, doce, trece, catorce, quince"
+},
+"audio/en/aa3c2da61d07.mp3": {
+"voice": "en",
+"text": "eleven, twelve, thirteen, fourteen, fifteen"
+},
+"audio/es-a/6d26a1e4160d.mp3": {
+"voice": "es-a",
+"text": "dieciséis, diecisiete, dieciocho, diecinueve"
+},
+"audio/en/1f7f2cc673d3.mp3": {
+"voice": "en",
+"text": "sixteen, seventeen, eighteen, nineteen"
+},
+"audio/es-a/7c7563879db6.mp3": {
+"voice": "es-a",
+"text": "veinticinco"
+},
+"audio/en/4677a6d2fa47.mp3": {
+"voice": "en",
+"text": "twenty-five"
+},
+"audio/es-a/48a463df0676.mp3": {
+"voice": "es-a",
+"text": "cuarenta, cincuenta"
+},
+"audio/en/e255e3ed8e81.mp3": {
+"voice": "en",
+"text": "forty, fifty"
+},
+"audio/es-a/802282291e77.mp3": {
+"voice": "es-a",
+"text": "sesenta, setenta"
+},
+"audio/en/d55fd2a10f32.mp3": {
+"voice": "en",
+"text": "sixty, seventy"
+},
+"audio/es-a/9a663e46c495.mp3": {
+"voice": "es-a",
+"text": "ochenta, noventa"
+},
+"audio/en/5bac30b1afa1.mp3": {
+"voice": "en",
+"text": "eighty, ninety"
+},
+"audio/es-a/b4fdaf8630e5.mp3": {
+"voice": "es-a",
+"text": "cien"
+},
+"audio/en/4f8a81916b61.mp3": {
+"voice": "en",
+"text": "one hundred"
+},
+"audio/es-a/ec234df647dd.mp3": {
+"voice": "es-a",
+"text": "Son ciento cincuenta pesos."
+},
+"audio/en/05672e6f992e.mp3": {
+"voice": "en",
+"text": "It's a hundred and fifty pesos."
+},
+"audio/es-a/57ee17582ae3.mp3": {
+"voice": "es-a",
+"text": "el dinero"
+},
+"audio/en/372d96fbd38f.mp3": {
+"voice": "en",
+"text": "the money"
+},
+"audio/es-a/82a5166f2bf2.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto es?"
+},
+"audio/en/0695dfdccf14.mp3": {
+"voice": "en",
+"text": "How much is it?"
+},
+"audio/en/c05b99d34043.mp3": {
+"voice": "en",
+"text": "Do you take cards?"
+},
+"audio/es-a/c32f2a9dea10.mp3": {
+"voice": "es-a",
+"text": "Solo efectivo."
+},
+"audio/en/5034d7d55313.mp3": {
+"voice": "en",
+"text": "Cash only."
+},
+"audio/es-a/2ec153259133.mp3": {
+"voice": "es-a",
+"text": "El taxi cuesta noventa pesos."
+},
+"audio/en/3d0f40eec409.mp3": {
+"voice": "en",
+"text": "The taxi costs ninety pesos."
+},
+"audio/es-a/aff3efe3295d.mp3": {
+"voice": "es-a",
+"text": "Tengo cuarenta y cinco años."
+},
+"audio/en/28b56ab4b1b9.mp3": {
+"voice": "en",
+"text": "I'm forty-five years old."
+},
+"audio/es-a/814a76993f7b.mp3": {
+"voice": "es-a",
+"text": "No tengo dinero hoy."
+},
+"audio/en/3bf385ba78e3.mp3": {
+"voice": "en",
+"text": "I don't have money today."
+},
+"audio/es-a/6b396209e2c3.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto es el boleto al aeropuerto?"
+},
+"audio/en/45f48a3e37f3.mp3": {
+"voice": "en",
+"text": "How much is the ticket to the airport?"
+},
+"audio/es-a/2c6728145245.mp3": {
+"voice": "es-a",
+"text": "Son setenta y cinco pesos, por favor."
+},
+"audio/en/3a284acd9f0b.mp3": {
+"voice": "en",
+"text": "It's seventy-five pesos, please."
+},
+"audio/es-a/018dc057785a.mp3": {
+"voice": "es-a",
+"text": "Solo tengo sesenta pesos."
+},
+"audio/en/58d41baee042.mp3": {
+"voice": "en",
+"text": "Tell me you only have sixty pesos."
+},
+"audio/es-a/24aa1fcd3295.mp3": {
+"voice": "es-a",
+"text": "El autobús sale a las once de la noche."
+},
+"audio/en/80623a65e886.mp3": {
+"voice": "en",
+"text": "The bus leaves at eleven at night."
+},
+"audio/es-a/e7750181bb6c.mp3": {
+"voice": "es-a",
+"text": "¿Aceptan tarjeta en el hotel?"
+},
+"audio/en/1300e28c921c.mp3": {
+"voice": "en",
+"text": "Ask if they take cards at the hotel."
+},
+"audio/es-a/7a48dbd20bc7.mp3": {
+"voice": "es-a",
+"text": "Tengo hambre. ¿Quieres comer algo?"
+},
+"audio/es-b/98aa2c1243fc.mp3": {
+"voice": "es-b",
+"text": "Sí, claro. Quiero tacos de pollo."
+},
+"audio/es-a/22e5002fe417.mp3": {
+"voice": "es-a",
+"text": "Yo también. ¿Y quieres tomar algo?"
+},
+"audio/es-b/8026b3d20f0c.mp3": {
+"voice": "es-b",
+"text": "Quisiera una cerveza. ¿Y tú?"
+},
+"audio/es-a/d6c94c8db798.mp3": {
+"voice": "es-a",
+"text": "No, gracias. Solo quiero un café con leche, sin azúcar."
+},
+"audio/es-b/e6088f25b0e4.mp3": {
+"voice": "es-b",
+"text": "Hay un restaurante cerca de aquí."
+},
+"audio/es-a/def2fd5b9a88.mp3": {
+"voice": "es-a",
+"text": "quiero"
+},
+"audio/en/c21fd4288fd9.mp3": {
+"voice": "en",
+"text": "I want"
+},
+"audio/es-a/840f26d68f98.mp3": {
+"voice": "es-a",
+"text": "Quiero comer."
+},
+"audio/en/bd66bdb4d4c0.mp3": {
+"voice": "en",
+"text": "I want to eat."
+},
+"audio/es-a/4d5b37ef894f.mp3": {
+"voice": "es-a",
+"text": "Quiero tomar agua."
+},
+"audio/en/503c1941b20f.mp3": {
+"voice": "en",
+"text": "I want to drink water."
+},
+"audio/es-a/9bddf6a835bc.mp3": {
+"voice": "es-a",
+"text": "un café"
+},
+"audio/en/0038774c2877.mp3": {
+"voice": "en",
+"text": "a coffee"
+},
+"audio/es-a/285f7bd8d1ea.mp3": {
+"voice": "es-a",
+"text": "con leche"
+},
+"audio/en/e98f14e8060c.mp3": {
+"voice": "en",
+"text": "with milk"
+},
+"audio/es-a/fef36084e3f9.mp3": {
+"voice": "es-a",
+"text": "sin azúcar"
+},
+"audio/en/202c018b4548.mp3": {
+"voice": "en",
+"text": "without sugar"
+},
+"audio/es-a/35c6ca6cf42b.mp3": {
+"voice": "es-a",
+"text": "Quisiera una cerveza."
+},
+"audio/en/f2d54d327f97.mp3": {
+"voice": "en",
+"text": "I'd like a beer."
+},
+"audio/es-a/44b74bb9deba.mp3": {
+"voice": "es-a",
+"text": "¿Quieres comer algo?"
+},
+"audio/en/97053cf4ad46.mp3": {
+"voice": "en",
+"text": "Do you want to eat something?"
+},
+"audio/es-a/a6501afe421f.mp3": {
+"voice": "es-a",
+"text": "Tengo hambre."
+},
+"audio/en/5852c41684b3.mp3": {
+"voice": "en",
+"text": "I'm hungry."
+},
+"audio/es-a/7ed913dd7f76.mp3": {
+"voice": "es-a",
+"text": "Tengo sed."
+},
+"audio/en/51e79cc264a0.mp3": {
+"voice": "en",
+"text": "I'm thirsty."
+},
+"audio/es-a/e614546aaa39.mp3": {
+"voice": "es-a",
+"text": "tacos de pollo"
+},
+"audio/en/d1b0e5a392a2.mp3": {
+"voice": "en",
+"text": "chicken tacos"
+},
+"audio/es-a/332f6f6fdf06.mp3": {
+"voice": "es-a",
+"text": "la comida"
+},
+"audio/en/31aa064863df.mp3": {
+"voice": "en",
+"text": "the food"
+},
+"audio/es-a/6e241b9a60f5.mp3": {
+"voice": "es-a",
+"text": "Quiero un café, por favor."
+},
+"audio/en/ae2289c03db7.mp3": {
+"voice": "en",
+"text": "I want a coffee, please."
+},
+"audio/es-a/51bc98645e2b.mp3": {
+"voice": "es-a",
+"text": "Quisiera tomar agua."
+},
+"audio/en/72d160b3e009.mp3": {
+"voice": "en",
+"text": "I'd like to drink water."
+},
+"audio/es-a/94289228648e.mp3": {
+"voice": "es-a",
+"text": "No tengo hambre, pero tengo sed."
+},
+"audio/en/1514e9e9b4b9.mp3": {
+"voice": "en",
+"text": "I'm not hungry, but I'm thirsty."
+},
+"audio/es-a/2ad533633c92.mp3": {
+"voice": "es-a",
+"text": "¿Quieres un café con leche?"
+},
+"audio/en/38296ed3a2b7.mp3": {
+"voice": "en",
+"text": "Ask me if I want a coffee with milk."
+},
+"audio/es-a/c484eef8bc2d.mp3": {
+"voice": "es-a",
+"text": "No quiero comer ahora."
+},
+"audio/en/fb4474eabe54.mp3": {
+"voice": "en",
+"text": "I don't want to eat now."
+},
+"audio/es-a/6f1541d157be.mp3": {
+"voice": "es-a",
+"text": "Quisiera dos tacos de pollo y una cerveza."
+},
+"audio/en/2970b62673c2.mp3": {
+"voice": "en",
+"text": "I'd like two chicken tacos and a beer."
+},
+"audio/es-a/f699084d2e1c.mp3": {
+"voice": "es-a",
+"text": "¿Quieres tomar algo en el centro?"
+},
+"audio/en/3cad58550a54.mp3": {
+"voice": "en",
+"text": "Do you want to have a drink downtown?"
+},
+"audio/es-a/9ac810c0ad8f.mp3": {
+"voice": "es-a",
+"text": "Quiero comer algo."
+},
+"audio/en/b8177d2b4400.mp3": {
+"voice": "en",
+"text": "Tell me you want to eat something."
+},
+"audio/es-a/4f6fb236a2cb.mp3": {
+"voice": "es-a",
+"text": "Buenas noches. Una mesa para dos, por favor."
+},
+"audio/es-b/46eeaadd5cda.mp3": {
+"voice": "es-b",
+"text": "Claro. Aquí está el menú. ¿Qué desea?"
+},
+"audio/es-a/2300ddc48dd7.mp3": {
+"voice": "es-a",
+"text": "Para mí, el pescado con arroz y una cerveza."
+},
+"audio/es-b/0979100e7e72.mp3": {
+"voice": "es-b",
+"text": "Muy bien. ¿Algo más?"
+},
+"audio/es-a/026db3fccacb.mp3": {
+"voice": "es-a",
+"text": "Nada más, gracias."
+},
+"audio/es-a/b359f1935450.mp3": {
+"voice": "es-a",
+"text": "una mesa para dos"
+},
+"audio/en/7083d625efb4.mp3": {
+"voice": "en",
+"text": "a table for two"
+},
+"audio/es-a/80a2ed4ad253.mp3": {
+"voice": "es-a",
+"text": "el menú"
+},
+"audio/en/919329d14979.mp3": {
+"voice": "en",
+"text": "the menu"
+},
+"audio/es-a/92a75abee78c.mp3": {
+"voice": "es-a",
+"text": "¿Qué desea?"
+},
+"audio/en/a492af498769.mp3": {
+"voice": "en",
+"text": "What would you like?"
+},
+"audio/es-a/df7086c42c66.mp3": {
+"voice": "es-a",
+"text": "para mí"
+},
+"audio/en/e279fdade6d4.mp3": {
+"voice": "en",
+"text": "for me"
+},
+"audio/es-a/4af96ee8a6e5.mp3": {
+"voice": "es-a",
+"text": "la sopa"
+},
+"audio/en/c47644e50ca5.mp3": {
+"voice": "en",
+"text": "the soup"
+},
+"audio/es-a/48a36a9ec0ce.mp3": {
+"voice": "es-a",
+"text": "la carne"
+},
+"audio/en/f2a1fb0b6ed8.mp3": {
+"voice": "en",
+"text": "the meat"
+},
+"audio/es-a/867dfdc9ca3d.mp3": {
+"voice": "es-a",
+"text": "el pescado"
+},
+"audio/en/1fb023988890.mp3": {
+"voice": "en",
+"text": "the fish"
+},
+"audio/es-a/ccf141c3f916.mp3": {
+"voice": "es-a",
+"text": "arroz y frijoles"
+},
+"audio/en/7919e8e37df9.mp3": {
+"voice": "en",
+"text": "rice and beans"
+},
+"audio/es-a/5b35e6dd17e1.mp3": {
+"voice": "es-a",
+"text": "¿Me trae la cuenta, por favor?"
+},
+"audio/en/200aec763fe5.mp3": {
+"voice": "en",
+"text": "Could you bring me the bill, please?"
+},
+"audio/es-a/6878169cfd40.mp3": {
+"voice": "es-a",
+"text": "¿Algo más?"
+},
+"audio/en/3d23705f94ec.mp3": {
+"voice": "en",
+"text": "Anything else?"
+},
+"audio/en/97a4dfd4ff46.mp3": {
+"voice": "en",
+"text": "Nothing else, thank you."
+},
+"audio/es-a/866df1c55ea0.mp3": {
+"voice": "es-a",
+"text": "Está muy rico."
+},
+"audio/en/724a024a4933.mp3": {
+"voice": "en",
+"text": "It's delicious."
+},
+"audio/es-a/51202c94be18.mp3": {
+"voice": "es-a",
+"text": "¿Me trae el menú, por favor?"
+},
+"audio/en/ad6249d69139.mp3": {
+"voice": "en",
+"text": "Could you bring me the menu, please?"
+},
+"audio/es-a/31bc3a9e94f3.mp3": {
+"voice": "es-a",
+"text": "Quisiera la carne con arroz y frijoles."
+},
+"audio/en/9d97310c9765.mp3": {
+"voice": "en",
+"text": "I'd like the meat with rice and beans."
+},
+"audio/es-a/97a7b6916604.mp3": {
+"voice": "es-a",
+"text": "La sopa está muy rica."
+},
+"audio/en/b041b78f18b2.mp3": {
+"voice": "en",
+"text": "The soup is delicious."
+},
+"audio/es-a/ea4249c85e6d.mp3": {
+"voice": "es-a",
+"text": "Una mesa para cuatro, por favor."
+},
+"audio/en/2c977ec50304.mp3": {
+"voice": "en",
+"text": "Ask for a table for four, please."
+},
+"audio/es-a/0c60245fb17a.mp3": {
+"voice": "es-a",
+"text": "Para mí, un café sin azúcar."
+},
+"audio/en/f92b2824969a.mp3": {
+"voice": "en",
+"text": "For me, a coffee without sugar."
+},
+"audio/es-a/36b0746d02ba.mp3": {
+"voice": "es-a",
+"text": "¿Me trae agua, por favor?"
+},
+"audio/en/197d4498be44.mp3": {
+"voice": "en",
+"text": "Could you bring me water, please?"
+},
+"audio/es-a/7726e39e81af.mp3": {
+"voice": "es-a",
+"text": "No quiero carne. ¿Hay pescado?"
+},
+"audio/en/2087353a0528.mp3": {
+"voice": "en",
+"text": "I don't want meat. Is there fish?"
+},
+"audio/es-a/eae2041a9c41.mp3": {
+"voice": "es-a",
+"text": "La cuenta, por favor. ¿Aceptan tarjeta?"
+},
+"audio/en/d67dbaf443df.mp3": {
+"voice": "en",
+"text": "Ask for the bill, please, and ask if they take cards."
+},
+"audio/es-a/0559df18070e.mp3": {
+"voice": "es-a",
+"text": "Buenos días. ¿Cuánto cuestan los aguacates?"
+},
+"audio/es-b/41f5430dad62.mp3": {
+"voice": "es-b",
+"text": "Sesenta pesos el kilo."
+},
+"audio/es-a/8b86797af9f0.mp3": {
+"voice": "es-a",
+"text": "Es demasiado caro. ¿Tiene algo más barato?"
+},
+"audio/es-b/0926a407a0db.mp3": {
+"voice": "es-b",
+"text": "Los tomates cuestan veinte pesos el kilo."
+},
+"audio/es-a/64dde445b701.mp3": {
+"voice": "es-a",
+"text": "Muy bien. Me llevo dos kilos de tomates."
+},
+"audio/es-b/cad25c369b9a.mp3": {
+"voice": "es-b",
+"text": "Claro. Son cuarenta pesos."
+},
+"audio/es-a/fd76c10f1a8e.mp3": {
+"voice": "es-a",
+"text": "la tienda"
+},
+"audio/en/182a308b9e1f.mp3": {
+"voice": "en",
+"text": "the store"
+},
+"audio/es-a/6a5482743123.mp3": {
+"voice": "es-a",
+"text": "Quiero comprar fruta."
+},
+"audio/en/1f0d2c928bab.mp3": {
+"voice": "en",
+"text": "I want to buy fruit."
+},
+"audio/es-a/9cfd61b2c049.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuesta esto?"
+},
+"audio/en/275ade9e92fa.mp3": {
+"voice": "en",
+"text": "How much is this?"
+},
+"audio/es-a/83875d29cf0b.mp3": {
+"voice": "es-a",
+"text": "un kilo de tomates"
+},
+"audio/en/474a93da54bd.mp3": {
+"voice": "en",
+"text": "a kilo of tomatoes"
+},
+"audio/es-a/4f26394c0963.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuestan los aguacates?"
+},
+"audio/en/246568ef566e.mp3": {
+"voice": "en",
+"text": "How much are the avocados?"
+},
+"audio/es-a/2ae79d0ab3f3.mp3": {
+"voice": "es-a",
+"text": "Es demasiado caro."
+},
+"audio/en/a4ccd7472b0a.mp3": {
+"voice": "en",
+"text": "It's too expensive."
+},
+"audio/es-a/6e6b3a1b9997.mp3": {
+"voice": "es-a",
+"text": "barato"
+},
+"audio/en/26aa2a241803.mp3": {
+"voice": "en",
+"text": "cheap"
+},
+"audio/es-a/24f3993e2aa9.mp3": {
+"voice": "es-a",
+"text": "¿Tiene algo más barato?"
+},
+"audio/en/0e9c143669fd.mp3": {
+"voice": "en",
+"text": "Do you have anything cheaper?"
+},
+"audio/es-a/3b25a01ac2b0.mp3": {
+"voice": "es-a",
+"text": "Me lo llevo."
+},
+"audio/en/6a950a5db2a8.mp3": {
+"voice": "en",
+"text": "I'll take it."
+},
+"audio/es-a/11256a4d0f46.mp3": {
+"voice": "es-a",
+"text": "Solo estoy mirando, gracias."
+},
+"audio/en/53576e03d719.mp3": {
+"voice": "en",
+"text": "I'm just looking, thank you."
+},
+"audio/es-a/e0b30710f97e.mp3": {
+"voice": "es-a",
+"text": "esta camisa"
+},
+"audio/en/4f1345a0abd7.mp3": {
+"voice": "en",
+"text": "this shirt"
+},
+"audio/es-a/cd7dd2987223.mp3": {
+"voice": "es-a",
+"text": "Eso es todo."
+},
+"audio/en/2c8df5f83296.mp3": {
+"voice": "en",
+"text": "That's all."
+},
+"audio/es-a/6b812306e7f3.mp3": {
+"voice": "es-a",
+"text": "¿Cuánto cuesta esta camisa?"
+},
+"audio/en/ac45ec418e89.mp3": {
+"voice": "en",
+"text": "Ask me how much this shirt costs."
+},
+"audio/es-a/668f6c5503f8.mp3": {
+"voice": "es-a",
+"text": "Esta camisa es muy cara."
+},
+"audio/en/dfb35722f24f.mp3": {
+"voice": "en",
+"text": "This shirt is very expensive."
+},
+"audio/es-a/b8bdaea04e21.mp3": {
+"voice": "es-a",
+"text": "Quiero comprar un kilo de aguacates."
+},
+"audio/en/c54524bab708.mp3": {
+"voice": "en",
+"text": "I want to buy a kilo of avocados."
+},
+"audio/es-a/73c2b0477e05.mp3": {
+"voice": "es-a",
+"text": "No, gracias, solo estoy mirando."
+},
+"audio/en/f0417cbe4ce2.mp3": {
+"voice": "en",
+"text": "No, thank you, I'm just looking."
+},
+"audio/es-a/dd4d9d77eb14.mp3": {
+"voice": "es-a",
+"text": "¿Hay una tienda cerca de aquí?"
+},
+"audio/en/b726077825cc.mp3": {
+"voice": "en",
+"text": "Is there a store near here?"
+},
+"audio/es-a/032a299ffebb.mp3": {
+"voice": "es-a",
+"text": "Es barato. Me lo llevo."
+},
+"audio/en/f491792906a3.mp3": {
+"voice": "en",
+"text": "It's cheap. I'll take it."
+},
+"audio/es-a/ea74118c4f9c.mp3": {
+"voice": "es-a",
+"text": "Eso es todo. ¿Cuánto es?"
+},
+"audio/en/d6d88dffbb75.mp3": {
+"voice": "en",
+"text": "Say that's all, and ask how much it is."
+},
+"audio/es-a/661d657659ff.mp3": {
+"voice": "es-a",
+"text": "La fruta en el mercado es más barata."
+},
+"audio/en/19bf1ff16b5c.mp3": {
+"voice": "en",
+"text": "The fruit at the market is cheaper."
+},
+"audio/es-a/9607a217e5cd.mp3": {
+"voice": "es-a",
+"text": "¿Te gusta la comida mexicana?"
+},
+"audio/es-b/b357751ff6b7.mp3": {
+"voice": "es-b",
+"text": "Sí, me encanta. Me gustan mucho los tacos."
+},
+"audio/es-a/dbea068c5f18.mp3": {
+"voice": "es-a",
+"text": "¿Y te gusta la comida picante?"
+},
+"audio/es-b/2aa2fc8829bc.mp3": {
+"voice": "es-b",
+"text": "No mucho. Prefiero algo no muy picante."
+},
+"audio/es-a/141a243595ae.mp3": {
+"voice": "es-a",
+"text": "¿Qué prefieres tomar, cerveza o agua?"
+},
+"audio/es-b/5d476f6146d2.mp3": {
+"voice": "es-b",
+"text": "Prefiero una cerveza. ¡Me encanta la cerveza mexicana!"
+},
+"audio/es-a/643ba4918381.mp3": {
+"voice": "es-a",
+"text": "Me gusta el café."
+},
+"audio/en/a6a76a8f5678.mp3": {
+"voice": "en",
+"text": "I like coffee."
+},
+"audio/es-a/cd589224f0e6.mp3": {
+"voice": "es-a",
+"text": "¿Te gusta?"
+},
+"audio/en/31c9abecb74f.mp3": {
+"voice": "en",
+"text": "Do you like it?"
+},
+"audio/es-a/db5db29ff418.mp3": {
+"voice": "es-a",
+"text": "No me gusta."
+},
+"audio/en/2344e7ce7fbe.mp3": {
+"voice": "en",
+"text": "I don't like it."
+},
+"audio/es-a/0d8b65967d5d.mp3": {
+"voice": "es-a",
+"text": "Me gustan los tacos."
+},
+"audio/en/d64dffe7c2e5.mp3": {
+"voice": "en",
+"text": "I like tacos."
+},
+"audio/es-a/822fb2df5ec2.mp3": {
+"voice": "es-a",
+"text": "Me gusta mucho."
+},
+"audio/en/41c82afe510e.mp3": {
+"voice": "en",
+"text": "I like it a lot."
+},
+"audio/es-a/f520eb351a20.mp3": {
+"voice": "es-a",
+"text": "la comida mexicana"
+},
+"audio/en/ed9c4f575c73.mp3": {
+"voice": "en",
+"text": "Mexican food"
+},
+"audio/es-a/705902db5242.mp3": {
+"voice": "es-a",
+"text": "picante"
+},
+"audio/en/da68d75eff65.mp3": {
+"voice": "en",
+"text": "spicy"
+},
+"audio/es-a/e54219b50b05.mp3": {
+"voice": "es-a",
+"text": "Me encanta la música."
+},
+"audio/en/85dbb33fc32f.mp3": {
+"voice": "en",
+"text": "I love music."
+},
+"audio/es-a/bed484e5a85f.mp3": {
+"voice": "es-a",
+"text": "Prefiero el té."
+},
+"audio/en/cebd9c728ae1.mp3": {
+"voice": "en",
+"text": "I prefer tea."
+},
+"audio/es-a/a76f17c791d4.mp3": {
+"voice": "es-a",
+"text": "¿Qué prefieres, café o té?"
+},
+"audio/en/0a3265e5f320.mp3": {
+"voice": "en",
+"text": "What do you prefer, coffee or tea?"
+},
+"audio/es-a/2003d9b11761.mp3": {
+"voice": "es-a",
+"text": "Me gusta bailar."
+},
+"audio/en/1f859d519c60.mp3": {
+"voice": "en",
+"text": "I like to dance."
+},
+"audio/es-a/f223a781b646.mp3": {
+"voice": "es-a",
+"text": "Es mi comida favorita."
+},
+"audio/en/5d77e2bbab36.mp3": {
+"voice": "en",
+"text": "It's my favorite food."
+},
+"audio/es-a/eadf7dd8a35a.mp3": {
+"voice": "es-a",
+"text": "Me gusta el pescado, pero prefiero la carne."
+},
+"audio/en/faf12cad9d35.mp3": {
+"voice": "en",
+"text": "I like fish, but I prefer meat."
+},
+"audio/es-a/9764bcab0549.mp3": {
+"voice": "es-a",
+"text": "¿Te gustan los frijoles?"
+},
+"audio/en/7a9c955fb4c4.mp3": {
+"voice": "en",
+"text": "Ask me if I like beans."
+},
+"audio/es-a/9a64367ff990.mp3": {
+"voice": "es-a",
+"text": "No me gusta el café sin azúcar."
+},
+"audio/en/df123a2844db.mp3": {
+"voice": "en",
+"text": "I don't like coffee without sugar."
+},
+"audio/es-a/81ed16fcc16a.mp3": {
+"voice": "es-a",
+"text": "Me encanta comer en el mercado."
+},
+"audio/en/824a5128605e.mp3": {
+"voice": "en",
+"text": "I love eating at the market."
+},
+"audio/es-a/3576760838d7.mp3": {
+"voice": "es-a",
+"text": "¿Te gusta bailar?"
+},
+"audio/en/c3cf1050b215.mp3": {
+"voice": "en",
+"text": "Do you like to dance?"
+},
+"audio/es-a/c2e9b8ca8a4f.mp3": {
+"voice": "es-a",
+"text": "Los tacos de pollo son mi comida favorita."
+},
+"audio/en/6fa6cb47e25e.mp3": {
+"voice": "en",
+"text": "Chicken tacos are my favorite food."
+},
+"audio/es-a/b52191652730.mp3": {
+"voice": "es-a",
+"text": "¿Qué prefieres, el autobús o el taxi?"
+},
+"audio/en/f0b2953e0929.mp3": {
+"voice": "en",
+"text": "What do you prefer, the bus or the taxi?"
+},
+"audio/es-a/a2b6e7747246.mp3": {
+"voice": "es-a",
+"text": "¿Te gusta la música mexicana?"
+},
+"audio/en/1c006caf2b2b.mp3": {
+"voice": "en",
+"text": "Ask me if I like Mexican music."
+},
+"audio/es-a/e2b41193d752.mp3": {
+"voice": "es-a",
+"text": "Me gusta esta camisa. ¡Qué bonita!"
+},
+"audio/es-b/0cdb662349e0.mp3": {
+"voice": "es-b",
+"text": "Sí, es muy bonita. Tengo esta camisa en rojo, azul y blanco."
+},
+"audio/es-a/13027920a49c.mp3": {
+"voice": "es-a",
+"text": "Prefiero la azul, pero es demasiado grande."
+},
+"audio/es-b/8e01e003a1d8.mp3": {
+"voice": "es-b",
+"text": "Aquí tiene una más pequeña."
+},
+"audio/es-a/d69d3a01c456.mp3": {
+"voice": "es-a",
+"text": "Muy bien. Es nueva y no es cara. Me la llevo."
+},
+"audio/es-b/be9e3b15816c.mp3": {
+"voice": "es-b",
+"text": "Muy bien. Son ciento veinte pesos."
+},
+"audio/es-a/c6273f877a97.mp3": {
+"voice": "es-a",
+"text": "grande"
+},
+"audio/en/1a25004fb7a5.mp3": {
+"voice": "en",
+"text": "big"
+},
+"audio/es-a/adfe2a87339f.mp3": {
+"voice": "es-a",
+"text": "pequeño"
+},
+"audio/en/dfff9499cceb.mp3": {
+"voice": "en",
+"text": "small"
+},
+"audio/es-a/c1a21ccd4cbb.mp3": {
+"voice": "es-a",
+"text": "caliente"
+},
+"audio/en/fead0f3c5bfd.mp3": {
+"voice": "en",
+"text": "hot"
+},
+"audio/es-a/1da1d2b939ed.mp3": {
+"voice": "es-a",
+"text": "frío"
+},
+"audio/en/364ee3640861.mp3": {
+"voice": "en",
+"text": "cold"
+},
+"audio/es-a/e3a8a552825b.mp3": {
+"voice": "es-a",
+"text": "bueno"
+},
+"audio/en/98bb49452569.mp3": {
+"voice": "en",
+"text": "good"
+},
+"audio/es-a/61d9056baef6.mp3": {
+"voice": "es-a",
+"text": "malo"
+},
+"audio/en/879bb4dd4fc3.mp3": {
+"voice": "en",
+"text": "bad"
+},
+"audio/es-a/a890ccf6e9e6.mp3": {
+"voice": "es-a",
+"text": "¡Qué bonito!"
+},
+"audio/en/02a2312a7b1d.mp3": {
+"voice": "en",
+"text": "How pretty!"
+},
+"audio/es-a/db7565292afb.mp3": {
+"voice": "es-a",
+"text": "¿De qué color es?"
+},
+"audio/en/35a3f9a4c493.mp3": {
+"voice": "en",
+"text": "What color is it?"
+},
+"audio/es-a/2c203f39ac7e.mp3": {
+"voice": "es-a",
+"text": "rojo, azul, verde"
+},
+"audio/en/9c173e3e222b.mp3": {
+"voice": "en",
+"text": "red, blue, green"
+},
+"audio/es-a/63f7ffc8fcd7.mp3": {
+"voice": "es-a",
+"text": "blanco, negro"
+},
+"audio/en/f1c714f93096.mp3": {
+"voice": "en",
+"text": "white, black"
+},
+"audio/es-a/1840cdfd0e49.mp3": {
+"voice": "es-a",
+"text": "¿Tiene otro color?"
+},
+"audio/en/9a854c3cda39.mp3": {
+"voice": "en",
+"text": "Do you have another color?"
+},
+"audio/es-a/6b3a890c580d.mp3": {
+"voice": "es-a",
+"text": "nuevo"
+},
+"audio/en/0580ad7ba040.mp3": {
+"voice": "en",
+"text": "new"
+},
+"audio/es-a/1e2812f7ebd5.mp3": {
+"voice": "es-a",
+"text": "El hotel es grande y muy bueno."
+},
+"audio/en/16b94be2af17.mp3": {
+"voice": "en",
+"text": "The hotel is big and very good."
+},
+"audio/es-a/9ad4de79c1fc.mp3": {
+"voice": "es-a",
+"text": "Mi café está frío."
+},
+"audio/en/dcdad0f005bf.mp3": {
+"voice": "en",
+"text": "Tell me your coffee is cold."
+},
+"audio/es-a/4f10339f1aba.mp3": {
+"voice": "es-a",
+"text": "¿Tiene una camisa negra más pequeña?"
+},
+"audio/en/5e94b04dee44.mp3": {
+"voice": "en",
+"text": "Do you have a smaller black shirt?"
+},
+"audio/es-a/155c01406a6d.mp3": {
+"voice": "es-a",
+"text": "La comida aquí no es mala, pero es cara."
+},
+"audio/en/6b1d51d2f92e.mp3": {
+"voice": "en",
+"text": "The food here isn't bad, but it's expensive."
+},
+"audio/es-a/08a03953e70e.mp3": {
+"voice": "es-a",
+"text": "Quisiera una sopa caliente, por favor."
+},
+"audio/en/329a7d4284cf.mp3": {
+"voice": "en",
+"text": "I'd like a hot soup, please."
+},
+"audio/es-a/48635005b193.mp3": {
+"voice": "es-a",
+"text": "El mercado nuevo es muy bonito."
+},
+"audio/en/567af71e1ae5.mp3": {
+"voice": "en",
+"text": "The new market is very pretty."
+},
+"audio/es-a/5cd5ec79182a.mp3": {
+"voice": "es-a",
+"text": "Esta cerveza no está muy fría."
+},
+"audio/en/5143df5e3bb4.mp3": {
+"voice": "en",
+"text": "This beer isn't very cold."
+},
+"audio/es-a/b2de90dd44a5.mp3": {
+"voice": "es-a",
+"text": "No me gusta el color rojo, prefiero el azul."
+},
+"audio/en/89a0632cb104.mp3": {
+"voice": "en",
+"text": "Tell me you don't like the color red, you prefer blue."
+},
+"audio/es-a/cb0152b8edff.mp3": {
+"voice": "es-a",
+"text": "¿Tienes hermanos, Ana?"
+},
+"audio/es-b/f438468bc129.mp3": {
+"voice": "es-b",
+"text": "Sí, tengo un hermano y dos hermanas. ¿Y tú?"
+},
+"audio/es-a/e8a6d92656f7.mp3": {
+"voice": "es-a",
+"text": "Tengo una hermana. Se llama Laura y vive en Colombia."
+},
+"audio/es-b/b544d600ebac.mp3": {
+"voice": "es-b",
+"text": "¿Estás casado?"
+},
+"audio/es-a/d748e6e8cb44.mp3": {
+"voice": "es-a",
+"text": "Sí, mi esposa se llama Sara. Tengo un hijo y una hija."
+},
+"audio/es-b/f059399b70e7.mp3": {
+"voice": "es-b",
+"text": "¡Qué bonito! Mi familia es muy grande también."
+},
+"audio/es-a/4702b033967e.mp3": {
+"voice": "es-a",
+"text": "la familia"
+},
+"audio/en/7dc44673b7a1.mp3": {
+"voice": "en",
+"text": "the family"
+},
+"audio/es-a/af0dd5ef7a42.mp3": {
+"voice": "es-a",
+"text": "mi mamá y mi papá"
+},
+"audio/en/9a03f2970f13.mp3": {
+"voice": "en",
+"text": "my mom and my dad"
+},
+"audio/es-a/22249580fa62.mp3": {
+"voice": "es-a",
+"text": "el hermano, la hermana"
+},
+"audio/en/c490f580392c.mp3": {
+"voice": "en",
+"text": "the brother, the sister"
+},
+"audio/es-a/485217a5fcfa.mp3": {
+"voice": "es-a",
+"text": "¿Tienes hermanos?"
+},
+"audio/en/50bacbdc253b.mp3": {
+"voice": "en",
+"text": "Do you have brothers and sisters?"
+},
+"audio/es-a/481626c236f9.mp3": {
+"voice": "es-a",
+"text": "el hijo, la hija"
+},
+"audio/en/67c5ddb5f113.mp3": {
+"voice": "en",
+"text": "the son, the daughter"
+},
+"audio/es-a/136489f16308.mp3": {
+"voice": "es-a",
+"text": "mi esposo, mi esposa"
+},
+"audio/en/537638d19b9d.mp3": {
+"voice": "en",
+"text": "my husband, my wife"
+},
+"audio/es-a/58deb8eba63c.mp3": {
+"voice": "es-a",
+"text": "Mi hermano se llama Luis."
+},
+"audio/en/7ed3f7b43c96.mp3": {
+"voice": "en",
+"text": "My brother's name is Luis."
+},
+"audio/es-a/a52e4123f0e5.mp3": {
+"voice": "es-a",
+"text": "mis hijos"
+},
+"audio/en/4c3eae4a5202.mp3": {
+"voice": "en",
+"text": "my children"
+},
+"audio/es-a/19d61391872d.mp3": {
+"voice": "es-a",
+"text": "Vivo con mi familia."
+},
+"audio/en/0ea3d3a52342.mp3": {
+"voice": "en",
+"text": "I live with my family."
+},
+"audio/es-a/ce52bee8eec1.mp3": {
+"voice": "es-a",
+"text": "¿Dónde vive tu familia?"
+},
+"audio/en/9e47557f43be.mp3": {
+"voice": "en",
+"text": "Where does your family live?"
+},
+"audio/es-a/4f92a3dbf7b5.mp3": {
+"voice": "es-a",
+"text": "los abuelos"
+},
+"audio/en/e18c5f6dc88e.mp3": {
+"voice": "en",
+"text": "the grandparents"
+},
+"audio/es-a/e0929aee2d88.mp3": {
+"voice": "es-a",
+"text": "Estoy casado."
+},
+"audio/en/691375c7fa98.mp3": {
+"voice": "en",
+"text": "I'm married."
+},
+"audio/es-a/b3bb325b7bb8.mp3": {
+"voice": "es-a",
+"text": "Mi mamá es de México y mi papá es de Colombia."
+},
+"audio/en/4f0b8bae41d4.mp3": {
+"voice": "en",
+"text": "My mom is from Mexico and my dad is from Colombia."
+},
+"audio/es-a/dfb5c196eca0.mp3": {
+"voice": "es-a",
+"text": "Mi abuelo vive con mi familia."
+},
+"audio/en/eed6d2420ec4.mp3": {
+"voice": "en",
+"text": "My grandfather lives with my family."
+},
+"audio/es-a/b2af7c5f5ca2.mp3": {
+"voice": "es-a",
+"text": "¿Cómo se llama tu hermana?"
+},
+"audio/en/5e1a256aecd9.mp3": {
+"voice": "en",
+"text": "Ask me what my sister's name is."
+},
+"audio/es-a/f19f63ae4a85.mp3": {
+"voice": "es-a",
+"text": "Mi hija tiene ocho años y mi hijo tiene cinco."
+},
+"audio/en/6824834d04cd.mp3": {
+"voice": "en",
+"text": "My daughter is eight and my son is five."
+},
+"audio/es-a/d483a01f8946.mp3": {
+"voice": "es-a",
+"text": "¿Dónde vive tu hermano ahora?"
+},
+"audio/en/4ea978678228.mp3": {
+"voice": "en",
+"text": "Where does your brother live now?"
+},
+"audio/es-a/4e1b7cb2cb91.mp3": {
+"voice": "es-a",
+"text": "No estoy casada, pero tengo una hija."
+},
+"audio/en/58c055e9ab7b.mp3": {
+"voice": "en",
+"text": "I'm not married, but I have a daughter."
+},
+"audio/es-a/2a180e73a44c.mp3": {
+"voice": "es-a",
+"text": "Mi esposo habla inglés y español."
+},
+"audio/en/e7a4f4b4992d.mp3": {
+"voice": "en",
+"text": "My husband speaks English and Spanish."
+},
+"audio/es-a/3a1747de2d74.mp3": {
+"voice": "es-a",
+"text": "¿Tienes hijos?"
+},
+"audio/en/9ae8245a0e6d.mp3": {
+"voice": "en",
+"text": "Ask me if I have children."
+},
+"audio/es-a/9925b6443575.mp3": {
+"voice": "es-a",
+"text": "¿En qué trabajas, Luis?"
+},
+"audio/es-b/bf8d6f1f5a18.mp3": {
+"voice": "es-b",
+"text": "Soy maestro. Trabajo en una escuela cerca de aquí. ¿Y tú?"
+},
+"audio/es-a/61a11e2b3c70.mp3": {
+"voice": "es-a",
+"text": "Trabajo en un banco, pero también estudio."
+},
+"audio/es-b/245a65212246.mp3": {
+"voice": "es-b",
+"text": "¿Qué estudias?"
+},
+"audio/es-a/6bf733c95d4d.mp3": {
+"voice": "es-a",
+"text": "Estudio español todos los días. Es difícil, pero me gusta."
+},
+"audio/es-b/95a53c681ddd.mp3": {
+"voice": "es-b",
+"text": "¡Hablas muy bien! Para mí, el inglés es más difícil."
+},
+"audio/es-a/bcd9010e58e6.mp3": {
+"voice": "es-a",
+"text": "¿En qué trabajas?"
+},
+"audio/en/97370dbbb691.mp3": {
+"voice": "en",
+"text": "What do you do for work?"
+},
+"audio/es-a/14649d4024b3.mp3": {
+"voice": "es-a",
+"text": "Trabajo en una oficina."
+},
+"audio/en/ef2fa1b8e56b.mp3": {
+"voice": "en",
+"text": "I work in an office."
+},
+"audio/es-a/6e01bf9ae178.mp3": {
+"voice": "es-a",
+"text": "Soy maestro."
+},
+"audio/en/4c574e42e6a8.mp3": {
+"voice": "en",
+"text": "I'm a teacher."
+},
+"audio/es-a/472c05e59348.mp3": {
+"voice": "es-a",
+"text": "Me gusta mi trabajo."
+},
+"audio/en/418af3da855f.mp3": {
+"voice": "en",
+"text": "I like my job."
+},
+"audio/es-a/09392cc8d653.mp3": {
+"voice": "es-a",
+"text": "Soy estudiante."
+},
+"audio/en/2ee74fe8b859.mp3": {
+"voice": "en",
+"text": "I'm a student."
+},
+"audio/es-a/5ede6f9ff7ae.mp3": {
+"voice": "es-a",
+"text": "¿Qué estudias?"
+},
+"audio/en/99295a958b0d.mp3": {
+"voice": "en",
+"text": "What do you study?"
+},
+"audio/es-a/2a6c33c4b505.mp3": {
+"voice": "es-a",
+"text": "Estudio en la universidad."
+},
+"audio/en/ed8f5d4555b1.mp3": {
+"voice": "en",
+"text": "I study at the university."
+},
+"audio/es-a/e3217075be99.mp3": {
+"voice": "es-a",
+"text": "Mi esposa trabaja en una escuela."
+},
+"audio/en/294d8f5f3645.mp3": {
+"voice": "en",
+"text": "My wife works at a school."
+},
+"audio/es-a/fd25d00e4a2b.mp3": {
+"voice": "es-a",
+"text": "Quiero aprender español."
+},
+"audio/en/a118f4aea1ff.mp3": {
+"voice": "en",
+"text": "I want to learn Spanish."
+},
+"audio/es-a/096e583b2ef0.mp3": {
+"voice": "es-a",
+"text": "difícil"
+},
+"audio/en/241cfd30edcd.mp3": {
+"voice": "en",
+"text": "difficult"
+},
+"audio/es-a/539d7735ab2a.mp3": {
+"voice": "es-a",
+"text": "fácil"
+},
+"audio/en/59cb851c2e40.mp3": {
+"voice": "en",
+"text": "easy"
+},
+"audio/es-a/76ee7cc38e60.mp3": {
+"voice": "es-a",
+"text": "todos los días"
+},
+"audio/en/bd6a2c908637.mp3": {
+"voice": "en",
+"text": "every day"
+},
+"audio/es-a/e0ee57814c1a.mp3": {
+"voice": "es-a",
+"text": "Mi hermana es maestra en una escuela pequeña."
+},
+"audio/en/d9ab943e7f45.mp3": {
+"voice": "en",
+"text": "My sister is a teacher at a small school."
+},
+"audio/es-a/28f3f6ec3fa2.mp3": {
+"voice": "es-a",
+"text": "¿Te gusta tu trabajo?"
+},
+"audio/en/07ad345b3660.mp3": {
+"voice": "en",
+"text": "Ask me if I like my job."
+},
+"audio/es-a/690ab5571fb9.mp3": {
+"voice": "es-a",
+"text": "Trabajo todos los días, pero no los domingos."
+},
+"audio/en/f9a1e1018f77.mp3": {
+"voice": "en",
+"text": "I work every day, but not on Sundays."
+},
+"audio/es-a/96a6af77080b.mp3": {
+"voice": "es-a",
+"text": "Mi hijo estudia en la universidad."
+},
+"audio/en/4b529c1ef434.mp3": {
+"voice": "en",
+"text": "My son studies at the university."
+},
+"audio/es-a/1239bb5da0d6.mp3": {
+"voice": "es-a",
+"text": "El inglés es fácil, pero el español es difícil."
+},
+"audio/en/63ba6730d555.mp3": {
+"voice": "en",
+"text": "English is easy, but Spanish is difficult."
+},
+"audio/es-a/0c1c7e8c030a.mp3": {
+"voice": "es-a",
+"text": "Quiero aprender a bailar."
+},
+"audio/en/3647a8d008e2.mp3": {
+"voice": "en",
+"text": "I want to learn to dance."
+},
+"audio/es-a/5b394655f0c5.mp3": {
+"voice": "es-a",
+"text": "Mi papá trabaja en una tienda en el centro."
+},
+"audio/en/8a73f4d0b039.mp3": {
+"voice": "en",
+"text": "My dad works at a store downtown."
+},
+"audio/es-a/ab22c6a1ade4.mp3": {
+"voice": "es-a",
+"text": "¿Dónde trabajas?"
+},
+"audio/en/d94a34ff2102.mp3": {
+"voice": "en",
+"text": "Ask me where I work."
+},
+"audio/es-a/aaa3ebaa7ff8.mp3": {
+"voice": "es-a",
+"text": "¿A qué hora te levantas?"
+},
+"audio/es-b/93481aaa31cb.mp3": {
+"voice": "es-b",
+"text": "Me levanto temprano, a las seis. Desayuno y voy al trabajo."
+},
+"audio/es-a/b3fd9841200a.mp3": {
+"voice": "es-a",
+"text": "¡Qué temprano! Yo siempre me levanto tarde."
+},
+"audio/es-b/3d1014074a90.mp3": {
+"voice": "es-b",
+"text": "¿Y qué haces el fin de semana?"
+},
+"audio/es-a/11e0940bfdd8.mp3": {
+"voice": "es-a",
+"text": "A veces voy al mercado, y siempre ceno con mi familia."
+},
+"audio/es-b/061dbde3e94a.mp3": {
+"voice": "es-b",
+"text": "¡Qué bien!"
+},
+"audio/es-a/9c8040c832ff.mp3": {
+"voice": "es-a",
+"text": "Me levanto a las siete."
+},
+"audio/en/66cca4367573.mp3": {
+"voice": "en",
+"text": "I get up at seven."
+},
+"audio/en/27eaed8ff049.mp3": {
+"voice": "en",
+"text": "What time do you get up?"
+},
+"audio/es-a/bbc09ae35f54.mp3": {
+"voice": "es-a",
+"text": "temprano"
+},
+"audio/en/33368c1d7bda.mp3": {
+"voice": "en",
+"text": "early"
+},
+"audio/es-a/f582d9db3483.mp3": {
+"voice": "es-a",
+"text": "tarde"
+},
+"audio/en/5f15d2d8aaf7.mp3": {
+"voice": "en",
+"text": "late"
+},
+"audio/es-a/6c987f17041e.mp3": {
+"voice": "es-a",
+"text": "Desayuno en casa."
+},
+"audio/en/b6756dc2cb09.mp3": {
+"voice": "en",
+"text": "I have breakfast at home."
+},
+"audio/es-a/7b7771591d39.mp3": {
+"voice": "es-a",
+"text": "Como a las dos."
+},
+"audio/en/d268659cbf7d.mp3": {
+"voice": "en",
+"text": "I eat lunch at two."
+},
+"audio/es-a/81be20e101ec.mp3": {
+"voice": "es-a",
+"text": "Regreso a casa a las seis."
+},
+"audio/en/d360506dc637.mp3": {
+"voice": "en",
+"text": "I get back home at six."
+},
+"audio/es-a/e1c2eeefbe46.mp3": {
+"voice": "es-a",
+"text": "Ceno con mi familia."
+},
+"audio/en/f97b3a697825.mp3": {
+"voice": "en",
+"text": "I have dinner with my family."
+},
+"audio/es-a/34b86d157633.mp3": {
+"voice": "es-a",
+"text": "Me acuesto a las once."
+},
+"audio/en/3d225e9c7d85.mp3": {
+"voice": "en",
+"text": "I go to bed at eleven."
+},
+"audio/es-a/93452c2b5c4c.mp3": {
+"voice": "es-a",
+"text": "siempre"
+},
+"audio/en/a9d968c133b9.mp3": {
+"voice": "en",
+"text": "always"
+},
+"audio/es-a/ad97de3afd8b.mp3": {
+"voice": "es-a",
+"text": "a veces"
+},
+"audio/en/d2dbeead175e.mp3": {
+"voice": "en",
+"text": "sometimes"
+},
+"audio/es-a/e882ace6d0c6.mp3": {
+"voice": "es-a",
+"text": "¿Qué haces el fin de semana?"
+},
+"audio/en/8326b047da7c.mp3": {
+"voice": "en",
+"text": "What do you do on the weekend?"
+},
+"audio/es-a/b7cb047762e6.mp3": {
+"voice": "es-a",
+"text": "Siempre desayuno fruta y café."
+},
+"audio/en/a370d93faafe.mp3": {
+"voice": "en",
+"text": "I always have fruit and coffee for breakfast."
+},
+"audio/es-a/ae76b0cabb94.mp3": {
+"voice": "es-a",
+"text": "A veces como en un restaurante cerca de la oficina."
+},
+"audio/en/ebc9ba454310.mp3": {
+"voice": "en",
+"text": "Sometimes I eat lunch at a restaurant near the office."
+},
+"audio/es-a/67b4c9b0e88f.mp3": {
+"voice": "es-a",
+"text": "Mi esposo se levanta muy temprano."
+},
+"audio/en/98f895dc9cb6.mp3": {
+"voice": "en",
+"text": "My husband gets up very early."
+},
+"audio/es-a/a77bffc26062.mp3": {
+"voice": "es-a",
+"text": "Regreso a casa tarde todos los días."
+},
+"audio/en/5c3654fa4bc6.mp3": {
+"voice": "en",
+"text": "I get back home late every day."
+},
+"audio/es-a/c8e650749a15.mp3": {
+"voice": "es-a",
+"text": "¿A qué hora cenas?"
+},
+"audio/en/34b5878d7d01.mp3": {
+"voice": "en",
+"text": "Ask me what time I have dinner."
+},
+"audio/es-a/517d7bda1ad7.mp3": {
+"voice": "es-a",
+"text": "El fin de semana me acuesto muy tarde."
+},
+"audio/en/6014821dfaf9.mp3": {
+"voice": "en",
+"text": "On the weekend I go to bed very late."
+},
+"audio/es-a/fea6da75b99f.mp3": {
+"voice": "es-a",
+"text": "Trabajo en la mañana y estudio español en la noche."
+},
+"audio/en/fc0d3f547c36.mp3": {
+"voice": "en",
+"text": "I work in the morning and study Spanish at night."
+},
+"audio/es-a/e56423f054cf.mp3": {
+"voice": "es-a",
+"text": "¿Qué haces mañana en la tarde?"
+},
+"audio/en/0fde6a775e27.mp3": {
+"voice": "en",
+"text": "Ask me what I'm doing tomorrow afternoon."
+},
+"audio/es-a/c0719b9eaf21.mp3": {
+"voice": "es-a",
+"text": "¿Qué hiciste ayer?"
+},
+"audio/es-b/a6d53fcc2a32.mp3": {
+"voice": "es-b",
+"text": "Fui al centro con mi hermana. Compré una camisa nueva."
+},
+"audio/es-a/0d569b29ac83.mp3": {
+"voice": "es-a",
+"text": "¿Y después? ¿Adónde fuiste?"
+},
+"audio/es-b/5c93385f7e59.mp3": {
+"voice": "es-b",
+"text": "Después comí tacos en el mercado. Y tú, ¿qué hiciste?"
+},
+"audio/es-a/9af8c7b56989.mp3": {
+"voice": "es-a",
+"text": "Trabajé todo el día. Anoche vi una película y me gustó mucho."
+},
+"audio/es-b/fc50390deed6.mp3": {
+"voice": "es-b",
+"text": "¡Qué bien! Yo no hice nada anoche."
+},
+"audio/en/4e7a86b53174.mp3": {
+"voice": "en",
+"text": "What did you do yesterday?"
+},
+"audio/es-a/a1c13bfc95a7.mp3": {
+"voice": "es-a",
+"text": "Fui al mercado."
+},
+"audio/en/a0e77d2e931b.mp3": {
+"voice": "en",
+"text": "I went to the market."
+},
+"audio/es-a/e761046d5ca1.mp3": {
+"voice": "es-a",
+"text": "¿Adónde fuiste?"
+},
+"audio/en/6724fedb4d3c.mp3": {
+"voice": "en",
+"text": "Where did you go?"
+},
+"audio/es-a/51ce337e7052.mp3": {
+"voice": "es-a",
+"text": "Compré fruta."
+},
+"audio/en/45fde0e4ec5e.mp3": {
+"voice": "en",
+"text": "I bought fruit."
+},
+"audio/es-a/2485490369d3.mp3": {
+"voice": "es-a",
+"text": "¿Qué compraste?"
+},
+"audio/en/dfb1a7f1b895.mp3": {
+"voice": "en",
+"text": "What did you buy?"
+},
+"audio/es-a/8d2455cebf76.mp3": {
+"voice": "es-a",
+"text": "Comí en un restaurante."
+},
+"audio/en/c17527479729.mp3": {
+"voice": "en",
+"text": "I ate at a restaurant."
+},
+"audio/es-a/6a7bdc97ebcc.mp3": {
+"voice": "es-a",
+"text": "anoche"
+},
+"audio/en/7445386cb3f7.mp3": {
+"voice": "en",
+"text": "last night"
+},
+"audio/es-a/7cdc7974f65d.mp3": {
+"voice": "es-a",
+"text": "Vi una película."
+},
+"audio/en/f71770f7790e.mp3": {
+"voice": "en",
+"text": "I saw a movie."
+},
+"audio/es-a/b94d6a46b646.mp3": {
+"voice": "es-a",
+"text": "después"
+},
+"audio/en/89c4d10e1a7c.mp3": {
+"voice": "en",
+"text": "afterwards"
+},
+"audio/es-a/f40423a36db9.mp3": {
+"voice": "es-a",
+"text": "la semana pasada"
+},
+"audio/en/dc2da68afcf8.mp3": {
+"voice": "en",
+"text": "last week"
+},
+"audio/es-a/7bba61ea8141.mp3": {
+"voice": "es-a",
+"text": "No hice nada."
+},
+"audio/en/af88d3f9835b.mp3": {
+"voice": "en",
+"text": "I didn't do anything."
+},
+"audio/es-a/1aa2bb606b9b.mp3": {
+"voice": "es-a",
+"text": "Me gustó mucho."
+},
+"audio/en/617bc8019afd.mp3": {
+"voice": "en",
+"text": "I liked it a lot."
+},
+"audio/es-a/1157a36d41a7.mp3": {
+"voice": "es-a",
+"text": "Ayer fui al banco en la mañana."
+},
+"audio/en/3acef3db92be.mp3": {
+"voice": "en",
+"text": "Yesterday I went to the bank in the morning."
+},
+"audio/es-a/3d03380f65d5.mp3": {
+"voice": "es-a",
+"text": "La semana pasada compré un boleto para Oaxaca."
+},
+"audio/en/d9692d54e3c4.mp3": {
+"voice": "en",
+"text": "Last week I bought a ticket to Oaxaca."
+},
+"audio/es-a/1cf0205fc444.mp3": {
+"voice": "es-a",
+"text": "Anoche comí pescado con arroz."
+},
+"audio/en/0432989454e4.mp3": {
+"voice": "en",
+"text": "Last night I ate fish with rice."
+},
+"audio/es-a/067180abf0b3.mp3": {
+"voice": "es-a",
+"text": "¿Fuiste al trabajo ayer?"
+},
+"audio/en/9366a011b63d.mp3": {
+"voice": "en",
+"text": "Ask me if I went to work yesterday."
+},
+"audio/es-a/4499943b4b8e.mp3": {
+"voice": "es-a",
+"text": "Vi una película mexicana y me gustó mucho."
+},
+"audio/en/460bf12baf68.mp3": {
+"voice": "en",
+"text": "I saw a Mexican movie and I liked it a lot."
+},
+"audio/es-a/3e61b17e4cf0.mp3": {
+"voice": "es-a",
+"text": "El sábado no hice nada, pero el domingo fui al mercado."
+},
+"audio/en/5ce31ac512c1.mp3": {
+"voice": "en",
+"text": "On Saturday I did nothing, but on Sunday I went to the market."
+},
+"audio/es-a/e056e4ad7a48.mp3": {
+"voice": "es-a",
+"text": "¿Qué compraste en la tienda?"
+},
+"audio/en/9f61d1a36894.mp3": {
+"voice": "en",
+"text": "What did you buy at the store?"
+},
+"audio/es-a/0e6089ba4dd5.mp3": {
+"voice": "es-a",
+"text": "Después del trabajo, cené con mi familia."
+},
+"audio/en/f85213609968.mp3": {
+"voice": "en",
+"text": "Tell me that after work, you had dinner with your family."
+},
+"audio/es-a/3619be1367f4.mp3": {
+"voice": "es-a",
+"text": "¿Qué vas a hacer este fin de semana?"
+},
+"audio/es-b/8b81fee6ae91.mp3": {
+"voice": "es-b",
+"text": "El sábado tengo que trabajar. ¿Y tú?"
+},
+"audio/es-a/afa00623e221.mp3": {
+"voice": "es-a",
+"text": "El domingo voy a una fiesta. ¿Quieres venir conmigo?"
+},
+"audio/es-b/3165166e90a9.mp3": {
+"voice": "es-b",
+"text": "Sí, me gustaría mucho. ¿A qué hora?"
+},
+"audio/es-a/23e4f6ed3821.mp3": {
+"voice": "es-a",
+"text": "A las ocho. ¿Puedes?"
+},
+"audio/es-b/b4d0cb236cc8.mp3": {
+"voice": "es-b",
+"text": "Claro que puedo. Nos vemos el domingo a las ocho."
+},
+"audio/es-a/ed77f3c538b3.mp3": {
+"voice": "es-a",
+"text": "Voy a trabajar mañana."
+},
+"audio/en/eb0865bd206a.mp3": {
+"voice": "en",
+"text": "I'm going to work tomorrow."
+},
+"audio/es-a/5b8f4813a459.mp3": {
+"voice": "es-a",
+"text": "¿Qué vas a hacer?"
+},
+"audio/en/bc921c2abe2d.mp3": {
+"voice": "en",
+"text": "What are you going to do?"
+},
+"audio/es-a/53eba37b2ebf.mp3": {
+"voice": "es-a",
+"text": "¿Quieres ir al cine?"
+},
+"audio/en/d326b3e1a770.mp3": {
+"voice": "en",
+"text": "Do you want to go to the movies?"
+},
+"audio/es-a/3fbb352934b3.mp3": {
+"voice": "es-a",
+"text": "Sí, me gustaría mucho."
+},
+"audio/en/e315554570dc.mp3": {
+"voice": "en",
+"text": "Yes, I'd like that a lot."
+},
+"audio/es-a/8be1f4cc3c52.mp3": {
+"voice": "es-a",
+"text": "No puedo."
+},
+"audio/en/75cf9fbee3e3.mp3": {
+"voice": "en",
+"text": "I can't."
+},
+"audio/es-a/cd23ba3029b2.mp3": {
+"voice": "es-a",
+"text": "¿Puedes venir?"
+},
+"audio/en/b7f7985b2544.mp3": {
+"voice": "en",
+"text": "Can you come?"
+},
+"audio/es-a/6272603a3f82.mp3": {
+"voice": "es-a",
+"text": "Tengo que trabajar."
+},
+"audio/en/a6059381c53e.mp3": {
+"voice": "en",
+"text": "I have to work."
+},
+"audio/es-a/93b4c73d587d.mp3": {
+"voice": "es-a",
+"text": "una fiesta"
+},
+"audio/en/19a3e1db240f.mp3": {
+"voice": "en",
+"text": "a party"
+},
+"audio/es-a/42d2ca87f189.mp3": {
+"voice": "es-a",
+"text": "¿Quieres venir conmigo?"
+},
+"audio/en/b8842c99e1d6.mp3": {
+"voice": "en",
+"text": "Do you want to come with me?"
+},
+"audio/es-a/f128ba2de903.mp3": {
+"voice": "es-a",
+"text": "¡Vamos!"
+},
+"audio/en/4c1db88c6929.mp3": {
+"voice": "en",
+"text": "Let's go!"
+},
+"audio/es-a/686e4fd25946.mp3": {
+"voice": "es-a",
+"text": "Nos vemos a las ocho."
+},
+"audio/en/bfd6bcef421b.mp3": {
+"voice": "en",
+"text": "See you at eight."
+},
+"audio/es-a/b201d9dbcf80.mp3": {
+"voice": "es-a",
+"text": "la próxima semana"
+},
+"audio/en/b28932ca1083.mp3": {
+"voice": "en",
+"text": "next week"
+},
+"audio/es-a/34a3a5b6c90e.mp3": {
+"voice": "es-a",
+"text": "Mañana voy a comprar un boleto."
+},
+"audio/en/b2674524f8ce.mp3": {
+"voice": "en",
+"text": "Tomorrow I'm going to buy a ticket."
+},
+"audio/es-a/9e737e599fde.mp3": {
+"voice": "es-a",
+"text": "¿Quieres ir a comer conmigo?"
+},
+"audio/en/c215399d89f5.mp3": {
+"voice": "en",
+"text": "Ask me if I want to go eat with you."
+},
+"audio/es-a/5aac8f938191.mp3": {
+"voice": "es-a",
+"text": "No puedo ir, tengo que estudiar."
+},
+"audio/en/c4577b04bcd5.mp3": {
+"voice": "en",
+"text": "I can't go, I have to study."
+},
+"audio/es-a/5cbbbfeead07.mp3": {
+"voice": "es-a",
+"text": "La próxima semana voy a ir a Oaxaca."
+},
+"audio/en/3076154b1a0d.mp3": {
+"voice": "en",
+"text": "Next week I'm going to go to Oaxaca."
+},
+"audio/es-a/14dde523f388.mp3": {
+"voice": "es-a",
+"text": "¿Puedes venir a mi casa mañana en la tarde?"
+},
+"audio/en/24d0832c9f0a.mp3": {
+"voice": "en",
+"text": "Can you come to my house tomorrow afternoon?"
+},
+"audio/es-a/7d1ee7d0d2d6.mp3": {
+"voice": "es-a",
+"text": "Vamos al cine el viernes en la noche."
+},
+"audio/en/b2905c0e926a.mp3": {
+"voice": "en",
+"text": "We're going to the movies on Friday night."
+},
+"audio/es-a/d725e8b2ee74.mp3": {
+"voice": "es-a",
+"text": "Me gustaría ir, pero no tengo dinero."
+},
+"audio/en/a85b12c179ae.mp3": {
+"voice": "en",
+"text": "Tell me you'd like to go, but you don't have money."
+},
+"audio/es-a/53edcc5916e5.mp3": {
+"voice": "es-a",
+"text": "¿Qué vas a hacer después del trabajo?"
+},
+"audio/en/c26797fe9af5.mp3": {
+"voice": "en",
+"text": "What are you going to do after work?"
+},
+"audio/es-a/a2f556e3017d.mp3": {
+"voice": "es-a",
+"text": "Hola, Ana. ¿Qué te pasa? ¿Estás triste?"
+},
+"audio/es-b/df6e840c22bf.mp3": {
+"voice": "es-b",
+"text": "No, pero no me siento bien. Estoy cansada y me duele la cabeza."
+},
+"audio/es-a/391d3ecdf876.mp3": {
+"voice": "es-a",
+"text": "Lo siento. ¿Quieres ir a ver a un doctor?"
+},
+"audio/es-b/74625095ab35.mp3": {
+"voice": "es-b",
+"text": "No, gracias, no es nada. Anoche trabajé hasta muy tarde."
+},
+"audio/es-a/ade4ccdb8b54.mp3": {
+"voice": "es-a",
+"text": "Tienes que descansar. ¿Quieres un té caliente?"
+},
+"audio/es-b/ac8ba7cbf573.mp3": {
+"voice": "es-b",
+"text": "Sí, por favor. Ahora me siento un poco mejor."
+},
+"audio/es-a/6497cf38bdd4.mp3": {
+"voice": "es-a",
+"text": "¿Cómo te sientes?"
+},
+"audio/en/eeca9ed59ffd.mp3": {
+"voice": "en",
+"text": "How do you feel?"
+},
+"audio/es-a/283b5f58797f.mp3": {
+"voice": "es-a",
+"text": "No me siento bien."
+},
+"audio/en/0e598d282369.mp3": {
+"voice": "en",
+"text": "I don't feel well."
+},
+"audio/es-a/ebd5be4ade37.mp3": {
+"voice": "es-a",
+"text": "Estoy cansado."
+},
+"audio/en/f1a265d8af49.mp3": {
+"voice": "en",
+"text": "I'm tired."
+},
+"audio/es-a/490dd28e4303.mp3": {
+"voice": "es-a",
+"text": "Estoy muy contento."
+},
+"audio/en/f144c0c0dba9.mp3": {
+"voice": "en",
+"text": "I'm very happy."
+},
+"audio/es-a/a849a21b24c7.mp3": {
+"voice": "es-a",
+"text": "triste"
+},
+"audio/en/ec174e738b51.mp3": {
+"voice": "en",
+"text": "sad"
+},
+"audio/es-a/3ee88f616165.mp3": {
+"voice": "es-a",
+"text": "Estoy enfermo."
+},
+"audio/en/bf522a3ec242.mp3": {
+"voice": "en",
+"text": "I'm sick."
+},
+"audio/es-a/0bc2963bae3c.mp3": {
+"voice": "es-a",
+"text": "¿Qué te pasa?"
+},
+"audio/en/ac8222689475.mp3": {
+"voice": "en",
+"text": "What's wrong?"
+},
+"audio/es-a/02bf8b28a382.mp3": {
+"voice": "es-a",
+"text": "Me duele la cabeza."
+},
+"audio/en/e448ea6ff1ce.mp3": {
+"voice": "en",
+"text": "My head hurts."
+},
+"audio/es-a/1ab66035b07e.mp3": {
+"voice": "es-a",
+"text": "Me duele el estómago."
+},
+"audio/en/6cfe341eb46c.mp3": {
+"voice": "en",
+"text": "My stomach hurts."
+},
+"audio/es-a/49c2df726d08.mp3": {
+"voice": "es-a",
+"text": "Tienes que descansar."
+},
+"audio/en/9aae59176a2e.mp3": {
+"voice": "en",
+"text": "You have to rest."
+},
+"audio/es-a/97b266a918a8.mp3": {
+"voice": "es-a",
+"text": "Necesito ver a un doctor."
+},
+"audio/en/4f2727537703.mp3": {
+"voice": "en",
+"text": "I need to see a doctor."
+},
+"audio/es-a/c3f4586ac58a.mp3": {
+"voice": "es-a",
+"text": "Me siento mejor."
+},
+"audio/en/96039d7e82f4.mp3": {
+"voice": "en",
+"text": "I feel better."
+},
+"audio/es-a/af4845689138.mp3": {
+"voice": "es-a",
+"text": "Hoy estoy muy contenta, voy a ver a mi familia."
+},
+"audio/en/09439594f85d.mp3": {
+"voice": "en",
+"text": "Today I'm very happy, I'm going to see my family."
+},
+"audio/es-a/0529599c3264.mp3": {
+"voice": "es-a",
+"text": "Mi hijo está enfermo y no puede ir a la escuela."
+},
+"audio/en/0de0568aafea.mp3": {
+"voice": "en",
+"text": "My son is sick and can't go to school."
+},
+"audio/es-a/3ad3908a6020.mp3": {
+"voice": "es-a",
+"text": "Me duele el estómago, no quiero comer nada."
+},
+"audio/en/c5482e80a482.mp3": {
+"voice": "en",
+"text": "My stomach hurts, I don't want to eat anything."
+},
+"audio/es-a/c445460e941d.mp3": {
+"voice": "es-a",
+"text": "¿Cómo te sientes hoy? ¿Mejor?"
+},
+"audio/en/f5303d4442a7.mp3": {
+"voice": "en",
+"text": "How do you feel today? Better?"
+},
+"audio/es-a/008d2a0470e6.mp3": {
+"voice": "es-a",
+"text": "No puedo ir a la fiesta, estoy enferma."
+},
+"audio/en/df9d681ec681.mp3": {
+"voice": "en",
+"text": "I can't go to the party, I'm sick."
+},
+"audio/es-a/4d5e59b8b5a7.mp3": {
+"voice": "es-a",
+"text": "Necesito descansar, trabajé todo el fin de semana."
+},
+"audio/en/eca517779fd1.mp3": {
+"voice": "en",
+"text": "Tell me you need to rest, because you worked all weekend."
+},
+"audio/es-a/074e287ade2f.mp3": {
+"voice": "es-a",
+"text": "Mi mamá está triste, mi hermano vive muy lejos."
+},
+"audio/en/db7da76442df.mp3": {
+"voice": "en",
+"text": "My mom is sad, my brother lives very far away."
+},
+"audio/es-a/564268ba79b5.mp3": {
+"voice": "es-a",
+"text": "¿Estás cansado?"
+},
+"audio/en/54e9988fa806.mp3": {
+"voice": "en",
+"text": "Ask me if I'm tired."
+},
+"audio/es-a/0637437ee5c9.mp3": {
+"voice": "es-a",
+"text": "Hola, ¿qué tal?"
+},
+"audio/es-b/6cefed914eed.mp3": {
+"voice": "es-b",
+"text": "Muy bien, gracias. Hace mucho calor hoy, ¿verdad?"
+},
+"audio/es-a/d4b0bafab8ab.mp3": {
+"voice": "es-a",
+"text": "Sí, demasiado. Pero prefiero el calor. No me gusta el frío."
+},
+"audio/es-b/77f954a6ff7c.mp3": {
+"voice": "es-b",
+"text": "¿Es tu primera vez en México?"
+},
+"audio/es-a/897325f6234d.mp3": {
+"voice": "es-a",
+"text": "Sí. Me encanta, pero llueve mucho en la tarde."
+},
+"audio/es-b/aa160ab8f96b.mp3": {
+"voice": "es-b",
+"text": "Claro, en verano siempre llueve. En invierno hace sol todos los días."
+},
+"audio/es-a/668f5374526b.mp3": {
+"voice": "es-a",
+"text": "¿Qué tal?"
+},
+"audio/en/374363ae6b4d.mp3": {
+"voice": "en",
+"text": "How's it going?"
+},
+"audio/es-a/94b9ba61ece1.mp3": {
+"voice": "es-a",
+"text": "más o menos"
+},
+"audio/en/bb9c797470a9.mp3": {
+"voice": "en",
+"text": "so-so"
+},
+"audio/es-a/40c927190575.mp3": {
+"voice": "es-a",
+"text": "el clima"
+},
+"audio/en/8b64154eca40.mp3": {
+"voice": "en",
+"text": "the weather"
+},
+"audio/es-a/c3d5ab79ef75.mp3": {
+"voice": "es-a",
+"text": "Hace calor."
+},
+"audio/en/be0732f327a9.mp3": {
+"voice": "en",
+"text": "It's hot."
+},
+"audio/es-a/5337a135c584.mp3": {
+"voice": "es-a",
+"text": "Hace frío."
+},
+"audio/en/10d8e7c3de67.mp3": {
+"voice": "en",
+"text": "It's cold."
+},
+"audio/es-a/84504bc0ec20.mp3": {
+"voice": "es-a",
+"text": "Hoy hace sol."
+},
+"audio/en/7903b38b4bb2.mp3": {
+"voice": "en",
+"text": "It's sunny today."
+},
+"audio/es-a/6697bb1cad03.mp3": {
+"voice": "es-a",
+"text": "Está lloviendo."
+},
+"audio/en/fcd0a142b210.mp3": {
+"voice": "en",
+"text": "It's raining."
+},
+"audio/es-a/8890510dcefb.mp3": {
+"voice": "es-a",
+"text": "Llueve mucho en verano."
+},
+"audio/en/3910ad282d20.mp3": {
+"voice": "en",
+"text": "It rains a lot in summer."
+},
+"audio/es-a/72c5deac6bcd.mp3": {
+"voice": "es-a",
+"text": "el invierno"
+},
+"audio/en/c5cbab97c8ca.mp3": {
+"voice": "en",
+"text": "the winter"
+},
+"audio/es-a/39068e5f8561.mp3": {
+"voice": "es-a",
+"text": "Hace mucho calor, ¿verdad?"
+},
+"audio/en/f97c6b3c303b.mp3": {
+"voice": "en",
+"text": "It's very hot, isn't it?"
+},
+"audio/es-a/ba3374bb0397.mp3": {
+"voice": "es-a",
+"text": "¿Es tu primera vez en México?"
+},
+"audio/en/7acc10f199c0.mp3": {
+"voice": "en",
+"text": "Is it your first time in Mexico?"
+},
+"audio/es-a/1ce617df2395.mp3": {
+"voice": "es-a",
+"text": "Está nublado."
+},
+"audio/en/5e56050f4bf1.mp3": {
+"voice": "en",
+"text": "It's cloudy."
+},
+"audio/es-a/68cd2456b505.mp3": {
+"voice": "es-a",
+"text": "Hoy está nublado y hace un poco de frío."
+},
+"audio/en/adc3ea42be25.mp3": {
+"voice": "en",
+"text": "Today it's cloudy and a little cold."
+},
+"audio/es-a/3b051a259861.mp3": {
+"voice": "es-a",
+"text": "¿Qué tal el clima en Colombia?"
+},
+"audio/en/32c7e2c9fac9.mp3": {
+"voice": "en",
+"text": "Ask me how the weather is in Colombia."
+},
+"audio/es-a/14a78af78ca3.mp3": {
+"voice": "es-a",
+"text": "En invierno hace mucho frío donde vive mi familia."
+},
+"audio/en/78b1e4bd3336.mp3": {
+"voice": "en",
+"text": "In winter it's very cold where my family lives."
+},
+"audio/es-a/843995988a9e.mp3": {
+"voice": "es-a",
+"text": "Está lloviendo, vamos a tomar un taxi."
+},
+"audio/en/e2b0feb260f8.mp3": {
+"voice": "en",
+"text": "It's raining, let's take a taxi."
+},
+"audio/es-a/cc8aa8230efc.mp3": {
+"voice": "es-a",
+"text": "No quiero ir al mercado, hace demasiado calor."
+},
+"audio/en/10b9d3e00bb6.mp3": {
+"voice": "en",
+"text": "I don't want to go to the market, it's too hot."
+},
+"audio/es-a/be173a55cca7.mp3": {
+"voice": "es-a",
+"text": "Mañana va a hacer sol, ¿quieres ir al centro?"
+},
+"audio/en/d714c0e8863d.mp3": {
+"voice": "en",
+"text": "Tomorrow it's going to be sunny, do you want to go downtown?"
+},
+"audio/es-a/2c36bc255e10.mp3": {
+"voice": "es-a",
+"text": "Es mi primera vez aquí y me gusta mucho."
+},
+"audio/en/1f1dec49e895.mp3": {
+"voice": "en",
+"text": "Tell me it's your first time here and you like it a lot."
+},
+"audio/es-a/9b99648a6b1a.mp3": {
+"voice": "es-a",
+"text": "¿Qué tal tu trabajo nuevo?"
+},
+"audio/en/bad406b4c3f4.mp3": {
+"voice": "en",
+"text": "How's your new job?"
+},
+"audio/es-a/40a8281669af.mp3": {
+"voice": "es-a",
+"text": "¿Qué piensas de la Ciudad de México?"
+},
+"audio/es-b/bec1ac6c4c2c.mp3": {
+"voice": "es-b",
+"text": "Creo que es una ciudad muy interesante, pero demasiado grande."
+},
+"audio/es-a/fb1814051ebc.mp3": {
+"voice": "es-a",
+"text": "¿Por qué?"
+},
+"audio/es-b/2f7db23b3b60.mp3": {
+"voice": "es-b",
+"text": "Porque todo está lejos y hay mucha gente."
+},
+"audio/es-a/a79854880476.mp3": {
+"voice": "es-a",
+"text": "Tienes razón, pero en mi opinión la comida es mejor aquí."
+},
+"audio/es-b/2b5833075aab.mp3": {
+"voice": "es-b",
+"text": "Estoy de acuerdo. ¡Y la gente es muy amable!"
+},
+"audio/es-a/5e35f5681b31.mp3": {
+"voice": "es-a",
+"text": "¿Qué piensas?"
+},
+"audio/en/3cc227238961.mp3": {
+"voice": "en",
+"text": "What do you think?"
+},
+"audio/es-a/cc872a1f8c6a.mp3": {
+"voice": "es-a",
+"text": "Creo que sí."
+},
+"audio/en/7cc7d97a6a4d.mp3": {
+"voice": "en",
+"text": "I think so."
+},
+"audio/en/0bc5f5cebd17.mp3": {
+"voice": "en",
+"text": "Why?"
+},
+"audio/es-a/0c242871bb17.mp3": {
+"voice": "es-a",
+"text": "porque"
+},
+"audio/en/2b4458262435.mp3": {
+"voice": "en",
+"text": "because"
+},
+"audio/es-a/8efc62e213e0.mp3": {
+"voice": "es-a",
+"text": "Estoy de acuerdo."
+},
+"audio/en/2909fb820d35.mp3": {
+"voice": "en",
+"text": "I agree."
+},
+"audio/es-a/3484af695db9.mp3": {
+"voice": "es-a",
+"text": "Depende."
+},
+"audio/en/5b65ee8dcdcf.mp3": {
+"voice": "en",
+"text": "It depends."
+},
+"audio/es-a/82e6bdc099a1.mp3": {
+"voice": "es-a",
+"text": "Tienes razón."
+},
+"audio/en/08ced968fbcc.mp3": {
+"voice": "en",
+"text": "You're right."
+},
+"audio/es-a/b2cad43b0d81.mp3": {
+"voice": "es-a",
+"text": "en mi opinión"
+},
+"audio/en/15cd44390530.mp3": {
+"voice": "en",
+"text": "in my opinion"
+},
+"audio/es-a/e27a8e37c1b3.mp3": {
+"voice": "es-a",
+"text": "Es una ciudad interesante."
+},
+"audio/en/b26348f4dfcf.mp3": {
+"voice": "en",
+"text": "It's an interesting city."
+},
+"audio/es-a/43dffc035a14.mp3": {
+"voice": "es-a",
+"text": "La gente es muy amable."
+},
+"audio/en/536b95f66db8.mp3": {
+"voice": "en",
+"text": "The people are very kind."
+},
+"audio/es-a/76fff206be0c.mp3": {
+"voice": "es-a",
+"text": "El taxi es más caro que el autobús."
+},
+"audio/en/08e32257652e.mp3": {
+"voice": "en",
+"text": "The taxi is more expensive than the bus."
+},
+"audio/es-a/f1baa540d3f0.mp3": {
+"voice": "es-a",
+"text": "tal vez"
+},
+"audio/en/d934ea95f547.mp3": {
+"voice": "en",
+"text": "maybe"
+},
+"audio/es-a/9deafa45ddae.mp3": {
+"voice": "es-a",
+"text": "Creo que el español es más fácil que el inglés."
+},
+"audio/en/df79843c1c3f.mp3": {
+"voice": "en",
+"text": "I think Spanish is easier than English."
+},
+"audio/es-a/5dce941abe12.mp3": {
+"voice": "es-a",
+"text": "No estoy de acuerdo, porque el autobús es más barato."
+},
+"audio/en/92153b235401.mp3": {
+"voice": "en",
+"text": "I don't agree, because the bus is cheaper."
+},
+"audio/es-a/93788b774e8a.mp3": {
+"voice": "es-a",
+"text": "¿Por qué no quieres venir a la fiesta?"
+},
+"audio/en/dca888cef165.mp3": {
+"voice": "en",
+"text": "Ask me why I don't want to come to the party."
+},
+"audio/es-a/0af406d6bcd9.mp3": {
+"voice": "es-a",
+"text": "Depende del clima. Tal vez voy mañana."
+},
+"audio/en/7126d96bae90.mp3": {
+"voice": "en",
+"text": "It depends on the weather. Maybe I'll go tomorrow."
+},
+"audio/es-a/b8ae044f0f5d.mp3": {
+"voice": "es-a",
+"text": "Creo que tienes razón, es demasiado caro."
+},
+"audio/en/7f6a705b47b8.mp3": {
+"voice": "en",
+"text": "I think you're right, it's too expensive."
+},
+"audio/es-a/8f39c9fd9114.mp3": {
+"voice": "es-a",
+"text": "En mi opinión, es mejor vivir cerca del trabajo."
+},
+"audio/en/d59af486a099.mp3": {
+"voice": "en",
+"text": "In my opinion, it's better to live near work."
+},
+"audio/es-a/b40e3419efa5.mp3": {
+"voice": "es-a",
+"text": "Me gusta esta ciudad porque la gente es amable."
+},
+"audio/en/fffe7e911c96.mp3": {
+"voice": "en",
+"text": "I like this city because the people are kind."
+},
+"audio/es-a/3ee2ae25c541.mp3": {
+"voice": "es-a",
+"text": "Creo que no voy a ir, porque estoy muy cansado."
+},
+"audio/en/a6b3b900402f.mp3": {
+"voice": "en",
+"text": "Tell me you don't think you're going to go, because you're very tired."
+},
+"audio/es-a/2d9c678ed6ce.mp3": {
+"voice": "es-a",
+"text": "¿Adónde fuiste el año pasado?"
+},
+"audio/es-b/4a1d01d3443c.mp3": {
+"voice": "es-b",
+"text": "Viajé a Oaxaca con mi hermano. Fue un viaje muy bonito."
+},
+"audio/es-a/6fcbbc2eef69.mp3": {
+"voice": "es-a",
+"text": "¿Y qué hiciste allí?"
+},
+"audio/es-b/1b199e80da55.mp3": {
+"voice": "es-b",
+"text": "Cuando llegué, estaba cansado, pero la ciudad era muy bonita."
+},
+"audio/es-a/f5fe712008e5.mp3": {
+"voice": "es-a",
+"text": "¿Y después?"
+},
+"audio/es-b/a9209ff72f66.mp3": {
+"voice": "es-b",
+"text": "Entonces conocí a una familia muy amable y me quedé cinco días."
+},
+"audio/es-a/864727f05bdd.mp3": {
+"voice": "es-a",
+"text": "el año pasado"
+},
+"audio/en/879553ddae8b.mp3": {
+"voice": "en",
+"text": "last year"
+},
+"audio/es-a/7c581e940d85.mp3": {
+"voice": "es-a",
+"text": "Viajé a la playa."
+},
+"audio/en/ef173d5870d8.mp3": {
+"voice": "en",
+"text": "I traveled to the beach."
+},
+"audio/es-a/13532bc1df96.mp3": {
+"voice": "es-a",
+"text": "Fue un viaje muy bonito."
+},
+"audio/en/548867a8449f.mp3": {
+"voice": "en",
+"text": "It was a very nice trip."
+},
+"audio/es-a/2d7103c070cc.mp3": {
+"voice": "es-a",
+"text": "Llegué en la noche."
+},
+"audio/en/80228fc9bf30.mp3": {
+"voice": "en",
+"text": "I arrived at night."
+},
+"audio/es-a/6b3a588701bd.mp3": {
+"voice": "es-a",
+"text": "El hotel era pequeño."
+},
+"audio/en/feb511925642.mp3": {
+"voice": "en",
+"text": "The hotel was small."
+},
+"audio/es-a/a854bf411c34.mp3": {
+"voice": "es-a",
+"text": "Había mucha gente."
+},
+"audio/en/0752c310ab59.mp3": {
+"voice": "en",
+"text": "There were a lot of people."
+},
+"audio/es-a/b8a53e46f7eb.mp3": {
+"voice": "es-a",
+"text": "Estaba muy cansado."
+},
+"audio/en/a97032abb50b.mp3": {
+"voice": "en",
+"text": "I was very tired."
+},
+"audio/es-a/996cc234d35f.mp3": {
+"voice": "es-a",
+"text": "cuando llegué"
+},
+"audio/en/dd454d509c13.mp3": {
+"voice": "en",
+"text": "when I arrived"
+},
+"audio/es-a/4dc78b9aa129.mp3": {
+"voice": "es-a",
+"text": "entonces"
+},
+"audio/en/fa10bf44472c.mp3": {
+"voice": "en",
+"text": "so, then"
+},
+"audio/es-a/f25fc842e253.mp3": {
+"voice": "es-a",
+"text": "de repente"
+},
+"audio/en/fc6bd7be1916.mp3": {
+"voice": "en",
+"text": "suddenly"
+},
+"audio/es-a/aa220e7d87ad.mp3": {
+"voice": "es-a",
+"text": "Conocí a una familia mexicana."
+},
+"audio/en/3698fb0764ad.mp3": {
+"voice": "en",
+"text": "I met a Mexican family."
+},
+"audio/es-a/707b8bfce478.mp3": {
+"voice": "es-a",
+"text": "Me quedé tres días."
+},
+"audio/en/99f5ee64b908.mp3": {
+"voice": "en",
+"text": "I stayed three days."
+},
+"audio/es-a/1955fae62230.mp3": {
+"voice": "es-a",
+"text": "El año pasado fui a Colombia y me gustó mucho."
+},
+"audio/en/b9b5b25e00e6.mp3": {
+"voice": "en",
+"text": "Last year I went to Colombia and I liked it a lot."
+},
+"audio/es-a/12cea999eb6d.mp3": {
+"voice": "es-a",
+"text": "Cuando llegué a la estación, había mucha gente."
+},
+"audio/en/763ab96e5d84.mp3": {
+"voice": "en",
+"text": "When I arrived at the station, there were a lot of people."
+},
+"audio/es-a/b5476333d0de.mp3": {
+"voice": "es-a",
+"text": "Estaba lloviendo, entonces tomé un taxi."
+},
+"audio/en/80734684ce65.mp3": {
+"voice": "en",
+"text": "It was raining, so I took a taxi."
+},
+"audio/es-a/d8f6ff82bc81.mp3": {
+"voice": "es-a",
+"text": "De repente vi a mi hermana en el mercado."
+},
+"audio/en/7621c4448656.mp3": {
+"voice": "en",
+"text": "Suddenly I saw my sister at the market."
+},
+"audio/es-a/f99eb490d524.mp3": {
+"voice": "es-a",
+"text": "El restaurante era pequeño, pero la comida era muy rica."
+},
+"audio/en/11e68bcaaec2.mp3": {
+"voice": "en",
+"text": "The restaurant was small, but the food was delicious."
+},
+"audio/es-a/975828056f65.mp3": {
+"voice": "es-a",
+"text": "Me quedé en casa porque estaba enfermo."
+},
+"audio/en/688fa883f1a0.mp3": {
+"voice": "en",
+"text": "Tell me you stayed home because you were sick."
+},
+"audio/es-a/25eff0f6f554.mp3": {
+"voice": "es-a",
+"text": "Conocí a mi esposa en un viaje a España."
+},
+"audio/en/ec5984d7e4aa.mp3": {
+"voice": "en",
+"text": "I met my wife on a trip to Spain."
+},
+"audio/es-a/b5200ec6a845.mp3": {
+"voice": "es-a",
+"text": "Después del viaje estaba cansado, pero muy contento."
+},
+"audio/en/a1d35584f35f.mp3": {
+"voice": "en",
+"text": "Tell me that after the trip you were tired, but very happy."
+},
+"audio/es-a/1ae9c8a15c3c.mp3": {
+"voice": "es-a",
+"text": "Disculpe, señora, ¿me puede ayudar? Estoy perdido."
+},
+"audio/es-b/bd4bbe1c0463.mp3": {
+"voice": "es-b",
+"text": "Claro, no se preocupe. ¿Qué pasó?"
+},
+"audio/es-a/ff07fb45e83e.mp3": {
+"voice": "es-a",
+"text": "Perdí mi celular en el autobús y no encuentro mi hotel."
+},
+"audio/es-b/b103e47159c3.mp3": {
+"voice": "es-b",
+"text": "¿Cómo se llama el hotel? ¿Está en el centro?"
+},
+"audio/es-a/0de0a62661d7.mp3": {
+"voice": "es-a",
+"text": "Se llama Hotel Plaza. Creo que está cerca de la estación."
+},
+"audio/es-b/b375a87354bc.mp3": {
+"voice": "es-b",
+"text": "No está lejos. Siga derecho tres cuadras, a la derecha."
+},
+"audio/es-a/be021aa5600f.mp3": {
+"voice": "es-a",
+"text": "Necesito ayuda."
+},
+"audio/en/d9e678607ee2.mp3": {
+"voice": "en",
+"text": "I need help."
+},
+"audio/es-a/d567904569ea.mp3": {
+"voice": "es-a",
+"text": "¿Me puede ayudar?"
+},
+"audio/en/b33ca261359e.mp3": {
+"voice": "en",
+"text": "Can you help me?"
+},
+"audio/es-a/0347aa095d32.mp3": {
+"voice": "es-a",
+"text": "Estoy perdido."
+},
+"audio/en/a13807226901.mp3": {
+"voice": "en",
+"text": "I'm lost."
+},
+"audio/es-a/bc97c9756f47.mp3": {
+"voice": "es-a",
+"text": "¿Qué pasó?"
+},
+"audio/en/0e745b82f610.mp3": {
+"voice": "en",
+"text": "What happened?"
+},
+"audio/es-a/cf4a51a4bb4e.mp3": {
+"voice": "es-a",
+"text": "Perdí mi pasaporte."
+},
+"audio/en/f83adc8d2656.mp3": {
+"voice": "en",
+"text": "I lost my passport."
+},
+"audio/es-a/dba02f6afb4b.mp3": {
+"voice": "es-a",
+"text": "No encuentro mi celular."
+},
+"audio/en/0e9e829712a0.mp3": {
+"voice": "en",
+"text": "I can't find my cell phone."
+},
+"audio/es-a/172c7e38c97f.mp3": {
+"voice": "es-a",
+"text": "la cartera"
+},
+"audio/en/68bf231fa367.mp3": {
+"voice": "en",
+"text": "the wallet"
+},
+"audio/es-a/f99181a12691.mp3": {
+"voice": "es-a",
+"text": "No funciona."
+},
+"audio/en/d069fd6cc56e.mp3": {
+"voice": "en",
+"text": "It doesn't work."
+},
+"audio/es-a/68c02210bc71.mp3": {
+"voice": "es-a",
+"text": "la policía"
+},
+"audio/en/461696ba2613.mp3": {
+"voice": "en",
+"text": "the police"
+},
+"audio/es-a/7651410c04ba.mp3": {
+"voice": "es-a",
+"text": "No se preocupe."
+},
+"audio/en/6cf8da114dc9.mp3": {
+"voice": "en",
+"text": "Don't worry."
+},
+"audio/es-a/8218237ac0b0.mp3": {
+"voice": "es-a",
+"text": "Es una emergencia."
+},
+"audio/en/678e566da0d9.mp3": {
+"voice": "en",
+"text": "It's an emergency."
+},
+"audio/es-a/45549003cbda.mp3": {
+"voice": "es-a",
+"text": "Gracias por todo."
+},
+"audio/en/7a7d72f316b7.mp3": {
+"voice": "en",
+"text": "Thank you for everything."
+},
+"audio/es-a/4ff10b6add80.mp3": {
+"voice": "es-a",
+"text": "Disculpe, perdí mi cartera. ¿Dónde está la policía?"
+},
+"audio/en/d88ca7b471f5.mp3": {
+"voice": "en",
+"text": "Excuse me, I lost my wallet. Where are the police?"
+},
+"audio/es-a/188e2ee530fb.mp3": {
+"voice": "es-a",
+"text": "Mi tarjeta no funciona y no tengo efectivo."
+},
+"audio/en/f6bddf1872da.mp3": {
+"voice": "en",
+"text": "My card doesn't work and I don't have cash."
+},
+"audio/es-a/30c27003d967.mp3": {
+"voice": "es-a",
+"text": "Necesito ayuda, mi esposa está enferma y es una emergencia."
+},
+"audio/en/fda9214e8ac2.mp3": {
+"voice": "en",
+"text": "I need help, my wife is sick and it's an emergency."
+},
+"audio/es-a/a9a62f90326f.mp3": {
+"voice": "es-a",
+"text": "Estoy perdida. ¿Me puede ayudar, por favor?"
+},
+"audio/en/77d569786407.mp3": {
+"voice": "en",
+"text": "You're a woman and you're lost. Say so, and ask for help politely."
+},
+"audio/es-a/c4dca403e8ef.mp3": {
+"voice": "es-a",
+"text": "Creo que perdí mi pasaporte cuando fui al mercado."
+},
+"audio/en/74daaef16f8e.mp3": {
+"voice": "en",
+"text": "I think I lost my passport when I went to the market."
+},
+"audio/es-a/a2dd9bdaee84.mp3": {
+"voice": "es-a",
+"text": "No se preocupe, voy a hablar con la policía."
+},
+"audio/en/aa0c4bc8b4ea.mp3": {
+"voice": "en",
+"text": "Don't worry, I'm going to talk to the police."
+},
+"audio/es-a/158856e47e72.mp3": {
+"voice": "es-a",
+"text": "No encuentro mi boleto y el autobús sale ahora."
+},
+"audio/en/0040087cd00b.mp3": {
+"voice": "en",
+"text": "Tell me you can't find your ticket and the bus leaves now."
+},
+"audio/es-a/daa622945733.mp3": {
+"voice": "es-a",
+"text": "Gracias por todo. Fue un viaje muy bonito y aprendí mucho."
+},
+"audio/en/627699b199a7.mp3": {
+"voice": "en",
+"text": "Thank you for everything. It was a very nice trip and I learned a lot."
+},
+"audio/yo-a/e1765d0e613e.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàárọ̀."
+},
+"audio/yo-a/652b04bad9c6.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàárọ̀. Báwo ni?"
+},
+"audio/yo-a/8eb661bfa30a.mp3": {
+"voice": "yo-a",
+"text": "Dáadáa ni. Ẹ ṣé."
+},
+"audio/yo-a/ce3508061eed.mp3": {
+"voice": "yo-a",
+"text": "Ó dàbọ̀."
+},
+"audio/en/e46ae01a8159.mp3": {
+"voice": "en",
+"text": "Good morning."
+},
+"audio/yo-a/a4f525ec329f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàsán."
+},
+"audio/en/111e34fe2c45.mp3": {
+"voice": "en",
+"text": "Good afternoon."
+},
+"audio/yo-a/384a87638d10.mp3": {
+"voice": "yo-a",
+"text": "Ẹ kúùrọ̀lẹ́."
+},
+"audio/en/b5610afffe82.mp3": {
+"voice": "en",
+"text": "Good evening."
+},
+"audio/yo-a/19586b4ef888.mp3": {
+"voice": "yo-a",
+"text": "Báwo ni?"
+},
+"audio/yo-a/8cd569520132.mp3": {
+"voice": "yo-a",
+"text": "Dáadáa ni."
+},
+"audio/en/97ada7ac58d4.mp3": {
+"voice": "en",
+"text": "I'm fine. Literally: it is well."
+},
+"audio/yo-a/f6e57b0a7770.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé."
+},
+"audio/en/341a945cb65c.mp3": {
+"voice": "en",
+"text": "Thank you."
+},
+"audio/en/8dc66da315ff.mp3": {
+"voice": "en",
+"text": "Goodbye."
+},
+"audio/yo-a/e7d4afda7c36.mp3": {
+"voice": "yo-a",
+"text": "Ó dàárọ̀."
+},
+"audio/en/8eef9d71d7d2.mp3": {
+"voice": "en",
+"text": "Good night."
+},
+"audio/yo-a/3649bb482b63.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàbọ̀."
+},
+"audio/en/93f343eda89d.mp3": {
+"voice": "en",
+"text": "Welcome."
+},
+"audio/yo-a/919ed9cce49a.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ǹlẹ́."
+},
+"audio/en/eb35b44771ff.mp3": {
+"voice": "en",
+"text": "Hello."
+},
+"audio/yo-a/e7a3bf5cefee.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàsán. Báwo ni?"
+},
+"audio/en/cdee7786e9a6.mp3": {
+"voice": "en",
+"text": "Good afternoon. How are you?"
+},
+"audio/en/ac95b659874b.mp3": {
+"voice": "en",
+"text": "I'm fine. Thank you."
+},
+"audio/yo-a/522ddaf5e4d8.mp3": {
+"voice": "yo-a",
+"text": "Ẹ kúùrọ̀lẹ́. Ẹ káàbọ̀."
+},
+"audio/en/9811c387e84b.mp3": {
+"voice": "en",
+"text": "Good evening. Welcome."
+},
+"audio/yo-a/29eef1064987.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé. Ó dàbọ̀."
+},
+"audio/en/a319c0fc7e44.mp3": {
+"voice": "en",
+"text": "Thank you. Goodbye."
+},
+"audio/yo-a/c248f19725bb.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ǹlẹ́. Báwo ni?"
+},
+"audio/en/6d66a76fd107.mp3": {
+"voice": "en",
+"text": "Hello. How are you?"
+},
+"audio/yo-a/6f63b524307f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé. Ó dàárọ̀."
+},
+"audio/en/31eab18df4cb.mp3": {
+"voice": "en",
+"text": "Thank you. Good night."
+},
+"audio/yo-a/2642aa82964c.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ǹlẹ́. Kí ni orúkọ yín?"
+},
+"audio/yo-a/d6a543c76eb0.mp3": {
+"voice": "yo-a",
+"text": "Orúkọ mi ni Adé. Ẹ̀yin ńkọ́?"
+},
+"audio/yo-a/03b1b78db435.mp3": {
+"voice": "yo-a",
+"text": "Orúkọ mi ni Tolú. Ibo ni ẹ ti wá?"
+},
+"audio/yo-a/97b9d5c796bf.mp3": {
+"voice": "yo-a",
+"text": "Mo wá láti Amẹ́ríkà, ṣùgbọ́n mo ń gbé ní Èkó."
+},
+"audio/yo-a/970c2d8781e5.mp3": {
+"voice": "yo-a",
+"text": "orúkọ"
+},
+"audio/en/1302bf6391ba.mp3": {
+"voice": "en",
+"text": "name"
+},
+"audio/yo-a/730a8cf07f85.mp3": {
+"voice": "yo-a",
+"text": "orúkọ mi"
+},
+"audio/en/69d50a2bc2ad.mp3": {
+"voice": "en",
+"text": "my name"
+},
+"audio/yo-a/b247bd8242e5.mp3": {
+"voice": "yo-a",
+"text": "Orúkọ mi ni Adé."
+},
+"audio/en/904e34e38c66.mp3": {
+"voice": "en",
+"text": "My name is Adé."
+},
+"audio/yo-a/e0f548ec22cb.mp3": {
+"voice": "yo-a",
+"text": "Kí ni orúkọ yín?"
+},
+"audio/en/8642296fd2bb.mp3": {
+"voice": "en",
+"text": "What is your name?"
+},
+"audio/yo-a/aadb17c6ccf3.mp3": {
+"voice": "yo-a",
+"text": "Ẹ̀yin ńkọ́?"
+},
+"audio/en/f15f41632c47.mp3": {
+"voice": "en",
+"text": "And you? - respectful."
+},
+"audio/yo-a/aee24a3a63aa.mp3": {
+"voice": "yo-a",
+"text": "Ibo ni ẹ ti wá?"
+},
+"audio/yo-a/8c9dc4ca26c9.mp3": {
+"voice": "yo-a",
+"text": "Mo wá láti Amẹ́ríkà."
+},
+"audio/en/317740dbe0f3.mp3": {
+"voice": "en",
+"text": "I come from America."
+},
+"audio/yo-a/1297bce01583.mp3": {
+"voice": "yo-a",
+"text": "Mo ń gbé ní Èkó."
+},
+"audio/en/72037014efc9.mp3": {
+"voice": "en",
+"text": "I live in Lagos."
+},
+"audio/yo-a/1633a9e55727.mp3": {
+"voice": "yo-a",
+"text": "ṣùgbọ́n"
+},
+"audio/yo-a/a0fa07e3c096.mp3": {
+"voice": "yo-a",
+"text": "Inú mi dùn láti pàdé yín."
+},
+"audio/en/9d9d09166831.mp3": {
+"voice": "en",
+"text": "I'm happy to meet you."
+},
+"audio/yo-a/ed3a1c363dd2.mp3": {
+"voice": "yo-a",
+"text": "Orúkọ mi ni Tolú."
+},
+"audio/en/4405b9bbc6f4.mp3": {
+"voice": "en",
+"text": "My name is Tolú."
+},
+"audio/yo-a/06fb7fc72ee3.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàárọ̀. Kí ni orúkọ yín?"
+},
+"audio/en/9b62b94888b0.mp3": {
+"voice": "en",
+"text": "Good morning. What is your name?"
+},
+"audio/yo-a/0cdae1f52454.mp3": {
+"voice": "yo-a",
+"text": "Mo wá láti Èkó."
+},
+"audio/en/c49712542737.mp3": {
+"voice": "en",
+"text": "I come from Lagos."
+},
+"audio/yo-a/cc6f3537beb2.mp3": {
+"voice": "yo-a",
+"text": "Mo ń gbé ní Amẹ́ríkà."
+},
+"audio/en/0c8dd63d135e.mp3": {
+"voice": "en",
+"text": "I live in America."
+},
+"audio/en/63461a30f7da.mp3": {
+"voice": "en",
+"text": "I come from America, but I live in Lagos."
+},
+"audio/yo-a/628300eec3f3.mp3": {
+"voice": "yo-a",
+"text": "Dáadáa ni. Ẹ̀yin ńkọ́?"
+},
+"audio/en/d97591f87d6b.mp3": {
+"voice": "en",
+"text": "I'm fine. And you?"
+},
+"audio/yo-a/112539523e3d.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ gbọ́ Yorùbá?"
+},
+"audio/yo-a/276b46895c06.mp3": {
+"voice": "yo-a",
+"text": "Mo gbọ́ Yorùbá díẹ̀. Mo ń kọ́ Yorùbá."
+},
+"audio/yo-a/a5e55e47efaf.mp3": {
+"voice": "yo-a",
+"text": "Ó dára! Ṣé ẹ gbọ́ Gẹ̀ẹ́sì?"
+},
+"audio/yo-a/a7107da7bd82.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, mo gbọ́ Gẹ̀ẹ́sì dáadáa."
+},
+"audio/yo-a/cbd6f3cef8ac.mp3": {
+"voice": "yo-a",
+"text": "Yorùbá"
+},
+"audio/en/c744bd2dd7ae.mp3": {
+"voice": "en",
+"text": "Yoruba"
+},
+"audio/yo-a/8454e74895d9.mp3": {
+"voice": "yo-a",
+"text": "Gẹ̀ẹ́sì"
+},
+"audio/en/267b3a67335e.mp3": {
+"voice": "en",
+"text": "English"
+},
+"audio/yo-a/4ebfe27e1e8f.mp3": {
+"voice": "yo-a",
+"text": "Mo gbọ́ Yorùbá."
+},
+"audio/en/71e3f8130669.mp3": {
+"voice": "en",
+"text": "I understand Yoruba."
+},
+"audio/yo-a/46d982f0af1c.mp3": {
+"voice": "yo-a",
+"text": "díẹ̀"
+},
+"audio/yo-a/b1cf24d43e78.mp3": {
+"voice": "yo-a",
+"text": "Mo gbọ́ Yorùbá díẹ̀."
+},
+"audio/en/ae2bcb4cb1e5.mp3": {
+"voice": "en",
+"text": "I understand a little Yoruba."
+},
+"audio/yo-a/1fc682582ef7.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ gbọ́ Gẹ̀ẹ́sì?"
+},
+"audio/en/add916540f95.mp3": {
+"voice": "en",
+"text": "Do you understand English?"
+},
+"audio/yo-a/295ef1f568aa.mp3": {
+"voice": "yo-a",
+"text": "Mi ò gbọ́."
+},
+"audio/yo-a/384720e8d6ec.mp3": {
+"voice": "yo-a",
+"text": "Mo ń kọ́ Yorùbá."
+},
+"audio/en/d275f00e7699.mp3": {
+"voice": "en",
+"text": "I'm learning Yoruba."
+},
+"audio/yo-a/99d1d3bacc76.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀."
+},
+"audio/en/9e56fcd9f9df.mp3": {
+"voice": "en",
+"text": "Please speak slowly."
+},
+"audio/yo-a/97e775634f7f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ tún un sọ."
+},
+"audio/en/491f6828c6b8.mp3": {
+"voice": "en",
+"text": "Please say it again."
+},
+"audio/yo-a/45eb750fa2fb.mp3": {
+"voice": "yo-a",
+"text": "Ó dára."
+},
+"audio/en/52ee402d4d71.mp3": {
+"voice": "en",
+"text": "It's good. Or: okay."
+},
+"audio/yo-a/9ab5a23cc2ad.mp3": {
+"voice": "yo-a",
+"text": "Mi ò gbọ́ Gẹ̀ẹ́sì."
+},
+"audio/en/31b60870421b.mp3": {
+"voice": "en",
+"text": "I don't understand English."
+},
+"audio/en/35485d091ee2.mp3": {
+"voice": "en",
+"text": "Ask me if I understand Yoruba."
+},
+"audio/yo-a/30e27ab17fd1.mp3": {
+"voice": "yo-a",
+"text": "Mo gbọ́ Gẹ̀ẹ́sì dáadáa."
+},
+"audio/en/ff24f780d310.mp3": {
+"voice": "en",
+"text": "I understand English well."
+},
+"audio/yo-a/ebe71599a2ff.mp3": {
+"voice": "yo-a",
+"text": "Mo ń kọ́ Yorùbá, ṣùgbọ́n mi ò gbọ́ dáadáa."
+},
+"audio/en/2fad6098a261.mp3": {
+"voice": "en",
+"text": "I'm learning Yoruba, but I don't understand well."
+},
+"audio/yo-a/24d3c4489484.mp3": {
+"voice": "yo-a",
+"text": "Mi ò gbọ́. Ẹ jọ̀ọ́, ẹ tún un sọ."
+},
+"audio/en/52a1c7da5b56.mp3": {
+"voice": "en",
+"text": "I don't understand. Please say it again."
+},
+"audio/yo-a/93b2210bb7ab.mp3": {
+"voice": "yo-a",
+"text": "Mo gbọ́ díẹ̀. Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀."
+},
+"audio/en/2c346836ac1b.mp3": {
+"voice": "en",
+"text": "I understand a little. Please speak slowly."
+},
+"audio/yo-a/7d2bda62eed1.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ṣé ẹ gbọ́ Gẹ̀ẹ́sì?"
+},
+"audio/yo-a/0f40d67caa23.mp3": {
+"voice": "yo-a",
+"text": "Rárá, mi ò gbọ́ Gẹ̀ẹ́sì. Ẹ má bínú."
+},
+"audio/yo-a/32c74f87099e.mp3": {
+"voice": "yo-a",
+"text": "Kò burú. Ẹ ṣé gan-an."
+},
+"audio/yo-a/745e169a49f0.mp3": {
+"voice": "yo-a",
+"text": "Kò tọ́pẹ́."
+},
+"audio/yo-a/b083d4881913.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni."
+},
+"audio/en/5580224bcceb.mp3": {
+"voice": "en",
+"text": "Yes."
+},
+"audio/yo-a/9fef0bdd231d.mp3": {
+"voice": "yo-a",
+"text": "Rárá."
+},
+"audio/en/56bcad05d960.mp3": {
+"voice": "en",
+"text": "No."
+},
+"audio/yo-a/a7f0c9238197.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́."
+},
+"audio/en/e29709e37234.mp3": {
+"voice": "en",
+"text": "Please."
+},
+"audio/yo-a/a59673038046.mp3": {
+"voice": "yo-a",
+"text": "Ẹ má bínú."
+},
+"audio/en/c0e76415078a.mp3": {
+"voice": "en",
+"text": "Sorry. Literally: don't be angry."
+},
+"audio/yo-a/a05fa71c6089.mp3": {
+"voice": "yo-a",
+"text": "Ẹ pẹ̀lẹ́."
+},
+"audio/en/57dc1f6e4f4e.mp3": {
+"voice": "en",
+"text": "Sorry, to show sympathy."
+},
+"audio/yo-a/e1c9c400a31c.mp3": {
+"voice": "yo-a",
+"text": "Kò burú."
+},
+"audio/en/6812da872007.mp3": {
+"voice": "en",
+"text": "No problem. Literally: it's not bad."
+},
+"audio/yo-a/eab88ecb425f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé gan-an."
+},
+"audio/en/05a3eb088e42.mp3": {
+"voice": "en",
+"text": "Thank you very much."
+},
+"audio/en/a5eaec6bfe41.mp3": {
+"voice": "en",
+"text": "You're welcome."
+},
+"audio/yo-a/fd57f19192e1.mp3": {
+"voice": "yo-a",
+"text": "Mo mọ̀."
+},
+"audio/en/f4171903621c.mp3": {
+"voice": "en",
+"text": "I know."
+},
+"audio/yo-a/b57219ea06c9.mp3": {
+"voice": "yo-a",
+"text": "Mi ò mọ̀."
+},
+"audio/yo-a/dfd523570a63.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, mo gbọ́ Yorùbá díẹ̀."
+},
+"audio/en/d147680e6246.mp3": {
+"voice": "en",
+"text": "Yes, I understand a little Yoruba."
+},
+"audio/yo-a/a96df238c0c9.mp3": {
+"voice": "yo-a",
+"text": "Rárá, mi ò gbọ́. Ẹ má bínú."
+},
+"audio/en/4a6e15bc6d42.mp3": {
+"voice": "en",
+"text": "No, I don't understand. Sorry."
+},
+"audio/yo-a/b2d13cbb1f22.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, kí ni orúkọ yín?"
+},
+"audio/en/d48e7239588a.mp3": {
+"voice": "en",
+"text": "Please, what is your name?"
+},
+"audio/yo-a/6492b42da963.mp3": {
+"voice": "yo-a",
+"text": "Mi ò mọ̀. Ẹ má bínú."
+},
+"audio/en/3f4d0d47264c.mp3": {
+"voice": "en",
+"text": "I don't know. Sorry."
+},
+"audio/yo-a/f5f585476c8d.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé gan-an. Ó dàbọ̀."
+},
+"audio/en/6378506bd16c.mp3": {
+"voice": "en",
+"text": "Thank you very much. Goodbye."
+},
+"audio/yo-a/dab69735d2b6.mp3": {
+"voice": "yo-a",
+"text": "Kò burú. Mo mọ̀."
+},
+"audio/en/6ff73d52e181.mp3": {
+"voice": "en",
+"text": "No problem. I know."
+},
+"audio/yo-a/634e96c53865.mp3": {
+"voice": "yo-a",
+"text": "Ọmọ ọdún mélòó ni yín?"
+},
+"audio/yo-a/ede8efe506ac.mp3": {
+"voice": "yo-a",
+"text": "Ọmọ ọdún mẹ́wàá ni mí. Ẹ̀yin ńkọ́?"
+},
+"audio/yo-a/39ad73c1afb3.mp3": {
+"voice": "yo-a",
+"text": "Mi ò mọ̀!"
+},
+"audio/yo-a/aaf04f648fff.mp3": {
+"voice": "yo-a",
+"text": "Ó dára. Kò burú."
+},
+"audio/yo-a/d86ce320faef.mp3": {
+"voice": "yo-a",
+"text": "ọ̀kan"
+},
+"audio/en/2c61a3ba8801.mp3": {
+"voice": "en",
+"text": "one"
+},
+"audio/yo-a/153f0e26845c.mp3": {
+"voice": "yo-a",
+"text": "èjì"
+},
+"audio/en/fae2c765c35e.mp3": {
+"voice": "en",
+"text": "two"
+},
+"audio/yo-a/96083c741b0e.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀ta"
+},
+"audio/en/af56e89de90d.mp3": {
+"voice": "en",
+"text": "three"
+},
+"audio/yo-a/b2fac0a093fd.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀rin"
+},
+"audio/en/c32cac2b7623.mp3": {
+"voice": "en",
+"text": "four"
+},
+"audio/yo-a/44cd89440f57.mp3": {
+"voice": "yo-a",
+"text": "àrún"
+},
+"audio/en/b4608cf38b73.mp3": {
+"voice": "en",
+"text": "five"
+},
+"audio/yo-a/ae312b0bdb60.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀fà, èje"
+},
+"audio/en/7554e69077f6.mp3": {
+"voice": "en",
+"text": "six, seven"
+},
+"audio/yo-a/8c1c7cd471f0.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀jọ, ẹ̀sán"
+},
+"audio/en/1385c39757b8.mp3": {
+"voice": "en",
+"text": "eight, nine"
+},
+"audio/yo-a/4e52363e2589.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀wá"
+},
+"audio/en/543d67143ee7.mp3": {
+"voice": "en",
+"text": "ten"
+},
+"audio/yo-a/0ae34d8cd07f.mp3": {
+"voice": "yo-a",
+"text": "ọdún"
+},
+"audio/en/a609b0d72ddf.mp3": {
+"voice": "en",
+"text": "year"
+},
+"audio/yo-a/5eed6d37b282.mp3": {
+"voice": "yo-a",
+"text": "Ọmọ ọdún mẹ́wàá ni mí."
+},
+"audio/en/656dbb384940.mp3": {
+"voice": "en",
+"text": "I am ten years old."
+},
+"audio/yo-a/3ad171e32dfe.mp3": {
+"voice": "yo-a",
+"text": "ọ̀kan, èjì, ẹ̀ta"
+},
+"audio/yo-a/0b6f6520d12a.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀rin, àrún, ẹ̀fà"
+},
+"audio/yo-a/b0f3bb5185d6.mp3": {
+"voice": "yo-a",
+"text": "èje, ẹ̀jọ, ẹ̀sán, ẹ̀wá"
+},
+"audio/en/0625826590fb.mp3": {
+"voice": "en",
+"text": "seven, eight, nine, ten"
+},
+"audio/yo-a/6bc6a77c92d5.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ọmọ ọdún mélòó ni yín?"
+},
+"audio/en/dbbc3b50a5fe.mp3": {
+"voice": "en",
+"text": "Please, how old are you?"
+},
+"audio/yo-a/37aac1b2d211.mp3": {
+"voice": "yo-a",
+"text": "Ọdún mẹ́wàá."
+},
+"audio/en/62a66180aa6f.mp3": {
+"voice": "en",
+"text": "Ten years."
+},
+"audio/yo-a/2919a44e2c7d.mp3": {
+"voice": "yo-a",
+"text": "Mo ń gbé ní Èkó. Ọdún mẹ́wàá ni."
+},
+"audio/en/56ce7993ac5f.mp3": {
+"voice": "en",
+"text": "I live in Lagos. It's been ten years."
+},
+"audio/yo-a/e32ec031b9a3.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ibo ni ọjà wà?"
+},
+"audio/yo-a/10450da73cbc.mp3": {
+"voice": "yo-a",
+"text": "Ọjà wà níbẹ̀. Kò jìnnà."
+},
+"audio/yo-a/bae26c1f1ab2.mp3": {
+"voice": "yo-a",
+"text": "Ilé ìwòsàn ńkọ́?"
+},
+"audio/yo-a/9bd94fa12ee3.mp3": {
+"voice": "yo-a",
+"text": "Ó jìnnà díẹ̀. Ó wà nítòsí ilé ìwé."
+},
+"audio/yo-a/bee756e37715.mp3": {
+"voice": "yo-a",
+"text": "ọjà"
+},
+"audio/en/493b1b3bf32c.mp3": {
+"voice": "en",
+"text": "market"
+},
+"audio/yo-a/152061af1ce5.mp3": {
+"voice": "yo-a",
+"text": "Ibo ni ọjà wà?"
+},
+"audio/en/4e2bff9f8ea3.mp3": {
+"voice": "en",
+"text": "Where is the market?"
+},
+"audio/yo-a/9f031cc8ad92.mp3": {
+"voice": "yo-a",
+"text": "ilé"
+},
+"audio/en/aa2a025d3f18.mp3": {
+"voice": "en",
+"text": "house, or home"
+},
+"audio/yo-a/a0ba52fe6833.mp3": {
+"voice": "yo-a",
+"text": "ilé ìwé"
+},
+"audio/en/8d5c9142984a.mp3": {
+"voice": "en",
+"text": "school"
+},
+"audio/yo-a/df1cb9dfd2a4.mp3": {
+"voice": "yo-a",
+"text": "ilé ìwòsàn"
+},
+"audio/en/15ae2e29a233.mp3": {
+"voice": "en",
+"text": "hospital"
+},
+"audio/yo-a/0269a7b58aaf.mp3": {
+"voice": "yo-a",
+"text": "ilé oúnjẹ"
+},
+"audio/en/22f18de033de.mp3": {
+"voice": "en",
+"text": "restaurant"
+},
+"audio/yo-a/12cfbbc797e8.mp3": {
+"voice": "yo-a",
+"text": "ilé ìgbọ̀nsẹ̀"
+},
+"audio/en/ef8d36b4e618.mp3": {
+"voice": "en",
+"text": "toilet"
+},
+"audio/yo-a/534961eb439a.mp3": {
+"voice": "yo-a",
+"text": "níbí"
+},
+"audio/yo-a/d5fa31acf196.mp3": {
+"voice": "yo-a",
+"text": "níbẹ̀"
+},
+"audio/yo-a/2173685b4e23.mp3": {
+"voice": "yo-a",
+"text": "Ó jìnnà."
+},
+"audio/en/f989976ebd62.mp3": {
+"voice": "en",
+"text": "It's far."
+},
+"audio/yo-a/249c2798011a.mp3": {
+"voice": "yo-a",
+"text": "Kò jìnnà."
+},
+"audio/en/abc7e0e415bb.mp3": {
+"voice": "en",
+"text": "It's not far."
+},
+"audio/yo-a/9dc60b06b5ba.mp3": {
+"voice": "yo-a",
+"text": "nítòsí"
+},
+"audio/yo-a/a515baa1e333.mp3": {
+"voice": "yo-a",
+"text": "Ibo ni ilé ìwòsàn wà?"
+},
+"audio/en/59d94f7cde49.mp3": {
+"voice": "en",
+"text": "Where is the hospital?"
+},
+"audio/yo-a/c9a7188ff26d.mp3": {
+"voice": "yo-a",
+"text": "Ilé oúnjẹ wà níbí."
+},
+"audio/en/401bf1d4a2e9.mp3": {
+"voice": "en",
+"text": "The restaurant is here."
+},
+"audio/yo-a/881c723a6dfc.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ibo ni ilé ìgbọ̀nsẹ̀ wà?"
+},
+"audio/en/3f60e6b3f0ba.mp3": {
+"voice": "en",
+"text": "Ask me politely where the toilet is."
+},
+"audio/yo-a/d32957c09632.mp3": {
+"voice": "yo-a",
+"text": "Ọjà wà nítòsí ilé ìwé."
+},
+"audio/en/70c380c3595f.mp3": {
+"voice": "en",
+"text": "The market is near the school."
+},
+"audio/yo-a/4117288718a4.mp3": {
+"voice": "yo-a",
+"text": "Ilé mi kò jìnnà."
+},
+"audio/en/c2a90739bb18.mp3": {
+"voice": "en",
+"text": "My house is not far."
+},
+"audio/yo-a/c907a6dd6a7b.mp3": {
+"voice": "yo-a",
+"text": "Ó wà níbẹ̀, ṣùgbọ́n ó jìnnà díẹ̀."
+},
+"audio/en/c0df813e4ef7.mp3": {
+"voice": "en",
+"text": "It's there, but it's a bit far."
+},
+"audio/yo-a/596bc1cf2f55.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, mo ń wá ilé ìfowópamọ́."
+},
+"audio/yo-a/a8446f63d797.mp3": {
+"voice": "yo-a",
+"text": "Ẹ lọ tààrà, lẹ́yìn náà ẹ yà sí ọ̀tún."
+},
+"audio/yo-a/644ef6f6bc7c.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ó jìnnà?"
+},
+"audio/yo-a/06eb64296049.mp3": {
+"voice": "yo-a",
+"text": "Rárá, ó wà lẹ́gbẹ̀ẹ́ ọjà."
+},
+"audio/yo-a/71d68aaa9f56.mp3": {
+"voice": "yo-a",
+"text": "ilé ìfowópamọ́"
+},
+"audio/en/e58b8e7821a3.mp3": {
+"voice": "en",
+"text": "bank"
+},
+"audio/yo-a/cfe9d464b775.mp3": {
+"voice": "yo-a",
+"text": "Mo ń wá ọjà."
+},
+"audio/en/7c12119626fe.mp3": {
+"voice": "en",
+"text": "I'm looking for the market."
+},
+"audio/yo-a/ab72aa807461.mp3": {
+"voice": "yo-a",
+"text": "ọ̀tún"
+},
+"audio/en/f4d195e53ed4.mp3": {
+"voice": "en",
+"text": "right"
+},
+"audio/yo-a/a6354aa0c38a.mp3": {
+"voice": "yo-a",
+"text": "òsì"
+},
+"audio/en/22b26f479ae9.mp3": {
+"voice": "en",
+"text": "left"
+},
+"audio/yo-a/2dfa0a05e538.mp3": {
+"voice": "yo-a",
+"text": "Ẹ lọ tààrà."
+},
+"audio/yo-a/77a961782c91.mp3": {
+"voice": "yo-a",
+"text": "Ẹ yà sí ọ̀tún."
+},
+"audio/en/e9fe475b4c20.mp3": {
+"voice": "en",
+"text": "Turn right."
+},
+"audio/yo-a/cde24bf81241.mp3": {
+"voice": "yo-a",
+"text": "Ẹ yà sí òsì."
+},
+"audio/yo-a/4a03d32f344f.mp3": {
+"voice": "yo-a",
+"text": "lẹ́yìn náà"
+},
+"audio/en/f28c3cc643f4.mp3": {
+"voice": "en",
+"text": "after that, or then"
+},
+"audio/yo-a/ae7f9f763932.mp3": {
+"voice": "yo-a",
+"text": "lẹ́gbẹ̀ẹ́"
+},
+"audio/en/751ebdeff6e8.mp3": {
+"voice": "en",
+"text": "beside"
+},
+"audio/yo-a/200815a2db83.mp3": {
+"voice": "yo-a",
+"text": "níwájú"
+},
+"audio/en/b511eed49ef3.mp3": {
+"voice": "en",
+"text": "in front of"
+},
+"audio/yo-a/88d6d4072c4e.mp3": {
+"voice": "yo-a",
+"text": "Ẹ dúró níbí."
+},
+"audio/en/3b4cbefa6bc6.mp3": {
+"voice": "en",
+"text": "Stop here."
+},
+"audio/yo-a/2f7e2e158852.mp3": {
+"voice": "yo-a",
+"text": "Mo ń wá ilé ìgbọ̀nsẹ̀."
+},
+"audio/en/55cf0aef7c17.mp3": {
+"voice": "en",
+"text": "I'm looking for the toilet."
+},
+"audio/yo-a/0fba444b875c.mp3": {
+"voice": "yo-a",
+"text": "Ẹ lọ tààrà, lẹ́yìn náà ẹ yà sí òsì."
+},
+"audio/en/f6da290792be.mp3": {
+"voice": "en",
+"text": "Go straight, then turn left."
+},
+"audio/yo-a/60bfcf9b8ed3.mp3": {
+"voice": "yo-a",
+"text": "Ilé oúnjẹ wà lẹ́gbẹ̀ẹ́ ilé ìfowópamọ́."
+},
+"audio/en/2572d43fca8b.mp3": {
+"voice": "en",
+"text": "The restaurant is beside the bank."
+},
+"audio/yo-a/d2904403e083.mp3": {
+"voice": "yo-a",
+"text": "Ó wà níwájú ilé ìwé."
+},
+"audio/en/22835a34422a.mp3": {
+"voice": "en",
+"text": "It's in front of the school."
+},
+"audio/yo-a/6ea8010fc4ee.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ilé ìwòsàn jìnnà?"
+},
+"audio/en/a6910603cec8.mp3": {
+"voice": "en",
+"text": "Ask me if the hospital is far."
+},
+"audio/yo-a/df20268de635.mp3": {
+"voice": "yo-a",
+"text": "Ẹ yà sí ọ̀tún, lẹ́yìn náà ẹ dúró níbí."
+},
+"audio/en/0e14226b4e90.mp3": {
+"voice": "en",
+"text": "Turn right, then stop here."
+},
+"audio/yo-a/70fba4a443a2.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàsán. Mo ń lọ sí Ìbàdàn. Èló ni owó ọkọ̀?"
+},
+"audio/yo-a/d604c6512092.mp3": {
+"voice": "yo-a",
+"text": "Ẹgbẹ̀rún méjì náírà ni."
+},
+"audio/yo-a/677a02c4c076.mp3": {
+"voice": "yo-a",
+"text": "Ó dára. Ẹ jẹ́ ká lọ."
+},
+"audio/yo-a/3ba38eb6dbb1.mp3": {
+"voice": "yo-a",
+"text": "Ẹ wọlé."
+},
+"audio/yo-a/834e573c00a9.mp3": {
+"voice": "yo-a",
+"text": "ọkọ̀"
+},
+"audio/en/6effe7473d17.mp3": {
+"voice": "en",
+"text": "vehicle, or car"
+},
+"audio/yo-a/1271d721fbb4.mp3": {
+"voice": "yo-a",
+"text": "bọ́ọ̀sì"
+},
+"audio/en/f7deead4b726.mp3": {
+"voice": "en",
+"text": "bus"
+},
+"audio/yo-a/2a308a4b839a.mp3": {
+"voice": "yo-a",
+"text": "Mo ń lọ sí Ìbàdàn."
+},
+"audio/en/8e4979f1cc87.mp3": {
+"voice": "en",
+"text": "I'm going to Ibadan."
+},
+"audio/yo-a/5719ed91593d.mp3": {
+"voice": "yo-a",
+"text": "Ibo ni ẹ ń lọ?"
+},
+"audio/yo-a/4659ee10b8fd.mp3": {
+"voice": "yo-a",
+"text": "owó"
+},
+"audio/en/c0241e745c92.mp3": {
+"voice": "en",
+"text": "money"
+},
+"audio/yo-a/7959993dd0f9.mp3": {
+"voice": "yo-a",
+"text": "Èló ni owó ọkọ̀?"
+},
+"audio/en/edde4e273d34.mp3": {
+"voice": "en",
+"text": "How much is the fare?"
+},
+"audio/yo-a/d908418b4286.mp3": {
+"voice": "yo-a",
+"text": "náírà"
+},
+"audio/en/4ac1232e402d.mp3": {
+"voice": "en",
+"text": "naira"
+},
+"audio/yo-a/d80bd8799c5d.mp3": {
+"voice": "yo-a",
+"text": "ẹgbẹ̀rún méjì"
+},
+"audio/en/675c8bcca83e.mp3": {
+"voice": "en",
+"text": "two thousand"
+},
+"audio/yo-a/a9dff17cd25f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jẹ́ ká lọ."
+},
+"audio/en/936d78215df9.mp3": {
+"voice": "en",
+"text": "Let's go."
+},
+"audio/en/82989d994b07.mp3": {
+"voice": "en",
+"text": "Come in, or get in."
+},
+"audio/yo-a/da4aa9e45db3.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ sọ̀kalẹ̀ níbí."
+},
+"audio/en/61a29ff1a7b0.mp3": {
+"voice": "en",
+"text": "I want to get off here."
+},
+"audio/yo-a/7e2b148b7387.mp3": {
+"voice": "yo-a",
+"text": "Mo ń lọ sí ọjà."
+},
+"audio/en/4362a39149f1.mp3": {
+"voice": "en",
+"text": "I'm going to the market."
+},
+"audio/yo-a/6bbad12a06bb.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ibo ni bọ́ọ̀sì wà?"
+},
+"audio/en/8bbf95c06437.mp3": {
+"voice": "en",
+"text": "Please, where is the bus?"
+},
+"audio/yo-a/380e8cfc9ac4.mp3": {
+"voice": "yo-a",
+"text": "Èló ni owó ọkọ̀ sí Èkó?"
+},
+"audio/en/945d0332a27d.mp3": {
+"voice": "en",
+"text": "Ask me how much the fare to Lagos is."
+},
+"audio/yo-a/2087d00fafa0.mp3": {
+"voice": "yo-a",
+"text": "Mi ò lọ sí Ìbàdàn. Mo ń lọ sí Èkó."
+},
+"audio/en/1aeea75c0cae.mp3": {
+"voice": "en",
+"text": "I'm not going to Ibadan. I'm going to Lagos."
+},
+"audio/yo-a/15a21615495b.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ dúró. Mo fẹ́ sọ̀kalẹ̀ níbí."
+},
+"audio/en/9d477665ee7e.mp3": {
+"voice": "en",
+"text": "Please stop. I want to get off here."
+},
+"audio/yo-a/a76457c811bc.mp3": {
+"voice": "yo-a",
+"text": "Ẹgbẹ̀rún méjì náírà? Ó dára, ẹ jẹ́ ká lọ."
+},
+"audio/en/e07b5a21a3c0.mp3": {
+"voice": "en",
+"text": "Two thousand naira? Okay, let's go."
+},
+"audio/yo-a/5d37b3cadcee.mp3": {
+"voice": "yo-a",
+"text": "Aago mélòó ni?"
+},
+"audio/yo-a/34c4de470df8.mp3": {
+"voice": "yo-a",
+"text": "Aago mẹ́ta ọ̀sán ni."
+},
+"audio/yo-a/c22ec9409285.mp3": {
+"voice": "yo-a",
+"text": "Ìgbà wo ni ẹ ń lọ sí Ìbàdàn?"
+},
+"audio/yo-a/a3e517549c0e.mp3": {
+"voice": "yo-a",
+"text": "Mo ń lọ ní ọ̀la, ní àárọ̀."
+},
+"audio/yo-a/1ef4bf2cd665.mp3": {
+"voice": "yo-a",
+"text": "aago"
+},
+"audio/en/6c49b537c37b.mp3": {
+"voice": "en",
+"text": "clock, or o'clock"
+},
+"audio/yo-a/95a88ccf9bf0.mp3": {
+"voice": "yo-a",
+"text": "Aago mẹ́ta ni."
+},
+"audio/yo-a/d6a10299101c.mp3": {
+"voice": "yo-a",
+"text": "òní"
+},
+"audio/yo-a/01bffaf43785.mp3": {
+"voice": "yo-a",
+"text": "ọ̀la"
+},
+"audio/yo-a/6b6840f55781.mp3": {
+"voice": "yo-a",
+"text": "àná"
+},
+"audio/yo-a/8f9d0f8dc98d.mp3": {
+"voice": "yo-a",
+"text": "àárọ̀"
+},
+"audio/en/9bd866038b7f.mp3": {
+"voice": "en",
+"text": "morning"
+},
+"audio/yo-a/d9bde8eb4863.mp3": {
+"voice": "yo-a",
+"text": "ọ̀sán"
+},
+"audio/en/edf63d19e15e.mp3": {
+"voice": "en",
+"text": "afternoon"
+},
+"audio/yo-a/1d5ecd350030.mp3": {
+"voice": "yo-a",
+"text": "alẹ́"
+},
+"audio/en/4a518504a614.mp3": {
+"voice": "en",
+"text": "night"
+},
+"audio/yo-a/4c7bc7318b2d.mp3": {
+"voice": "yo-a",
+"text": "Ìgbà wo?"
+},
+"audio/en/348b7b1a6adb.mp3": {
+"voice": "en",
+"text": "When?"
+},
+"audio/yo-a/956f974463d7.mp3": {
+"voice": "yo-a",
+"text": "nísinsìnyí"
+},
+"audio/yo-a/ba766e0079a6.mp3": {
+"voice": "yo-a",
+"text": "ọ̀sẹ̀"
+},
+"audio/en/fc17a90d2364.mp3": {
+"voice": "en",
+"text": "week"
+},
+"audio/yo-a/54b4dd59a422.mp3": {
+"voice": "yo-a",
+"text": "Aago méjì ọ̀sán ni."
+},
+"audio/en/0fd1c587f1fc.mp3": {
+"voice": "en",
+"text": "It's two in the afternoon."
+},
+"audio/yo-a/89fb24479ca9.mp3": {
+"voice": "yo-a",
+"text": "Mo ń lọ sí Èkó ní ọ̀la."
+},
+"audio/en/c07960168f2a.mp3": {
+"voice": "en",
+"text": "I'm going to Lagos tomorrow."
+},
+"audio/yo-a/4c801f067aca.mp3": {
+"voice": "yo-a",
+"text": "Ìgbà wo ni ẹ ń lọ sí ọjà?"
+},
+"audio/en/df6f16c9dd07.mp3": {
+"voice": "en",
+"text": "Ask me when I'm going to the market."
+},
+"audio/yo-a/96e00f15c648.mp3": {
+"voice": "yo-a",
+"text": "Mo ń lọ nísinsìnyí."
+},
+"audio/en/867e96b69062.mp3": {
+"voice": "en",
+"text": "I'm going now."
+},
+"audio/yo-a/e4aced6e03fe.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàárọ̀. Aago mélòó ni, ẹ jọ̀ọ́?"
+},
+"audio/en/aa2afe18c6b5.mp3": {
+"voice": "en",
+"text": "Good morning. What time is it, please?"
+},
+"audio/yo-a/0fa0df96bdd9.mp3": {
+"voice": "yo-a",
+"text": "Mi ò lọ ní òní. Mo ń lọ ní ọ̀la, ní alẹ́."
+},
+"audio/en/793ddd1b2405.mp3": {
+"voice": "en",
+"text": "I'm not going today. I'm going tomorrow, at night."
+},
+"audio/yo-a/f9546dbcdf9f.mp3": {
+"voice": "yo-a",
+"text": "Èló ni èyí?"
+},
+"audio/yo-a/1117ea49b44b.mp3": {
+"voice": "yo-a",
+"text": "Ẹgbẹ̀rún kan náírà ni."
+},
+"audio/yo-a/3ec4a9cea653.mp3": {
+"voice": "yo-a",
+"text": "Mo ní ọgọ́rùn-ún márùn-ún náírà."
+},
+"audio/yo-a/d62eeacd1660.mp3": {
+"voice": "yo-a",
+"text": "Kò tó. Ẹ má bínú."
+},
+"audio/yo-a/96b2491e8104.mp3": {
+"voice": "yo-a",
+"text": "èyí"
+},
+"audio/en/fad563d0da3c.mp3": {
+"voice": "en",
+"text": "this"
+},
+"audio/yo-a/57bd0d7ca2cd.mp3": {
+"voice": "yo-a",
+"text": "ogún"
+},
+"audio/en/67b2047665d4.mp3": {
+"voice": "en",
+"text": "twenty"
+},
+"audio/yo-a/6198efc288a3.mp3": {
+"voice": "yo-a",
+"text": "ọgbọ̀n"
+},
+"audio/en/55315c765972.mp3": {
+"voice": "en",
+"text": "thirty"
+},
+"audio/yo-a/77f29e1a024a.mp3": {
+"voice": "yo-a",
+"text": "ogójì"
+},
+"audio/en/211ddeb6aeb3.mp3": {
+"voice": "en",
+"text": "forty"
+},
+"audio/yo-a/a7042f281fa8.mp3": {
+"voice": "yo-a",
+"text": "àádọ́ta"
+},
+"audio/en/e1d1bb42660f.mp3": {
+"voice": "en",
+"text": "fifty"
+},
+"audio/yo-a/faa0bed6e0fe.mp3": {
+"voice": "yo-a",
+"text": "ọgọ́rùn-ún"
+},
+"audio/yo-a/92f986415496.mp3": {
+"voice": "yo-a",
+"text": "ọgọ́rùn-ún márùn-ún"
+},
+"audio/en/e81cb3231175.mp3": {
+"voice": "en",
+"text": "five hundred"
+},
+"audio/yo-a/bfe6bdaca2b4.mp3": {
+"voice": "yo-a",
+"text": "ẹgbẹ̀rún kan"
+},
+"audio/en/f096c07c9e5f.mp3": {
+"voice": "en",
+"text": "one thousand"
+},
+"audio/yo-a/c96b290f4d75.mp3": {
+"voice": "yo-a",
+"text": "Mo ní owó."
+},
+"audio/en/0df1b9fd2f35.mp3": {
+"voice": "en",
+"text": "I have money."
+},
+"audio/yo-a/0bfc472ea8bb.mp3": {
+"voice": "yo-a",
+"text": "Kò tó."
+},
+"audio/en/3bbcf1e45220.mp3": {
+"voice": "en",
+"text": "It's not enough."
+},
+"audio/yo-a/3b699136a660.mp3": {
+"voice": "yo-a",
+"text": "Èló ni owó ọkọ̀ sí ọjà?"
+},
+"audio/en/37d0ff638fc9.mp3": {
+"voice": "en",
+"text": "How much is the fare to the market?"
+},
+"audio/yo-a/7de7a651d274.mp3": {
+"voice": "yo-a",
+"text": "Ọgọ́rùn-ún márùn-ún náírà ni."
+},
+"audio/en/58eac0b4e1df.mp3": {
+"voice": "en",
+"text": "It's five hundred naira."
+},
+"audio/yo-a/cb6ae171d726.mp3": {
+"voice": "yo-a",
+"text": "Mi ò ní owó."
+},
+"audio/en/e187c7aae650.mp3": {
+"voice": "en",
+"text": "I don't have money."
+},
+"audio/yo-a/714733b0d433.mp3": {
+"voice": "yo-a",
+"text": "Mo ní ẹgbẹ̀rún méjì náírà."
+},
+"audio/en/efcc21af6aea.mp3": {
+"voice": "en",
+"text": "I have two thousand naira."
+},
+"audio/yo-a/2a99ec5c4c37.mp3": {
+"voice": "yo-a",
+"text": "Ogún, ọgbọ̀n, ogójì, àádọ́ta."
+},
+"audio/en/b981810ed6c4.mp3": {
+"voice": "en",
+"text": "Twenty, thirty, forty, fifty."
+},
+"audio/yo-a/591011d34075.mp3": {
+"voice": "yo-a",
+"text": "Ọgọ́rùn-ún náírà kò tó."
+},
+"audio/en/f04be1e8a842.mp3": {
+"voice": "en",
+"text": "One hundred naira is not enough."
+},
+"audio/yo-a/26cdb6d35ee7.mp3": {
+"voice": "yo-a",
+"text": "Ebi ń pa mí."
+},
+"audio/yo-a/844dd9c51cd3.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ fẹ́ jẹ?"
+},
+"audio/yo-a/931699f56030.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ jẹ ìrẹsì àti ẹja."
+},
+"audio/yo-a/e9a26865ec25.mp3": {
+"voice": "yo-a",
+"text": "Ó dára. Èmi fẹ́ mu omi."
+},
+"audio/yo-a/9e80deba6945.mp3": {
+"voice": "yo-a",
+"text": "oúnjẹ"
+},
+"audio/en/3315b5aa9f56.mp3": {
+"voice": "en",
+"text": "food"
+},
+"audio/yo-a/6607de66264b.mp3": {
+"voice": "yo-a",
+"text": "omi"
+},
+"audio/en/fcb29491f40e.mp3": {
+"voice": "en",
+"text": "water"
+},
+"audio/yo-a/eea7f517120a.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ jẹ."
+},
+"audio/yo-a/2b08bed5a6c7.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ mu omi."
+},
+"audio/yo-a/693858c333d1.mp3": {
+"voice": "yo-a",
+"text": "ìrẹsì"
+},
+"audio/en/0329a01a5b1a.mp3": {
+"voice": "en",
+"text": "rice"
+},
+"audio/yo-a/44d413f6eb08.mp3": {
+"voice": "yo-a",
+"text": "ẹja"
+},
+"audio/en/f3c62702689c.mp3": {
+"voice": "en",
+"text": "fish"
+},
+"audio/yo-a/06d29aae9cc4.mp3": {
+"voice": "yo-a",
+"text": "ẹran"
+},
+"audio/en/b6994ca2c895.mp3": {
+"voice": "en",
+"text": "meat"
+},
+"audio/yo-a/3d46bb796eb8.mp3": {
+"voice": "yo-a",
+"text": "àti"
+},
+"audio/en/2826f647e9d1.mp3": {
+"voice": "en",
+"text": "and"
+},
+"audio/yo-a/d31828497823.mp3": {
+"voice": "yo-a",
+"text": "Òùngbẹ ń gbẹ mí."
+},
+"audio/en/104401ae28f3.mp3": {
+"voice": "en",
+"text": "What do you want to eat?"
+},
+"audio/yo-a/5811e76baa12.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ jẹ ìrẹsì àti ẹran."
+},
+"audio/en/1a0c5d9486b4.mp3": {
+"voice": "en",
+"text": "I want to eat rice and meat."
+},
+"audio/yo-a/2f97287182b0.mp3": {
+"voice": "yo-a",
+"text": "Mi ò fẹ́ jẹ ẹja."
+},
+"audio/en/b62381b01477.mp3": {
+"voice": "en",
+"text": "I don't want to eat fish."
+},
+"audio/yo-a/c9fb0145a6c1.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ fẹ́ mu?"
+},
+"audio/en/b4a45cdd963b.mp3": {
+"voice": "en",
+"text": "Ask me what I want to drink."
+},
+"audio/yo-a/e7ddd5b518e4.mp3": {
+"voice": "yo-a",
+"text": "Ebi ń pa mí. Ibo ni ilé oúnjẹ wà?"
+},
+"audio/en/81c0fac046da.mp3": {
+"voice": "en",
+"text": "I'm hungry. Where is the restaurant?"
+},
+"audio/yo-a/0b7c80c1e295.mp3": {
+"voice": "yo-a",
+"text": "Òùngbẹ ń gbẹ mí. Mo fẹ́ mu omi nísinsìnyí."
+},
+"audio/en/53ed8455a02c.mp3": {
+"voice": "en",
+"text": "I'm thirsty. I want to drink water now."
+},
+"audio/yo-a/243789dc1445.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ jẹ oúnjẹ, ṣùgbọ́n mi ò ní owó."
+},
+"audio/en/7b32325a616e.mp3": {
+"voice": "en",
+"text": "I want to eat food, but I don't have money."
+},
+"audio/yo-a/9835c8609614.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàbọ̀. Kí ni ẹ fẹ́ jẹ?"
+},
+"audio/yo-a/aeb8cd768907.mp3": {
+"voice": "yo-a",
+"text": "Ẹ fún mi ní iyán àti ọbẹ̀ ẹ̀gúsí."
+},
+"audio/yo-a/bc2a4fc70bc6.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ ẹran tàbí ẹja?"
+},
+"audio/yo-a/c5b1125ce768.mp3": {
+"voice": "yo-a",
+"text": "Ẹran, ẹ jọ̀ọ́. Oúnjẹ yìí dùn gan-an!"
+},
+"audio/yo-a/5660839bae2d.mp3": {
+"voice": "yo-a",
+"text": "Ẹ fún mi ní omi."
+},
+"audio/en/75b243771dfb.mp3": {
+"voice": "en",
+"text": "Give me water."
+},
+"audio/yo-a/d76c87715ea7.mp3": {
+"voice": "yo-a",
+"text": "iyán"
+},
+"audio/en/88b544a09156.mp3": {
+"voice": "en",
+"text": "pounded yam"
+},
+"audio/yo-a/0e22dc8d1828.mp3": {
+"voice": "yo-a",
+"text": "ọbẹ̀"
+},
+"audio/en/f823d325aeed.mp3": {
+"voice": "en",
+"text": "soup, or stew"
+},
+"audio/yo-a/0c915f6901db.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀wà"
+},
+"audio/en/1eaf22ae2ab5.mp3": {
+"voice": "en",
+"text": "beans"
+},
+"audio/yo-a/abf4f01e4ba1.mp3": {
+"voice": "yo-a",
+"text": "dòdò"
+},
+"audio/en/a57f3ef6c9d3.mp3": {
+"voice": "en",
+"text": "fried plantain"
+},
+"audio/yo-a/45b28ffbda4f.mp3": {
+"voice": "yo-a",
+"text": "adìẹ"
+},
+"audio/en/b1f6b638336b.mp3": {
+"voice": "en",
+"text": "chicken"
+},
+"audio/yo-a/9596659fe424.mp3": {
+"voice": "yo-a",
+"text": "tàbí"
+},
+"audio/en/1161dccd0ec2.mp3": {
+"voice": "en",
+"text": "or"
+},
+"audio/yo-a/366cfaf1b37e.mp3": {
+"voice": "yo-a",
+"text": "Ó dùn."
+},
+"audio/en/8b5fd382f48b.mp3": {
+"voice": "en",
+"text": "It's delicious. Literally: it is sweet."
+},
+"audio/yo-a/04a64a89b828.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní ìrẹsì?"
+},
+"audio/en/83fa096f331c.mp3": {
+"voice": "en",
+"text": "Do you have rice?"
+},
+"audio/yo-a/5fa2d28ad492.mp3": {
+"voice": "yo-a",
+"text": "Mo ti yó."
+},
+"audio/en/01b6e2adc11a.mp3": {
+"voice": "en",
+"text": "I'm full."
+},
+"audio/yo-a/d18675d1c5b7.mp3": {
+"voice": "yo-a",
+"text": "Èló ni owó mi?"
+},
+"audio/en/38d30f2c61d4.mp3": {
+"voice": "en",
+"text": "How much is my bill?"
+},
+"audio/yo-a/74cf2da0ca76.mp3": {
+"voice": "yo-a",
+"text": "Ẹ fún mi ní ìrẹsì àti dòdò."
+},
+"audio/en/d369effd08f8.mp3": {
+"voice": "en",
+"text": "Give me rice and fried plantain."
+},
+"audio/yo-a/19eccfb68ced.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní adìẹ?"
+},
+"audio/en/69219eb4b10d.mp3": {
+"voice": "en",
+"text": "Ask me if I have chicken."
+},
+"audio/yo-a/0ef147023761.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ ẹ̀wà tàbí ìrẹsì?"
+},
+"audio/en/3ee19485d56d.mp3": {
+"voice": "en",
+"text": "Do you want beans or rice?"
+},
+"audio/yo-a/59bee3b242fd.mp3": {
+"voice": "yo-a",
+"text": "Ọbẹ̀ yìí dùn gan-an."
+},
+"audio/en/b89e87d17c34.mp3": {
+"voice": "en",
+"text": "This soup is really delicious."
+},
+"audio/yo-a/38ba70163860.mp3": {
+"voice": "yo-a",
+"text": "Mo ti yó. Ẹ ṣé gan-an."
+},
+"audio/en/019fccb2e825.mp3": {
+"voice": "en",
+"text": "I'm full. Thank you very much."
+},
+"audio/yo-a/3e316f0e7d1a.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ fún mi ní omi. Èló ni owó mi?"
+},
+"audio/en/22b8d4f58c88.mp3": {
+"voice": "en",
+"text": "Please give me water. How much is my bill?"
+},
+"audio/yo-a/82f87570b782.mp3": {
+"voice": "yo-a",
+"text": "Èló ni iṣu yìí?"
+},
+"audio/yo-a/cd2c8cf75d6b.mp3": {
+"voice": "yo-a",
+"text": "Ẹgbẹ̀rún mẹ́ta náírà ni."
+},
+"audio/yo-a/df1b40fdf6c2.mp3": {
+"voice": "yo-a",
+"text": "Háà! Ó wọ́n jù. Ẹ jọ̀ọ́, ẹ dín in kù."
+},
+"audio/yo-a/7bc2a6cd3f5e.mp3": {
+"voice": "yo-a",
+"text": "Ó dára, ẹ mú ẹgbẹ̀rún méjì wá."
+},
+"audio/yo-a/0fdb3e33e041.mp3": {
+"voice": "yo-a",
+"text": "iṣu"
+},
+"audio/en/7a6550df230f.mp3": {
+"voice": "en",
+"text": "yam"
+},
+"audio/yo-a/52a04d224124.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ ra iṣu."
+},
+"audio/en/0ad3b7055071.mp3": {
+"voice": "en",
+"text": "I want to buy yam."
+},
+"audio/yo-a/fad80c358cae.mp3": {
+"voice": "yo-a",
+"text": "Ó wọ́n."
+},
+"audio/en/fca694ed6fc1.mp3": {
+"voice": "en",
+"text": "It's expensive."
+},
+"audio/yo-a/7de6b8b76a4d.mp3": {
+"voice": "yo-a",
+"text": "Ó wọ́n jù."
+},
+"audio/yo-a/f21c3293b90f.mp3": {
+"voice": "yo-a",
+"text": "Ẹ dín in kù."
+},
+"audio/en/9317bbea0ba8.mp3": {
+"voice": "en",
+"text": "Reduce the price."
+},
+"audio/yo-a/8f62ea5ef8bb.mp3": {
+"voice": "yo-a",
+"text": "Kò wọ́n."
+},
+"audio/en/5443325981c1.mp3": {
+"voice": "en",
+"text": "It's not expensive. It's cheap."
+},
+"audio/yo-a/92f66ae80379.mp3": {
+"voice": "yo-a",
+"text": "Mo máa rà á."
+},
+"audio/en/b13533a64088.mp3": {
+"voice": "en",
+"text": "I'll buy it."
+},
+"audio/yo-a/e28f7f3f9967.mp3": {
+"voice": "yo-a",
+"text": "ata"
+},
+"audio/en/e3fe4cb1e12d.mp3": {
+"voice": "en",
+"text": "pepper"
+},
+"audio/yo-a/c5bf0d889b98.mp3": {
+"voice": "yo-a",
+"text": "ẹyin"
+},
+"audio/en/c21b1707ed41.mp3": {
+"voice": "en",
+"text": "egg"
+},
+"audio/yo-a/2ad6ef9437b4.mp3": {
+"voice": "yo-a",
+"text": "púpọ̀"
+},
+"audio/en/09d5102e63ba.mp3": {
+"voice": "en",
+"text": "a lot, or many"
+},
+"audio/yo-a/f78be3125077.mp3": {
+"voice": "yo-a",
+"text": "ṣéńjì"
+},
+"audio/en/ae00fd58b0d2.mp3": {
+"voice": "en",
+"text": "change, as in money back"
+},
+"audio/yo-a/da3129405a3c.mp3": {
+"voice": "yo-a",
+"text": "Èló ni ẹja yìí?"
+},
+"audio/en/60b9afe8798a.mp3": {
+"voice": "en",
+"text": "How much is this fish?"
+},
+"audio/yo-a/19da8ce3198a.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ ra ata àti ẹyin."
+},
+"audio/en/891cb627a0e1.mp3": {
+"voice": "en",
+"text": "I want to buy pepper and eggs."
+},
+"audio/yo-a/e7ce2adcb7f8.mp3": {
+"voice": "yo-a",
+"text": "Ó wọ́n jù. Mi ò ní owó púpọ̀."
+},
+"audio/en/9983700b1695.mp3": {
+"voice": "en",
+"text": "It's too expensive. I don't have much money."
+},
+"audio/yo-a/b4c5315f4428.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ dín in kù díẹ̀."
+},
+"audio/en/3c90d9cc9f69.mp3": {
+"voice": "en",
+"text": "Please reduce it a little."
+},
+"audio/yo-a/99fec2138224.mp3": {
+"voice": "yo-a",
+"text": "Ó dára, mo máa rà á."
+},
+"audio/en/954a6b3d9808.mp3": {
+"voice": "en",
+"text": "Okay, I'll buy it."
+},
+"audio/yo-a/8d8e793aeb30.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní ṣéńjì?"
+},
+"audio/en/bb1a0d90446b.mp3": {
+"voice": "en",
+"text": "Ask me if I have change."
+},
+"audio/yo-a/ec34480840e5.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ràn oúnjẹ Yorùbá?"
+},
+"audio/yo-a/884ebb21c33a.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, mo fẹ́ràn rẹ̀ gan-an, ṣùgbọ́n mi ò fẹ́ràn ata púpọ̀."
+},
+"audio/yo-a/064aa9f4b646.mp3": {
+"voice": "yo-a",
+"text": "Èwo ni ẹ fẹ́ràn jù?"
+},
+"audio/yo-a/f4e596851cdc.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn iyán jù."
+},
+"audio/yo-a/bd1140bc8ef2.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn ìrẹsì."
+},
+"audio/en/d63d8113afc4.mp3": {
+"voice": "en",
+"text": "I like rice."
+},
+"audio/yo-a/e925f1fb6203.mp3": {
+"voice": "yo-a",
+"text": "Mi ò fẹ́ràn ẹja."
+},
+"audio/en/5c6b0f402fd9.mp3": {
+"voice": "en",
+"text": "I don't like fish."
+},
+"audio/yo-a/7c33d5db2443.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn rẹ̀."
+},
+"audio/en/8cba55bae61d.mp3": {
+"voice": "en",
+"text": "I like it."
+},
+"audio/yo-a/a3abc2aa05f0.mp3": {
+"voice": "yo-a",
+"text": "orin"
+},
+"audio/en/01df30d75af6.mp3": {
+"voice": "en",
+"text": "music, or song"
+},
+"audio/yo-a/3a86bba85e90.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn láti jó."
+},
+"audio/yo-a/4cfbd191f425.mp3": {
+"voice": "yo-a",
+"text": "bọ́ọ̀lù"
+},
+"audio/en/05512df3c146.mp3": {
+"voice": "en",
+"text": "football"
+},
+"audio/yo-a/832266c18200.mp3": {
+"voice": "yo-a",
+"text": "fíìmù"
+},
+"audio/en/ee729cfe4bc8.mp3": {
+"voice": "en",
+"text": "film"
+},
+"audio/yo-a/77d930f2008f.mp3": {
+"voice": "yo-a",
+"text": "ìwé"
+},
+"audio/en/a847cc9b4660.mp3": {
+"voice": "en",
+"text": "book"
+},
+"audio/yo-a/59e9f25f8d54.mp3": {
+"voice": "yo-a",
+"text": "Èwo ni ẹ fẹ́?"
+},
+"audio/en/affcb5dc53d2.mp3": {
+"voice": "en",
+"text": "Which one do you want?"
+},
+"audio/yo-a/702dce4ba21c.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn èyí jù."
+},
+"audio/en/9029ac7ded78.mp3": {
+"voice": "en",
+"text": "I like this one most."
+},
+"audio/yo-a/3a6f3791988e.mp3": {
+"voice": "yo-a",
+"text": "ìyẹn"
+},
+"audio/en/cfd595b85d64.mp3": {
+"voice": "en",
+"text": "that one"
+},
+"audio/yo-a/bb44161b619b.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn orin Yorùbá gan-an."
+},
+"audio/en/c85d8e61a7cd.mp3": {
+"voice": "en",
+"text": "I like Yoruba music very much."
+},
+"audio/yo-a/4a93ab600ae0.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ràn bọ́ọ̀lù?"
+},
+"audio/en/be67e1bb1037.mp3": {
+"voice": "en",
+"text": "Ask me if I like football."
+},
+"audio/yo-a/0510a03c849e.mp3": {
+"voice": "yo-a",
+"text": "Mi ò fẹ́ràn fíìmù yìí."
+},
+"audio/en/ddf76f62f4dd.mp3": {
+"voice": "en",
+"text": "I don't like this film."
+},
+"audio/yo-a/b9a7521605bc.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn ìwé, ṣùgbọ́n mi ò fẹ́ràn bọ́ọ̀lù."
+},
+"audio/en/71fdc000bdfd.mp3": {
+"voice": "en",
+"text": "I like books, but I don't like football."
+},
+"audio/yo-a/4814cc775ebe.mp3": {
+"voice": "yo-a",
+"text": "Èwo ni ẹ fẹ́ràn jù, èyí tàbí ìyẹn?"
+},
+"audio/en/4c335b9f62b7.mp3": {
+"voice": "en",
+"text": "Which do you like most, this one or that one?"
+},
+"audio/yo-a/55b19018712b.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn láti jẹ dòdò àti ẹ̀wà."
+},
+"audio/en/5e8771f1b762.mp3": {
+"voice": "en",
+"text": "I like to eat fried plantain and beans."
+},
+"audio/yo-a/a4a94f5c5e9f.mp3": {
+"voice": "yo-a",
+"text": "Ṣé omi yìí tutù?"
+},
+"audio/yo-a/9a3a3b21169a.mp3": {
+"voice": "yo-a",
+"text": "Rárá, ó gbóná díẹ̀."
+},
+"audio/yo-a/459b0bf1a169.mp3": {
+"voice": "yo-a",
+"text": "Ilé yín tóbi, ó sì lẹ́wà gan-an."
+},
+"audio/yo-a/f2b224846214.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé! Ilé tuntun ni."
+},
+"audio/yo-a/af4a1d304944.mp3": {
+"voice": "yo-a",
+"text": "Ó tóbi."
+},
+"audio/en/37c06d0085c4.mp3": {
+"voice": "en",
+"text": "It's big."
+},
+"audio/yo-a/fbeeacae0d19.mp3": {
+"voice": "yo-a",
+"text": "Ó kéré."
+},
+"audio/en/748dc57c2e94.mp3": {
+"voice": "en",
+"text": "It's small."
+},
+"audio/yo-a/1b3134a5e295.mp3": {
+"voice": "yo-a",
+"text": "Ó gbóná."
+},
+"audio/yo-a/b51ca396151b.mp3": {
+"voice": "yo-a",
+"text": "Ó tutù."
+},
+"audio/yo-a/b7a49f10c250.mp3": {
+"voice": "yo-a",
+"text": "Kò dára."
+},
+"audio/en/ff2b2141e1f1.mp3": {
+"voice": "en",
+"text": "It's not good."
+},
+"audio/yo-a/c158e7e86c8e.mp3": {
+"voice": "yo-a",
+"text": "Ó lẹ́wà."
+},
+"audio/en/a031e8fe1324.mp3": {
+"voice": "en",
+"text": "It's beautiful."
+},
+"audio/yo-a/8112648215e1.mp3": {
+"voice": "yo-a",
+"text": "tuntun"
+},
+"audio/yo-a/47ac0e365437.mp3": {
+"voice": "yo-a",
+"text": "pupa"
+},
+"audio/en/abec0bd86d6c.mp3": {
+"voice": "en",
+"text": "red"
+},
+"audio/yo-a/c031db44e4b9.mp3": {
+"voice": "yo-a",
+"text": "dúdú"
+},
+"audio/en/3ea1a08f7911.mp3": {
+"voice": "en",
+"text": "black"
+},
+"audio/yo-a/4938a22d5fca.mp3": {
+"voice": "yo-a",
+"text": "funfun"
+},
+"audio/en/c0fad674fec7.mp3": {
+"voice": "en",
+"text": "white"
+},
+"audio/yo-a/dab6dc66f79e.mp3": {
+"voice": "yo-a",
+"text": "Ó gùn."
+},
+"audio/en/15dceee55244.mp3": {
+"voice": "en",
+"text": "It's long, or tall."
+},
+"audio/yo-a/baef6c20edf8.mp3": {
+"voice": "yo-a",
+"text": "Ọjà yìí tóbi gan-an."
+},
+"audio/en/07159dc4d3b0.mp3": {
+"voice": "en",
+"text": "This market is very big."
+},
+"audio/yo-a/8e25ea83758e.mp3": {
+"voice": "yo-a",
+"text": "Oúnjẹ yìí gbóná jù."
+},
+"audio/en/8981e2f4dc69.mp3": {
+"voice": "en",
+"text": "This food is too hot."
+},
+"audio/yo-a/d6e364e03827.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ mu omi tutù."
+},
+"audio/en/d06ac395bfbf.mp3": {
+"voice": "en",
+"text": "I want to drink cold water."
+},
+"audio/yo-a/371715108e1e.mp3": {
+"voice": "yo-a",
+"text": "Ilé ìwé yìí kéré, ṣùgbọ́n ó dára."
+},
+"audio/en/b6d320fbeeff.mp3": {
+"voice": "en",
+"text": "This school is small, but it's good."
+},
+"audio/yo-a/01ce7307b77c.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ ra ọkọ̀ tuntun."
+},
+"audio/en/a6721298e9be.mp3": {
+"voice": "en",
+"text": "I want to buy a new car."
+},
+"audio/yo-a/1f2e00889520.mp3": {
+"voice": "yo-a",
+"text": "Èwo ni ẹ fẹ́, pupa tàbí funfun?"
+},
+"audio/en/6782eba57901.mp3": {
+"voice": "en",
+"text": "Which one do you want, red or white?"
+},
+"audio/yo-a/a35cf3f370fd.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní ọmọ?"
+},
+"audio/yo-a/0b55a9d7758a.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, mo ní ọmọ méjì, ọkùnrin kan àti obìnrin kan."
+},
+"audio/yo-a/d37bcf574304.mp3": {
+"voice": "yo-a",
+"text": "Ibo ni bàbá àti ìyá yín ń gbé?"
+},
+"audio/yo-a/7bf1ea46e2b1.mp3": {
+"voice": "yo-a",
+"text": "Wọ́n ń gbé ní Abẹ́òkúta. Ẹ̀gbọ́n mi náà wà níbẹ̀."
+},
+"audio/yo-a/25aca44326bb.mp3": {
+"voice": "yo-a",
+"text": "ẹbí"
+},
+"audio/en/5f165383e5f0.mp3": {
+"voice": "en",
+"text": "family"
+},
+"audio/yo-a/4941e8bfcae6.mp3": {
+"voice": "yo-a",
+"text": "bàbá mi"
+},
+"audio/en/61bab2aa4815.mp3": {
+"voice": "en",
+"text": "my father"
+},
+"audio/yo-a/46a2fd6ca32e.mp3": {
+"voice": "yo-a",
+"text": "ìyá mi"
+},
+"audio/en/28f967cb0b27.mp3": {
+"voice": "en",
+"text": "my mother"
+},
+"audio/yo-a/b8e3c80d2ce3.mp3": {
+"voice": "yo-a",
+"text": "ọmọ"
+},
+"audio/en/de4bd4ff43c6.mp3": {
+"voice": "en",
+"text": "child"
+},
+"audio/yo-a/e342446c6470.mp3": {
+"voice": "yo-a",
+"text": "Mo ní ọmọ méjì."
+},
+"audio/en/a3c43aa8f247.mp3": {
+"voice": "en",
+"text": "I have two children."
+},
+"audio/yo-a/feea0cdf8fea.mp3": {
+"voice": "yo-a",
+"text": "ọkùnrin"
+},
+"audio/en/2aca93fd2a16.mp3": {
+"voice": "en",
+"text": "man, or male"
+},
+"audio/yo-a/5301a3849019.mp3": {
+"voice": "yo-a",
+"text": "obìnrin"
+},
+"audio/en/7f643a843252.mp3": {
+"voice": "en",
+"text": "woman, or female"
+},
+"audio/yo-a/ae3fd3f36ac1.mp3": {
+"voice": "yo-a",
+"text": "ẹ̀gbọ́n"
+},
+"audio/en/dbda0613d0b4.mp3": {
+"voice": "en",
+"text": "older sibling"
+},
+"audio/yo-a/10f32410b9b6.mp3": {
+"voice": "yo-a",
+"text": "àbúrò"
+},
+"audio/en/2ade53fb3fbd.mp3": {
+"voice": "en",
+"text": "younger sibling"
+},
+"audio/yo-a/b345882ec2f7.mp3": {
+"voice": "yo-a",
+"text": "ọkọ mi"
+},
+"audio/en/f53f948f1ff9.mp3": {
+"voice": "en",
+"text": "my husband"
+},
+"audio/yo-a/3415aa60f985.mp3": {
+"voice": "yo-a",
+"text": "ìyàwó mi"
+},
+"audio/en/00decba3d9db.mp3": {
+"voice": "en",
+"text": "my wife"
+},
+"audio/yo-a/aa00912e2288.mp3": {
+"voice": "yo-a",
+"text": "ọ̀rẹ́ mi"
+},
+"audio/en/9974abb274bb.mp3": {
+"voice": "en",
+"text": "my friend"
+},
+"audio/yo-a/8b78d37ac03e.mp3": {
+"voice": "yo-a",
+"text": "Wọ́n ń gbé ní Èkó."
+},
+"audio/en/d83e6c6ea461.mp3": {
+"voice": "en",
+"text": "They live in Lagos."
+},
+"audio/yo-a/f9413aa24121.mp3": {
+"voice": "yo-a",
+"text": "Bàbá mi ń gbé ní Ìbàdàn."
+},
+"audio/en/3035b2a1b336.mp3": {
+"voice": "en",
+"text": "My father lives in Ibadan."
+},
+"audio/yo-a/2bc533555b96.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní ẹ̀gbọ́n?"
+},
+"audio/en/5e972e4e9f84.mp3": {
+"voice": "en",
+"text": "Ask me if I have an older sibling."
+},
+"audio/yo-a/13fc5f817d89.mp3": {
+"voice": "yo-a",
+"text": "Mo ní àbúrò mẹ́ta."
+},
+"audio/en/46cf6946c449.mp3": {
+"voice": "en",
+"text": "I have three younger siblings."
+},
+"audio/yo-a/821aef40a07a.mp3": {
+"voice": "yo-a",
+"text": "Ìyàwó mi fẹ́ràn orin gan-an."
+},
+"audio/en/28ff91026651.mp3": {
+"voice": "en",
+"text": "My wife likes music very much."
+},
+"audio/yo-a/9bce398641b3.mp3": {
+"voice": "yo-a",
+"text": "Orúkọ ọ̀rẹ́ mi ni Tolú."
+},
+"audio/en/78a47ce3a058.mp3": {
+"voice": "en",
+"text": "My friend's name is Tolú."
+},
+"audio/yo-a/c7482e06211d.mp3": {
+"voice": "yo-a",
+"text": "Ẹbí mi tóbi. Wọ́n ń gbé ní Èkó."
+},
+"audio/en/e19841fac8e3.mp3": {
+"voice": "en",
+"text": "My family is big. They live in Lagos."
+},
+"audio/yo-a/9b9dfecf10fe.mp3": {
+"voice": "yo-a",
+"text": "Ìyá mi kò gbọ́ Gẹ̀ẹ́sì."
+},
+"audio/en/663928056623.mp3": {
+"voice": "en",
+"text": "My mother doesn't understand English."
+},
+"audio/yo-a/bd894eddee63.mp3": {
+"voice": "yo-a",
+"text": "Iṣẹ́ wo ni ẹ ń ṣe?"
+},
+"audio/yo-a/b97cd8eebaac.mp3": {
+"voice": "yo-a",
+"text": "Olùkọ́ ni mí. Mo ń ṣiṣẹ́ ní ilé ìwé kan ní Èkó."
+},
+"audio/yo-a/8c5352f59bc2.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ràn iṣẹ́ yín?"
+},
+"audio/yo-a/3b21b17bdac9.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, ṣùgbọ́n iṣẹ́ náà pọ̀ gan-an."
+},
+"audio/yo-a/251a6a016f13.mp3": {
+"voice": "yo-a",
+"text": "iṣẹ́"
+},
+"audio/en/8b821f0ba1be.mp3": {
+"voice": "en",
+"text": "work"
+},
+"audio/en/cb01ae0811b7.mp3": {
+"voice": "en",
+"text": "What work do you do?"
+},
+"audio/yo-a/b1bbbec1c473.mp3": {
+"voice": "yo-a",
+"text": "Olùkọ́ ni mí."
+},
+"audio/yo-a/b71113677763.mp3": {
+"voice": "yo-a",
+"text": "dókítà"
+},
+"audio/en/7664f8f7b6ee.mp3": {
+"voice": "en",
+"text": "doctor"
+},
+"audio/yo-a/368ad7e16578.mp3": {
+"voice": "yo-a",
+"text": "akẹ́kọ̀ọ́"
+},
+"audio/en/dacbb93dd377.mp3": {
+"voice": "en",
+"text": "student"
+},
+"audio/yo-a/3f336f7b0b85.mp3": {
+"voice": "yo-a",
+"text": "oníṣòwò"
+},
+"audio/en/3f51a507139c.mp3": {
+"voice": "en",
+"text": "trader, or business person"
+},
+"audio/yo-a/a03535db0bad.mp3": {
+"voice": "yo-a",
+"text": "awakọ̀"
+},
+"audio/en/e103e63df017.mp3": {
+"voice": "en",
+"text": "driver"
+},
+"audio/yo-a/6f9e82c89b1f.mp3": {
+"voice": "yo-a",
+"text": "Mo ń ṣiṣẹ́ ní Èkó."
+},
+"audio/en/3b6136f8788d.mp3": {
+"voice": "en",
+"text": "I work in Lagos."
+},
+"audio/yo-a/8a082e242245.mp3": {
+"voice": "yo-a",
+"text": "ilé iṣẹ́"
+},
+"audio/en/0e0317a25db3.mp3": {
+"voice": "en",
+"text": "workplace, or office"
+},
+"audio/yo-a/2a0331bc493d.mp3": {
+"voice": "yo-a",
+"text": "Mo ń kọ́ ẹ̀kọ́ ní yunifásítì."
+},
+"audio/en/901df7b6b617.mp3": {
+"voice": "en",
+"text": "I'm studying at university."
+},
+"audio/yo-a/2149187eb842.mp3": {
+"voice": "yo-a",
+"text": "Ó pọ̀."
+},
+"audio/en/d1e68cbce098.mp3": {
+"voice": "en",
+"text": "It's a lot."
+},
+"audio/yo-a/7741a59ff2cf.mp3": {
+"voice": "yo-a",
+"text": "Akẹ́kọ̀ọ́ ni mí."
+},
+"audio/yo-a/d6aca585326e.mp3": {
+"voice": "yo-a",
+"text": "Dókítà ni ìyá mi."
+},
+"audio/en/0ab0c6c0207c.mp3": {
+"voice": "en",
+"text": "My mother is a doctor."
+},
+"audio/yo-a/52656895d607.mp3": {
+"voice": "yo-a",
+"text": "Ọkọ mi ń ṣiṣẹ́ ní ilé ìfowópamọ́."
+},
+"audio/en/9b7a199271d5.mp3": {
+"voice": "en",
+"text": "My husband works at a bank."
+},
+"audio/yo-a/64d0bda86dd4.mp3": {
+"voice": "yo-a",
+"text": "Iṣẹ́ wo ni bàbá yín ń ṣe?"
+},
+"audio/en/6d0de4a3fa75.mp3": {
+"voice": "en",
+"text": "Ask me what work my father does."
+},
+"audio/yo-a/66cd6e202f89.mp3": {
+"voice": "yo-a",
+"text": "Awakọ̀ ni ẹ̀gbọ́n mi, oníṣòwò sì ni àbúrò mi."
+},
+"audio/en/4312a8996cf3.mp3": {
+"voice": "en",
+"text": "My older sibling is a driver, and my younger sibling is a trader."
+},
+"audio/yo-a/e1fac5b0303c.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn iṣẹ́ mi, ṣùgbọ́n ilé iṣẹ́ mi jìnnà."
+},
+"audio/en/a45959404e8f.mp3": {
+"voice": "en",
+"text": "I like my work, but my office is far."
+},
+"audio/yo-a/b54e08879ba3.mp3": {
+"voice": "yo-a",
+"text": "Aago mélòó ni ẹ máa ń jí?"
+},
+"audio/yo-a/261980dc9fc1.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń jí ní aago mẹ́fà àárọ̀."
+},
+"audio/yo-a/dbd75780d415.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ máa ń ṣe lẹ́yìn náà?"
+},
+"audio/yo-a/0f86e7c59b04.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń wẹ̀, mo máa ń jẹun, lẹ́yìn náà mo máa ń lọ sí ibi iṣẹ́."
+},
+"audio/yo-a/b3f9d8b1be21.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń jí ní aago mẹ́fà."
+},
+"audio/en/b9db84b31600.mp3": {
+"voice": "en",
+"text": "I usually wake up at six."
+},
+"audio/yo-a/e84243d9611c.mp3": {
+"voice": "yo-a",
+"text": "wẹ̀"
+},
+"audio/en/bdcd421e98f2.mp3": {
+"voice": "en",
+"text": "to bathe"
+},
+"audio/yo-a/069d9e13be9b.mp3": {
+"voice": "yo-a",
+"text": "jẹun"
+},
+"audio/en/5d8717529b0d.mp3": {
+"voice": "en",
+"text": "to eat, to have a meal"
+},
+"audio/yo-a/a1c024d17d2e.mp3": {
+"voice": "yo-a",
+"text": "sùn"
+},
+"audio/en/2570ac9e8dc7.mp3": {
+"voice": "en",
+"text": "to sleep"
+},
+"audio/yo-a/4694e14b0ac3.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń lọ sí ibi iṣẹ́."
+},
+"audio/en/8199d6639980.mp3": {
+"voice": "en",
+"text": "I usually go to work."
+},
+"audio/yo-a/a158bac70997.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń padà sílé ní alẹ́."
+},
+"audio/en/cf9563da83d0.mp3": {
+"voice": "en",
+"text": "I usually return home at night."
+},
+"audio/yo-a/7fadaf6ba6c4.mp3": {
+"voice": "yo-a",
+"text": "sinmi"
+},
+"audio/en/6d659889e227.mp3": {
+"voice": "en",
+"text": "to rest"
+},
+"audio/yo-a/585232df5f04.mp3": {
+"voice": "yo-a",
+"text": "lójoojúmọ́"
+},
+"audio/yo-a/1ff4c6cb1bf1.mp3": {
+"voice": "yo-a",
+"text": "nígbà míì"
+},
+"audio/yo-a/56ae40dd3b83.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ máa ń ṣe?"
+},
+"audio/en/d22ca8d0c759.mp3": {
+"voice": "en",
+"text": "What do you usually do?"
+},
+"audio/yo-a/e76bbf98d50d.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń jẹun ní aago méje."
+},
+"audio/en/28e716652085.mp3": {
+"voice": "en",
+"text": "I usually eat at seven."
+},
+"audio/yo-a/bb04a5a03414.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń sùn ní aago mẹ́wàá alẹ́."
+},
+"audio/en/340503759c9c.mp3": {
+"voice": "en",
+"text": "I usually sleep at ten at night."
+},
+"audio/yo-a/dc00ad362422.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń ṣiṣẹ́ lójoojúmọ́."
+},
+"audio/en/32f66ff473c2.mp3": {
+"voice": "en",
+"text": "I work every day."
+},
+"audio/yo-a/7d460d1862d5.mp3": {
+"voice": "yo-a",
+"text": "Nígbà míì, mo máa ń lọ sí ọjà ní àárọ̀."
+},
+"audio/en/9d4b52ad7e46.mp3": {
+"voice": "en",
+"text": "Sometimes, I go to the market in the morning."
+},
+"audio/yo-a/c309eb80b187.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ máa ń ṣe ní alẹ́?"
+},
+"audio/en/f934ddd8f264.mp3": {
+"voice": "en",
+"text": "Ask me what I usually do at night."
+},
+"audio/yo-a/1f0ceebb9669.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ń padà sílé, mo máa ń jẹun, lẹ́yìn náà mo máa ń sinmi."
+},
+"audio/en/1c25f53d504d.mp3": {
+"voice": "en",
+"text": "I return home, I eat, then I rest."
+},
+"audio/yo-a/d76a78fa5eeb.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ ṣe lánàá?"
+},
+"audio/yo-a/9bcc69742c7b.mp3": {
+"voice": "yo-a",
+"text": "Mo lọ sí ọjà, mo sì ra ẹja àti ata."
+},
+"audio/yo-a/42fc8d375dad.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ rí Tolú níbẹ̀?"
+},
+"audio/yo-a/dcad84beed11.mp3": {
+"voice": "yo-a",
+"text": "Rárá, mi ò rí i. Ó ti lọ sí Ìbàdàn."
+},
+"audio/yo-a/3342254302b3.mp3": {
+"voice": "yo-a",
+"text": "Mo lọ sí ọjà lánàá."
+},
+"audio/en/d908fbdbfe9d.mp3": {
+"voice": "en",
+"text": "I went to the market yesterday."
+},
+"audio/yo-a/dc53cfbb9167.mp3": {
+"voice": "yo-a",
+"text": "Mo ra ẹja."
+},
+"audio/en/23b0805743d6.mp3": {
+"voice": "en",
+"text": "I bought fish."
+},
+"audio/yo-a/da1bb9b0795d.mp3": {
+"voice": "yo-a",
+"text": "Mo rí ọ̀rẹ́ mi."
+},
+"audio/en/97b85ae02bc8.mp3": {
+"voice": "en",
+"text": "I saw my friend."
+},
+"audio/yo-a/c8b941370358.mp3": {
+"voice": "yo-a",
+"text": "Mi ò rí i."
+},
+"audio/en/4e29ce2198ff.mp3": {
+"voice": "en",
+"text": "I didn't see him, or her."
+},
+"audio/yo-a/728b2f89eb2e.mp3": {
+"voice": "yo-a",
+"text": "Mo ti jẹun."
+},
+"audio/en/8211ea11f381.mp3": {
+"voice": "en",
+"text": "I have eaten."
+},
+"audio/yo-a/aecf03f3d00a.mp3": {
+"voice": "yo-a",
+"text": "Ó ti lọ."
+},
+"audio/en/fb12bfdcd5a3.mp3": {
+"voice": "en",
+"text": "He or she has gone."
+},
+"audio/yo-a/5b74c3ced779.mp3": {
+"voice": "yo-a",
+"text": "Mo se oúnjẹ."
+},
+"audio/en/1e284814ed35.mp3": {
+"voice": "en",
+"text": "I cooked food."
+},
+"audio/yo-a/ae8d02bda029.mp3": {
+"voice": "yo-a",
+"text": "Mo wo fíìmù kan."
+},
+"audio/en/f6f647b5300e.mp3": {
+"voice": "en",
+"text": "I watched a film."
+},
+"audio/yo-a/1a39f863dcb5.mp3": {
+"voice": "yo-a",
+"text": "mo sì"
+},
+"audio/en/5afd14b55b4f.mp3": {
+"voice": "en",
+"text": "and I"
+},
+"audio/yo-a/73cb2f5be3f0.mp3": {
+"voice": "yo-a",
+"text": "Mi ò lọ sí ibi iṣẹ́."
+},
+"audio/en/92af3a8f7d07.mp3": {
+"voice": "en",
+"text": "I didn't go to work."
+},
+"audio/yo-a/da98bae924e5.mp3": {
+"voice": "yo-a",
+"text": "Mo lọ sí ilé ọ̀rẹ́ mi lánàá."
+},
+"audio/en/fe554a9f1613.mp3": {
+"voice": "en",
+"text": "I went to my friend's house yesterday."
+},
+"audio/yo-a/3e5c0118e9bf.mp3": {
+"voice": "yo-a",
+"text": "Mo se ìrẹsì, mo sì jẹun."
+},
+"audio/en/8d6f89ef7c8f.mp3": {
+"voice": "en",
+"text": "I cooked rice, and I ate."
+},
+"audio/yo-a/153b228f8409.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ti jẹun?"
+},
+"audio/en/d68a84868d56.mp3": {
+"voice": "en",
+"text": "Ask me if I have eaten."
+},
+"audio/yo-a/c44ba119f5f7.mp3": {
+"voice": "yo-a",
+"text": "Mi ò ra iṣu, nítorí ó wọ́n jù."
+},
+"audio/en/b9bea672bc2c.mp3": {
+"voice": "en",
+"text": "I didn't buy yam, because it was too expensive."
+},
+"audio/yo-a/2fa854a2bb9d.mp3": {
+"voice": "yo-a",
+"text": "Bàbá mi ti lọ sí ibi iṣẹ́."
+},
+"audio/en/240adecd556e.mp3": {
+"voice": "en",
+"text": "My father has gone to work."
+},
+"audio/yo-a/d6a8cc9cf544.mp3": {
+"voice": "yo-a",
+"text": "Lánàá, mo sinmi, mo sì wo fíìmù kan ní alẹ́."
+},
+"audio/en/a9b9e5b76f4c.mp3": {
+"voice": "en",
+"text": "Yesterday, I rested, and I watched a film at night."
+},
+"audio/yo-a/a2e4387b9345.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ máa ṣe ní ọ̀la?"
+},
+"audio/yo-a/997bf752efb5.mp3": {
+"voice": "yo-a",
+"text": "Mo máa lọ sí àríyá kan ní alẹ́. Ṣé ẹ fẹ́ bá mi lọ?"
+},
+"audio/yo-a/f7f4e4033a3e.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́, ṣùgbọ́n mi ò lè lọ. Mo ní iṣẹ́ púpọ̀."
+},
+"audio/yo-a/8f823059030a.mp3": {
+"voice": "yo-a",
+"text": "Kò burú. Mo máa pè yín ní ọ̀sẹ̀ tó ń bọ̀."
+},
+"audio/yo-a/897befe37dfd.mp3": {
+"voice": "yo-a",
+"text": "Mo máa lọ sí Èkó ní ọ̀la."
+},
+"audio/en/20223b5008fe.mp3": {
+"voice": "en",
+"text": "I'll go to Lagos tomorrow."
+},
+"audio/yo-a/9483e7b9f3e2.mp3": {
+"voice": "yo-a",
+"text": "Kí ni ẹ máa ṣe?"
+},
+"audio/en/77d03750ab8b.mp3": {
+"voice": "en",
+"text": "What will you do?"
+},
+"audio/yo-a/b4ffcaa25573.mp3": {
+"voice": "yo-a",
+"text": "àríyá"
+},
+"audio/en/52191b774d8c.mp3": {
+"voice": "en",
+"text": "party"
+},
+"audio/yo-a/66d06ce6c33e.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ fẹ́ bá mi lọ?"
+},
+"audio/yo-a/40f620c1a97e.mp3": {
+"voice": "yo-a",
+"text": "Mo lè lọ."
+},
+"audio/en/c5419b65737e.mp3": {
+"voice": "en",
+"text": "I can go."
+},
+"audio/yo-a/1d898704f3e5.mp3": {
+"voice": "yo-a",
+"text": "Mi ò lè lọ."
+},
+"audio/en/ae4c52bb8a81.mp3": {
+"voice": "en",
+"text": "I can't go."
+},
+"audio/yo-a/47734eaa421e.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ máa wá?"
+},
+"audio/en/337b7881244d.mp3": {
+"voice": "en",
+"text": "Will you come?"
+},
+"audio/yo-a/2eb6ab90fbca.mp3": {
+"voice": "yo-a",
+"text": "Mo máa pè yín."
+},
+"audio/en/5c0ca7aabef2.mp3": {
+"voice": "en",
+"text": "I'll call you."
+},
+"audio/yo-a/af507add1091.mp3": {
+"voice": "yo-a",
+"text": "ọ̀sẹ̀ tó ń bọ̀"
+},
+"audio/yo-a/11ac6d3d4b9e.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jẹ́ ká pàdé ní aago márùn-ún."
+},
+"audio/en/0ea0119aa00d.mp3": {
+"voice": "en",
+"text": "Let's meet at five o'clock."
+},
+"audio/yo-a/0933a039f787.mp3": {
+"voice": "yo-a",
+"text": "Mo máa ra ọkọ̀ tuntun ní ọ̀sẹ̀ tó ń bọ̀."
+},
+"audio/en/40be75da35f0.mp3": {
+"voice": "en",
+"text": "I'll buy a new car next week."
+},
+"audio/yo-a/095568c78347.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ lè wá sí ilé mi ní ọ̀la?"
+},
+"audio/en/82734ca39000.mp3": {
+"voice": "en",
+"text": "Ask me if I can come to your house tomorrow."
+},
+"audio/yo-a/40b723743aea.mp3": {
+"voice": "yo-a",
+"text": "Mi ò lè wá, nítorí mo máa lọ sí ibi iṣẹ́."
+},
+"audio/en/989c446a78de.mp3": {
+"voice": "en",
+"text": "I can't come, because I'll go to work."
+},
+"audio/yo-a/e0fcaa635748.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jẹ́ ká lọ jẹun ní alẹ́ òní."
+},
+"audio/en/997ad0815d07.mp3": {
+"voice": "en",
+"text": "Let's go and eat tonight."
+},
+"audio/yo-a/9be9d2bef8d2.mp3": {
+"voice": "yo-a",
+"text": "Ìgbà wo ni ẹ máa padà sílé?"
+},
+"audio/en/8c1f63dc0101.mp3": {
+"voice": "en",
+"text": "When will you return home?"
+},
+"audio/yo-a/71c2e0ca2194.mp3": {
+"voice": "yo-a",
+"text": "Mo máa pè yín ní ọ̀la, lẹ́yìn náà a máa pàdé."
+},
+"audio/en/e6b3083003b8.mp3": {
+"voice": "en",
+"text": "I'll call you tomorrow, then we'll meet."
+},
+"audio/yo-a/e48818a9ca2c.mp3": {
+"voice": "yo-a",
+"text": "Ẹ pẹ̀lẹ́. Kí ló ń ṣe yín?"
+},
+"audio/yo-a/b271c5eba5b8.mp3": {
+"voice": "yo-a",
+"text": "Ara mi ò yá. Orí ń fọ́ mi, ó sì rẹ̀ mí gan-an."
+},
+"audio/yo-a/f586d4d21bd2.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ti lo oògùn?"
+},
+"audio/yo-a/6c2f18dc7022.mp3": {
+"voice": "yo-a",
+"text": "Rárá. Mo fẹ́ rí dókítà ní ọ̀la."
+},
+"audio/yo-a/d47375a44c66.mp3": {
+"voice": "yo-a",
+"text": "Inú mi dùn."
+},
+"audio/en/6826ccde1ba6.mp3": {
+"voice": "en",
+"text": "I'm happy."
+},
+"audio/yo-a/c424e07ad737.mp3": {
+"voice": "yo-a",
+"text": "Inú mi bàjẹ́."
+},
+"audio/en/bff9f297d317.mp3": {
+"voice": "en",
+"text": "I'm sad."
+},
+"audio/yo-a/68d9658e348a.mp3": {
+"voice": "yo-a",
+"text": "Ó rẹ̀ mí."
+},
+"audio/yo-a/c6a5b292fc24.mp3": {
+"voice": "yo-a",
+"text": "Ara mi ò yá."
+},
+"audio/en/f1006886faf9.mp3": {
+"voice": "en",
+"text": "I'm not well."
+},
+"audio/yo-a/6f65aab5e0d4.mp3": {
+"voice": "yo-a",
+"text": "Kí ló ń ṣe yín?"
+},
+"audio/en/8761b8b28d19.mp3": {
+"voice": "en",
+"text": "What's wrong with you?"
+},
+"audio/yo-a/a5b71d572494.mp3": {
+"voice": "yo-a",
+"text": "Orí ń fọ́ mi."
+},
+"audio/en/ae138b2fe50b.mp3": {
+"voice": "en",
+"text": "I have a headache."
+},
+"audio/yo-a/247de44a6042.mp3": {
+"voice": "yo-a",
+"text": "Inú ń run mí."
+},
+"audio/en/20cae9b0f672.mp3": {
+"voice": "en",
+"text": "I have a stomach ache."
+},
+"audio/yo-a/885ac0e1eef4.mp3": {
+"voice": "yo-a",
+"text": "oògùn"
+},
+"audio/en/7261ae324542.mp3": {
+"voice": "en",
+"text": "medicine"
+},
+"audio/yo-a/98ee8845e980.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ rí dókítà."
+},
+"audio/en/a97daf2c11b8.mp3": {
+"voice": "en",
+"text": "I want to see a doctor."
+},
+"audio/yo-a/8c70bfe42a2c.mp3": {
+"voice": "yo-a",
+"text": "Ara mi ti yá."
+},
+"audio/en/71745b52b5e1.mp3": {
+"voice": "en",
+"text": "I'm better now."
+},
+"audio/yo-a/648dbef6f5c1.mp3": {
+"voice": "yo-a",
+"text": "Ẹ kú iṣẹ́."
+},
+"audio/en/a46975656343.mp3": {
+"voice": "en",
+"text": "Well done with the work."
+},
+"audio/yo-a/7e8d5abf0b1d.mp3": {
+"voice": "yo-a",
+"text": "Inú mi dùn gan-an ní òní."
+},
+"audio/en/b7ab119a9e22.mp3": {
+"voice": "en",
+"text": "I'm very happy today."
+},
+"audio/yo-a/62fd35e1260b.mp3": {
+"voice": "yo-a",
+"text": "Ó rẹ̀ mí, mo fẹ́ sùn."
+},
+"audio/en/744cb6f2cce2.mp3": {
+"voice": "en",
+"text": "I'm tired, I want to sleep."
+},
+"audio/yo-a/b2d127b8b664.mp3": {
+"voice": "yo-a",
+"text": "Ara ìyá mi ò yá. Ó fẹ́ rí dókítà."
+},
+"audio/en/0722919938e7.mp3": {
+"voice": "en",
+"text": "My mother is not well. She wants to see a doctor."
+},
+"audio/yo-a/b0e58be0b11b.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ní oògùn? Orí ń fọ́ mi."
+},
+"audio/en/830a90446831.mp3": {
+"voice": "en",
+"text": "Do you have medicine? I have a headache."
+},
+"audio/yo-a/053f5a38862a.mp3": {
+"voice": "yo-a",
+"text": "Inú mi bàjẹ́ nítorí mi ò lè lọ sí àríyá."
+},
+"audio/en/6220e6dd3c49.mp3": {
+"voice": "en",
+"text": "I'm sad because I can't go to the party."
+},
+"audio/yo-a/01815d10c156.mp3": {
+"voice": "yo-a",
+"text": "Ara mi ti yá, mo máa lọ sí ibi iṣẹ́ ní ọ̀la."
+},
+"audio/en/f92924a3fda6.mp3": {
+"voice": "en",
+"text": "I'm better now, I'll go to work tomorrow."
+},
+"audio/yo-a/b4e558f2911c.mp3": {
+"voice": "yo-a",
+"text": "Ẹ kú ọjọ́ mẹ́ta! Ṣé àlàáfíà ni?"
+},
+"audio/yo-a/ebd44c295bb7.mp3": {
+"voice": "yo-a",
+"text": "Àlàáfíà ni, a dúpẹ́. Ilé ńkọ́? Àwọn ọmọ ńkọ́?"
+},
+"audio/yo-a/29b1f758409b.mp3": {
+"voice": "yo-a",
+"text": "Gbogbo wọn wà dáadáa. Oòrùn yìí mú gan-an lónìí!"
+},
+"audio/yo-a/214e723e72da.mp3": {
+"voice": "yo-a",
+"text": "Òótọ́ ni. Mo rò pé òjò máa rọ̀ ní alẹ́."
+},
+"audio/yo-a/ae0f7709ac4d.mp3": {
+"voice": "yo-a",
+"text": "Ṣé àlàáfíà ni?"
+},
+"audio/en/021f908a9f32.mp3": {
+"voice": "en",
+"text": "Is all well?"
+},
+"audio/yo-a/ed08471f3961.mp3": {
+"voice": "yo-a",
+"text": "Àlàáfíà ni, a dúpẹ́."
+},
+"audio/en/3bcc035f4830.mp3": {
+"voice": "en",
+"text": "All is well, we give thanks."
+},
+"audio/yo-a/7e6867a4887d.mp3": {
+"voice": "yo-a",
+"text": "Ilé ńkọ́?"
+},
+"audio/en/dd88cca3d13b.mp3": {
+"voice": "en",
+"text": "How's home?"
+},
+"audio/yo-a/71d4dc28b567.mp3": {
+"voice": "yo-a",
+"text": "Wọ́n wà dáadáa."
+},
+"audio/en/2117795deacb.mp3": {
+"voice": "en",
+"text": "They are fine."
+},
+"audio/yo-a/610856c5ec21.mp3": {
+"voice": "yo-a",
+"text": "òjò"
+},
+"audio/en/4ef5158b03a0.mp3": {
+"voice": "en",
+"text": "rain"
+},
+"audio/yo-a/1c49ba14a9a8.mp3": {
+"voice": "yo-a",
+"text": "Òjò ń rọ̀."
+},
+"audio/yo-a/46db68e122aa.mp3": {
+"voice": "yo-a",
+"text": "oòrùn"
+},
+"audio/en/e53351e494d6.mp3": {
+"voice": "en",
+"text": "sun"
+},
+"audio/yo-a/7e8d7a6e7769.mp3": {
+"voice": "yo-a",
+"text": "Oòrùn mú gan-an."
+},
+"audio/en/545ec6cb27f2.mp3": {
+"voice": "en",
+"text": "The sun is very hot."
+},
+"audio/yo-a/c2cd15ba041d.mp3": {
+"voice": "yo-a",
+"text": "Òtútù mú."
+},
+"audio/yo-a/2e6578622948.mp3": {
+"voice": "yo-a",
+"text": "Ẹ kú ọjọ́ mẹ́ta."
+},
+"audio/en/0a7c7eeb2bd7.mp3": {
+"voice": "en",
+"text": "Long time no see."
+},
+"audio/yo-a/f40986473904.mp3": {
+"voice": "yo-a",
+"text": "Báwo ni iṣẹ́?"
+},
+"audio/en/b3f90fdf3326.mp3": {
+"voice": "en",
+"text": "How is work?"
+},
+"audio/yo-a/22da3c02e831.mp3": {
+"voice": "yo-a",
+"text": "Ẹ káàárọ̀. Ṣé àlàáfíà ni?"
+},
+"audio/en/d544f72fe8a8.mp3": {
+"voice": "en",
+"text": "Good morning. Is all well?"
+},
+"audio/yo-a/ffc813c7619e.mp3": {
+"voice": "yo-a",
+"text": "Ẹbí mi wà dáadáa, a dúpẹ́."
+},
+"audio/en/578e09be823f.mp3": {
+"voice": "en",
+"text": "My family is fine, we give thanks."
+},
+"audio/yo-a/4bc33d407a47.mp3": {
+"voice": "yo-a",
+"text": "Òjò ń rọ̀, mi ò lè lọ sí ọjà."
+},
+"audio/en/0a4f4807673f.mp3": {
+"voice": "en",
+"text": "It's raining, I can't go to the market."
+},
+"audio/yo-a/a95930c411c6.mp3": {
+"voice": "yo-a",
+"text": "Òtútù mú gan-an ní àárọ̀ yìí."
+},
+"audio/en/7306e85caa58.mp3": {
+"voice": "en",
+"text": "It's very cold this morning."
+},
+"audio/yo-a/a4f23821c544.mp3": {
+"voice": "yo-a",
+"text": "Báwo ni iṣẹ́? Ìyàwó yín ńkọ́?"
+},
+"audio/en/8068b8bd5db4.mp3": {
+"voice": "en",
+"text": "How is work? How is your wife?"
+},
+"audio/yo-a/bdd0c18d59c8.mp3": {
+"voice": "yo-a",
+"text": "Oòrùn mú gan-an lónìí, mo fẹ́ mu omi tutù."
+},
+"audio/en/11927eadf497.mp3": {
+"voice": "en",
+"text": "The sun is very hot today, I want to drink cold water."
+},
+"audio/yo-a/6a86343f068c.mp3": {
+"voice": "yo-a",
+"text": "Kí ni èrò yín nípa Èkó?"
+},
+"audio/yo-a/af53d5536232.mp3": {
+"voice": "yo-a",
+"text": "Mo rò pé Èkó dára, ṣùgbọ́n ó ti kún jù."
+},
+"audio/yo-a/14d2d33dd17f.mp3": {
+"voice": "yo-a",
+"text": "Mo gbà. Mo fẹ́ràn Ìbàdàn ju Èkó lọ, nítorí pé ó rọrùn láti gbé níbẹ̀."
+},
+"audio/yo-a/85a63924100e.mp3": {
+"voice": "yo-a",
+"text": "Òótọ́ ni, ṣùgbọ́n iṣẹ́ pọ̀ ní Èkó."
+},
+"audio/yo-a/09123e9cd8b2.mp3": {
+"voice": "yo-a",
+"text": "Mo rò pé ó dára."
+},
+"audio/en/b1edcb325654.mp3": {
+"voice": "en",
+"text": "I think that it's good."
+},
+"audio/yo-a/2b4da32661bc.mp3": {
+"voice": "yo-a",
+"text": "Kí ni èrò yín?"
+},
+"audio/en/0bd735a843be.mp3": {
+"voice": "en",
+"text": "What is your opinion?"
+},
+"audio/yo-a/7b4070b874ac.mp3": {
+"voice": "yo-a",
+"text": "nítorí pé"
+},
+"audio/yo-a/56a4e24071e5.mp3": {
+"voice": "yo-a",
+"text": "Mo gbà."
+},
+"audio/yo-a/51781e2cd783.mp3": {
+"voice": "yo-a",
+"text": "Mi ò gbà."
+},
+"audio/en/6e6c2b11dea1.mp3": {
+"voice": "en",
+"text": "I don't agree."
+},
+"audio/yo-a/94c5a084fedc.mp3": {
+"voice": "yo-a",
+"text": "Òótọ́ ni."
+},
+"audio/en/ed0cc1ef765e.mp3": {
+"voice": "en",
+"text": "That's true."
+},
+"audio/yo-a/39451ee2864f.mp3": {
+"voice": "yo-a",
+"text": "bóyá"
+},
+"audio/yo-a/61bb0410f355.mp3": {
+"voice": "yo-a",
+"text": "Ó rọrùn."
+},
+"audio/en/4e68e511a24a.mp3": {
+"voice": "en",
+"text": "It's easy."
+},
+"audio/yo-a/4bf24a6eff68.mp3": {
+"voice": "yo-a",
+"text": "Ó le."
+},
+"audio/en/36221cc33a8d.mp3": {
+"voice": "en",
+"text": "It's hard."
+},
+"audio/yo-a/95a2320bf319.mp3": {
+"voice": "yo-a",
+"text": "Ó ṣe pàtàkì."
+},
+"audio/en/3a260963a70c.mp3": {
+"voice": "en",
+"text": "It's important."
+},
+"audio/yo-a/8343cf7fbe1c.mp3": {
+"voice": "yo-a",
+"text": "Mo fẹ́ràn Ìbàdàn ju Èkó lọ."
+},
+"audio/en/6798cdb1f696.mp3": {
+"voice": "en",
+"text": "I like Ibadan more than Lagos."
+},
+"audio/yo-a/a6e8614428f1.mp3": {
+"voice": "yo-a",
+"text": "Mo rò pé Yorùbá le díẹ̀, ṣùgbọ́n mo fẹ́ràn rẹ̀."
+},
+"audio/en/1163b44d7a5a.mp3": {
+"voice": "en",
+"text": "I think Yoruba is a bit hard, but I like it."
+},
+"audio/yo-a/bfa854a29d0d.mp3": {
+"voice": "yo-a",
+"text": "Mi ò gbà, nítorí pé ó wọ́n jù."
+},
+"audio/en/5685a1a165ab.mp3": {
+"voice": "en",
+"text": "I don't agree, because it's too expensive."
+},
+"audio/yo-a/01083a15f283.mp3": {
+"voice": "yo-a",
+"text": "Bóyá òjò máa rọ̀ ní ọ̀la."
+},
+"audio/en/a0a297c83404.mp3": {
+"voice": "en",
+"text": "Maybe it will rain tomorrow."
+},
+"audio/yo-a/b35c534c1aae.mp3": {
+"voice": "yo-a",
+"text": "Ó ṣe pàtàkì láti kọ́ Yorùbá."
+},
+"audio/en/c0d55418c745.mp3": {
+"voice": "en",
+"text": "It's important to learn Yoruba."
+},
+"audio/yo-a/66951b6154e4.mp3": {
+"voice": "yo-a",
+"text": "Kí ni èrò yín nípa oúnjẹ yìí?"
+},
+"audio/en/ed026b5ae445.mp3": {
+"voice": "en",
+"text": "Ask me what I think about this food."
+},
+"audio/yo-a/bd88326fab9d.mp3": {
+"voice": "yo-a",
+"text": "Mo rò pé ó rọrùn láti gbé ní Ìbàdàn ju Èkó lọ."
+},
+"audio/en/ec4b376e5d0e.mp3": {
+"voice": "en",
+"text": "I think it's easier to live in Ibadan than in Lagos."
+},
+"audio/yo-a/f5d51b89fa70.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ ti lọ sí Nàìjíríà rí?"
+},
+"audio/yo-a/4f8991e09a5a.mp3": {
+"voice": "yo-a",
+"text": "Bẹ́ẹ̀ ni, mo lọ ní ọdún tó kọjá. Ìgbà àkọ́kọ́ mi nìyẹn."
+},
+"audio/yo-a/6f013af3ebe4.mp3": {
+"voice": "yo-a",
+"text": "Báwo ni ìrìn-àjò náà?"
+},
+"audio/yo-a/91f33f747dfc.mp3": {
+"voice": "yo-a",
+"text": "Mo gbádùn rẹ̀ gan-an! Nígbà tí mo dé Èkó, ẹ̀gbọ́n mi wá pàdé mi, lẹ́yìn náà a lọ sí Ìbàdàn."
+},
+"audio/yo-a/91d3aed176e6.mp3": {
+"voice": "yo-a",
+"text": "ìrìn-àjò"
+},
+"audio/en/ca7db08246ee.mp3": {
+"voice": "en",
+"text": "journey, or trip"
+},
+"audio/en/926d1ad049e9.mp3": {
+"voice": "en",
+"text": "Have you ever been to Nigeria?"
+},
+"audio/yo-a/c5eb08173b45.mp3": {
+"voice": "yo-a",
+"text": "ọdún tó kọjá"
+},
+"audio/yo-a/d69df8e6169d.mp3": {
+"voice": "yo-a",
+"text": "ìgbà àkọ́kọ́"
+},
+"audio/en/dafae8076142.mp3": {
+"voice": "en",
+"text": "the first time"
+},
+"audio/yo-a/3590f26cd1ce.mp3": {
+"voice": "yo-a",
+"text": "Mo dé Èkó ní alẹ́."
+},
+"audio/en/d204fb2bdb02.mp3": {
+"voice": "en",
+"text": "I arrived in Lagos at night."
+},
+"audio/yo-a/8f62dd6168d4.mp3": {
+"voice": "yo-a",
+"text": "nígbà tí"
+},
+"audio/en/56336fbe289a.mp3": {
+"voice": "en",
+"text": "when, as in \"when I arrived\""
+},
+"audio/yo-a/d8a697849d80.mp3": {
+"voice": "yo-a",
+"text": "Mo gbádùn rẹ̀."
+},
+"audio/en/791b9e282123.mp3": {
+"voice": "en",
+"text": "I enjoyed it."
+},
+"audio/en/cb001fdf78f7.mp3": {
+"voice": "en",
+"text": "How was the trip?"
+},
+"audio/yo-a/59cb53800016.mp3": {
+"voice": "yo-a",
+"text": "A lọ sí Ìbàdàn."
+},
+"audio/en/a2afc1e080d2.mp3": {
+"voice": "en",
+"text": "We went to Ibadan."
+},
+"audio/yo-a/4257becce751.mp3": {
+"voice": "yo-a",
+"text": "Mi ò tíì lọ."
+},
+"audio/en/54209312b2b8.mp3": {
+"voice": "en",
+"text": "I haven't gone yet."
+},
+"audio/yo-a/cd2a213fd229.mp3": {
+"voice": "yo-a",
+"text": "Mo lọ sí Abẹ́òkúta ní ọ̀sẹ̀ tó kọjá."
+},
+"audio/en/af08cc2a73c6.mp3": {
+"voice": "en",
+"text": "I went to Abeokuta last week."
+},
+"audio/yo-a/9e8bbf18566e.mp3": {
+"voice": "yo-a",
+"text": "Mi ò tíì lọ sí Ìbàdàn rí."
+},
+"audio/en/ed7fc3b14188.mp3": {
+"voice": "en",
+"text": "I have never been to Ibadan."
+},
+"audio/yo-a/e640339efc6f.mp3": {
+"voice": "yo-a",
+"text": "Nígbà tí mo dé, ebi ń pa mí gan-an."
+},
+"audio/en/6b65d022d6a0.mp3": {
+"voice": "en",
+"text": "When I arrived, I was very hungry."
+},
+"audio/yo-a/784b7699ad6b.mp3": {
+"voice": "yo-a",
+"text": "A jẹ iyán àti ọbẹ̀ ẹ̀gúsí, mo sì gbádùn rẹ̀."
+},
+"audio/en/7240f0f04623.mp3": {
+"voice": "en",
+"text": "We ate pounded yam and egusi soup, and I enjoyed it."
+},
+"audio/yo-a/05feb8553835.mp3": {
+"voice": "yo-a",
+"text": "Ìgbà àkọ́kọ́ mi ní ọjà náà nìyẹn."
+},
+"audio/en/bcd512e97ff8.mp3": {
+"voice": "en",
+"text": "That was my first time at that market."
+},
+"audio/yo-a/96e6c5e629e5.mp3": {
+"voice": "yo-a",
+"text": "Nígbà tí mo rí ìyá mi, inú mi dùn gan-an."
+},
+"audio/en/0a49f83e8278.mp3": {
+"voice": "en",
+"text": "When I saw my mother, I was very happy."
+},
+"audio/yo-a/973ac039775d.mp3": {
+"voice": "yo-a",
+"text": "Lẹ́yìn náà, a padà sílé, a sì sinmi."
+},
+"audio/en/0dd8d34e8053.mp3": {
+"voice": "en",
+"text": "After that, we returned home, and we rested."
+},
+"audio/yo-a/cab4333de2bd.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ẹ ràn mí lọ́wọ́. Mo ti sọnù."
+},
+"audio/yo-a/5099ad2da9a8.mp3": {
+"voice": "yo-a",
+"text": "Ẹ pẹ̀lẹ́. Ibo ni ẹ ń lọ?"
+},
+"audio/yo-a/cfdac0e21a22.mp3": {
+"voice": "yo-a",
+"text": "Mo ń wá ilé ìtura mi, ṣùgbọ́n mi ò mọ ọ̀nà. Fóònù mi sì ti sọnù."
+},
+"audio/yo-a/cb0c005b9025.mp3": {
+"voice": "yo-a",
+"text": "Kò sí wàhálà. Kò jìnnà. Ẹ jẹ́ ká lọ, mo máa mú yín dé ibẹ̀."
+},
+"audio/yo-a/743132ab9976.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ràn mí lọ́wọ́."
+},
+"audio/en/f97a9f516e48.mp3": {
+"voice": "en",
+"text": "Help me."
+},
+"audio/yo-a/e674b8948007.mp3": {
+"voice": "yo-a",
+"text": "Mo ti sọnù."
+},
+"audio/yo-a/f73283e831aa.mp3": {
+"voice": "yo-a",
+"text": "Mi ò mọ ọ̀nà."
+},
+"audio/en/33a0ffc5789d.mp3": {
+"voice": "en",
+"text": "I don't know the way."
+},
+"audio/yo-a/38a55e45abf5.mp3": {
+"voice": "yo-a",
+"text": "ọ̀nà"
+},
+"audio/en/ab15fd2c4b57.mp3": {
+"voice": "en",
+"text": "road, or way"
+},
+"audio/yo-a/6cba1f7f6872.mp3": {
+"voice": "yo-a",
+"text": "ilé ìtura"
+},
+"audio/en/fffde48e01dd.mp3": {
+"voice": "en",
+"text": "hotel"
+},
+"audio/yo-a/8900300a084f.mp3": {
+"voice": "yo-a",
+"text": "fóònù"
+},
+"audio/en/30a9310d9ddb.mp3": {
+"voice": "en",
+"text": "phone"
+},
+"audio/yo-a/82ea7cf7bd7d.mp3": {
+"voice": "yo-a",
+"text": "Fóònù mi ti sọnù."
+},
+"audio/en/71dfbf8d9d65.mp3": {
+"voice": "en",
+"text": "My phone is lost."
+},
+"audio/yo-a/7c5a118530a3.mp3": {
+"voice": "yo-a",
+"text": "Mo nílò dókítà."
+},
+"audio/en/074c7ecdfbdb.mp3": {
+"voice": "en",
+"text": "I need a doctor."
+},
+"audio/yo-a/9684702f9ef1.mp3": {
+"voice": "yo-a",
+"text": "ọlọ́pàá"
+},
+"audio/en/04ac9b7e8ad5.mp3": {
+"voice": "en",
+"text": "police"
+},
+"audio/yo-a/52353aa98f13.mp3": {
+"voice": "yo-a",
+"text": "Kò sí wàhálà."
+},
+"audio/en/0062266cdacc.mp3": {
+"voice": "en",
+"text": "No problem. Literally: there's no trouble."
+},
+"audio/yo-a/88f354137c16.mp3": {
+"voice": "yo-a",
+"text": "Ṣé ẹ lè ràn mí lọ́wọ́?"
+},
+"audio/yo-a/51b7250e2fa5.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ṣé ẹ lè ràn mí lọ́wọ́? Mo ti sọnù."
+},
+"audio/en/4ca3b63483f5.mp3": {
+"voice": "en",
+"text": "Please, can you help me? I'm lost."
+},
+"audio/yo-a/7ef4af4ac5d5.mp3": {
+"voice": "yo-a",
+"text": "Mo ń wá ilé ìtura mi. Ṣé ó jìnnà?"
+},
+"audio/en/7a60f19d444b.mp3": {
+"voice": "en",
+"text": "I'm looking for my hotel. Is it far?"
+},
+"audio/yo-a/7cc813efdf6a.mp3": {
+"voice": "yo-a",
+"text": "Owó mi ti sọnù, mi ò sì mọ ọ̀nà."
+},
+"audio/en/b813f55537c6.mp3": {
+"voice": "en",
+"text": "My money is lost, and I don't know the way."
+},
+"audio/yo-a/baeeb16a3bda.mp3": {
+"voice": "yo-a",
+"text": "Ara ọ̀rẹ́ mi ò yá. A nílò dókítà nísinsìnyí."
+},
+"audio/en/1ac94986617b.mp3": {
+"voice": "en",
+"text": "My friend is not well. We need a doctor now."
+},
+"audio/yo-a/f5efd906ded2.mp3": {
+"voice": "yo-a",
+"text": "Ẹ jọ̀ọ́, ibo ni ọlọ́pàá wà?"
+},
+"audio/en/e9bd4226e63b.mp3": {
+"voice": "en",
+"text": "Please, where are the police?"
+},
+"audio/yo-a/5aaf30982855.mp3": {
+"voice": "yo-a",
+"text": "Mo nílò fóònù. Mo fẹ́ pe ẹ̀gbọ́n mi."
+},
+"audio/en/1d01511af38d.mp3": {
+"voice": "en",
+"text": "I need a phone. I want to call my older sibling."
+},
+"audio/yo-a/a3a0285f3632.mp3": {
+"voice": "yo-a",
+"text": "Ẹ ṣé gan-an. Mo ń kọ́ Yorùbá, mo sì fẹ́ràn rẹ̀ gan-an."
+},
+"audio/en/c19a8e120774.mp3": {
+"voice": "en",
+"text": "Thank you very much. I'm learning Yoruba, and I like it very much."
+}
+}
