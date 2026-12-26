@@ -37,7 +37,10 @@ def commons(query, n, relevance=False):
         "action": "query", "format": "json", "generator": "search", "gsrsearch": query + " filetype:bitmap|video", "gsrnamespace": 6, "gsrlimit": 40,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
     out = []
-    for p in (get_json(api).get("query", {}).get("pages", {}) or {}).values():
+    data = get_json(api)
+    if "error" in data:  # the API can refuse inside a 200 answer
+        raise RuntimeError(str(data["error"])[:160])
+    for p in (data.get("query", {}).get("pages", {}) or {}).values():
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata") or {}
         lic = (meta.get("LicenseShortName") or {}).get("value", "")

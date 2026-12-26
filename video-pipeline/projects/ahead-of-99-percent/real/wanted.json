@@ -1,10 +1,6 @@
 {"commons": [
- {"name": "steps", "query": "stone steps", "n": 8, "order": "relevance"},
- {"name": "stairs", "query": "outdoor staircase sky", "n": 8, "order": "relevance"},
- {"name": "stairway", "query": "long stairway", "n": 8, "order": "relevance"},
- {"name": "concrete", "query": "concrete stairs", "n": 6, "order": "relevance"},
- {"name": "climb", "query": "person climbing stairs", "n": 8, "order": "relevance"},
- {"name": "walk", "query": "silhouette walking", "n": 8, "order": "relevance"},
- {"name": "sil", "query": "silhouette people", "n": 8, "order": "relevance"},
- {"name": "down", "query": "walking down stairs", "n": 6, "order": "relevance"}
+ {"name": "walk", "query": "silhouette person walking", "n": 8, "order": "relevance"},
+ {"name": "sil", "query": "silhouettes people sunset", "n": 8, "order": "relevance"},
+ {"name": "ped", "query": "pedestrians backlit", "n": 6, "order": "relevance"},
+ {"name": "stair", "query": "stairs silhouette", "n": 8, "order": "relevance"}
 ]}
