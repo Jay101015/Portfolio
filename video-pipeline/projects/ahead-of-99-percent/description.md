@@ -8,18 +8,15 @@ Other options:
 
 # Thumbnail
 
-Three options in private/thumbs/, made from free-licence photos (real/, credits in real/sources.json; real/make_thumbs.py
-builds them). pick-sheet.png shows them side by side and at phone size:
-1. "99 STOP HERE. 1 GETS THIS." Commuters at King's Cross in grey, a pile of gold bars beside them.
-2. "99 GAVE UP. 1 DIDN'T." The same commuters, and one figure leaping over two gold bars.
-3. "99 MISS THIS. 1 DOESN'T." The gold bars alone.
+Two options in private/thumbs/, each on one real staircase photo (real/, credits in real/sources.json;
+real/make_thumbs.py builds them). pick-sheet.png shows both side by side and at phone size. Neither reuses the
+last video's layout (Jeffrey, 26 Dec: "stop trying to copy the thumbnail from the last vid").
+A. "ONLY 1% GET HERE" / "99% STOP". Real stone steps in silhouette against a gold sky, one figure leaping on the top step.
+B. "WHICH ONE ARE YOU?" Six real people in silhouette climbing a staircase, gold light at the top.
 
-4. The steps (Jeffrey, 25 Dec: "I like the idea of the steps"): "99 STOP HERE. 1 GETS THIS." Five dark steps, real
-   figures in silhouette on the lower four, one leaping at the top beside two gold bars. 5 is the same picture with
-   "99 TURN BACK." Both use only CC0 and public-domain photos, so no credit line is needed (real/make_steps_thumb.py).
-
-Options 1 and 2 use a CC BY-SA photo, so this line goes in the description if one of them is used:
-Thumbnail photo: "Commuters walking past a train at London Kings Cross" by Will Melbourne, CC BY-SA 4.0, via Wikimedia Commons (cropped, in grey).
+Each photo needs its credit line in the description:
+A. Thumbnail photo: "5 remnants of stairs at junagadh" by Sneha G Gupta, CC BY-SA 4.0, via Wikimedia Commons (cropped and edited).
+B. Thumbnail photo: "Staircase Silhouette" by Randy Robertson, CC BY 2.0, via Wikimedia Commons (cropped and tinted).
 
 # Description
 

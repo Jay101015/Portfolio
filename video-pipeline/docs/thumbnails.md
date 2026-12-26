@@ -75,6 +75,10 @@ Three more rules are yours to keep. The command cannot check them.
 
 - No picture made by AI. The `real/` folder and its licence list are there to keep those out.
 - No drawing of Jeffrey.
+- A new video gets its own picture, layout and wording. Never rebuild the last video's thumbnail with new words
+  (Jeffrey, 26 Dec 2026: "stop trying to copy the thumbnail from the last vid"). What carries over is the feeling
+  of missing out, not the white band or the "X HERE. Y THIS." line.
+- No art drawn in code (Jeffrey, 25 Dec 2026: "your drawings are bad"). Build on a real photo.
 - No personal balance or holding as the figure.
 - The viewer must feel they are missing out (Jeffrey, 22 Dec 2026: "really interesting, they need to give people
   FOMO"). A thumbnail that only restates the title, or that reads as a neat chart, fails. Show what the viewer is
