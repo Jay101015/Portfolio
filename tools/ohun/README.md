@@ -25,6 +25,10 @@ Ask/Tell/Say/Answer is spoken with no lead-in. `note:` is shown on screen only.
 
 ## Voices and licences
 
-- Yorùbá: `facebook/mms-tts-yor` (Meta MMS, CC-BY-NC 4.0, non-commercial). Synthetic, trained on native
-  recordings, driven by the tone marks in the script, so the script must be fully tone-marked.
+- Yorùbá: most clips are `naijaml/f5-tts-yoruba` (F5-TTS, CC-BY-NC, non-commercial), voice-cloned from that
+  repo's `male_1_greeting.wav` sample; the rest are `facebook/mms-tts-yor` (Meta MMS, CC-BY-NC 4.0). Both are
+  synthetic and driven by the tone marks, so the script must be fully tone-marked. Each clip was transcribed
+  back with `facebook/mms-1b-all`; `audio_qa.json` records the engine and error score per clip, and `build.py`
+  marks phrases scoring above 0.45 as `unsure` (the app shows a warning on them). The F5 pass was run from a
+  scratch script and is not part of `synth.py`.
 - Spanish: Piper `es_MX-ald-medium` and `es_MX-claude-high`. English narrator: Piper `en_US-lessac-medium`.
