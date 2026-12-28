@@ -1,7 +1,1 @@
-{"commons": [
- {"name": "justeat", "query": "Just Eat", "n": 5, "order": "relevance"},
- {"name": "chippy", "query": "fish and chips takeaway", "n": 5, "order": "relevance"},
- {"name": "parcel", "query": "Royal Mail parcel", "n": 5, "order": "relevance"},
- {"name": "monzo", "query": "Monzo card", "n": 5, "order": "relevance"},
- {"name": "coins", "query": "pound coins", "n": 5, "order": "relevance"}
-]}
+{"commons": []}
