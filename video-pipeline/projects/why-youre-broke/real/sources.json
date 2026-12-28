@@ -142,17 +142,6 @@
   "w": 1366,
   "h": 741
  },
- "deliveroo-04.webm": {
-  "title": "File:Sytze vs Deliveroo - PvdA 2018.webm",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sytze_vs_Deliveroo_-_PvdA_2018.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "page": "https://commons.wikimedia.org/wiki/File:Sytze_vs_Deliveroo_-_PvdA_2018.webm",
-  "mime": "video/webm",
-  "licence": "CC BY 3.0",
-  "author": "Partij van de Arbeid (PvdA)",
-  "date": "2018-06-28",
-  "w": 1920,
-  "h": 1080
- },
  "deliveroo-05.jpg": {
   "title": "File:Reuni\u00f3n con representantes de los trabajadores de Deliveroo (05).jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Reuni%C3%B3n_con_representantes_de_los_trabajadores_de_Deliveroo_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -240,5 +229,60 @@
   "date": "2016-05-07",
   "w": 3000,
   "h": 4000
+ },
+ "parcel-01.jpg": {
+  "title": "File:Royal Mail parcel locker - geograph.org.uk - 8330307.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Royal_Mail_parcel_locker_-_geograph.org.uk_-_8330307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_parcel_locker_-_geograph.org.uk_-_8330307.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Sutcliffe",
+  "date": "2026-05-28",
+  "w": 1600,
+  "h": 1067
+ },
+ "parcel-02.jpg": {
+  "title": "File:Royal Mail parcel lockers - geograph.org.uk - 8391859.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Royal_Mail_parcel_lockers_-_geograph.org.uk_-_8391859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_parcel_lockers_-_geograph.org.uk_-_8391859.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Sutcliffe",
+  "date": "2026-08-22",
+  "w": 1600,
+  "h": 1072
+ },
+ "parcel-03.jpg": {
+  "title": "File:Royal Mail parcel lockers - geograph.org.uk - 8426942.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Royal_Mail_parcel_lockers_-_geograph.org.uk_-_8426942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_parcel_lockers_-_geograph.org.uk_-_8426942.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Sutcliffe",
+  "date": "2026-10-06",
+  "w": 1600,
+  "h": 1067
+ },
+ "parcel-04.jpg": {
+  "title": "File:Royal Mail parcel office, Bradford - geograph.org.uk - 6356063.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Royal_Mail_parcel_office%2C_Bradford_-_geograph.org.uk_-_6356063.jpg/1920px-Royal_Mail_parcel_office%2C_Bradford_-_geograph.org.uk_-_6356063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_parcel_office,_Bradford_-_geograph.org.uk_-_6356063.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "habiloid",
+  "date": "2019-12-31",
+  "w": 2000,
+  "h": 1061
+ },
+ "parcel-05.jpg": {
+  "title": "File:Royal Mail Solar-powered Parcel Postbox.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Royal_Mail_Solar-powered_Parcel_Postbox.jpg/1920px-Royal_Mail_Solar-powered_Parcel_Postbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Mail_Solar-powered_Parcel_Postbox.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC0",
+  "author": "Anders Baggibyr",
+  "date": "2025-11-29 10:47:29",
+  "w": 2862,
+  "h": 3816
  }
 }
