@@ -1,0 +1,10 @@
+{"commons": [
+ {"name": "coffee", "query": "takeaway coffee cup", "n": 6, "order": "relevance"},
+ {"name": "takeaway", "query": "takeaway food box", "n": 6, "order": "relevance"},
+ {"name": "parcel", "query": "delivery parcels doorstep", "n": 6, "order": "relevance"},
+ {"name": "bags", "query": "shopping bags", "n": 6, "order": "relevance"},
+ {"name": "car", "query": "luxury sports car street", "n": 6, "order": "relevance"},
+ {"name": "phone", "query": "smartphone in hand", "n": 6, "order": "relevance"},
+ {"name": "coins", "query": "coins jar savings", "n": 6, "order": "relevance"},
+ {"name": "card", "query": "contactless card payment", "n": 6, "order": "relevance"}
+]}
