@@ -1,14 +1,9 @@
 {"commons": [
- {"name": "costa", "query": "Costa Coffee cup", "n": 6, "order": "relevance"},
- {"name": "greggs", "query": "Greggs shop", "n": 6, "order": "relevance"},
- {"name": "deliveroo", "query": "Deliveroo rider", "n": 6, "order": "relevance"},
- {"name": "mealdeal", "query": "Tesco Express", "n": 6, "order": "relevance"},
- {"name": "parcel", "query": "Amazon parcel", "n": 6, "order": "relevance"},
- {"name": "coins", "query": "pound coins", "n": 6, "order": "relevance"},
- {"name": "flats", "query": "London apartment block new", "n": 6, "order": "relevance"},
- {"name": "highstreet", "query": "Oxford Street shoppers", "n": 6, "order": "relevance"},
- {"name": "card", "query": "contactless payment", "n": 6, "order": "relevance"},
- {"name": "banking", "query": "banking app smartphone", "n": 6, "order": "relevance"},
- {"name": "pret", "query": "Pret a Manger", "n": 4, "order": "relevance"},
- {"name": "holiday", "query": "beach holiday resort", "n": 4, "order": "relevance"}
+ {"name": "costa", "query": "Costa Coffee cup", "n": 5, "order": "relevance"},
+ {"name": "greggs", "query": "Greggs", "n": 5, "order": "relevance"},
+ {"name": "deliveroo", "query": "Deliveroo", "n": 5, "order": "relevance"},
+ {"name": "tesco", "query": "Tesco Express", "n": 5, "order": "relevance"},
+ {"name": "parcel", "query": "Amazon parcel", "n": 5, "order": "relevance"},
+ {"name": "coins", "query": "pound coins", "n": 5, "order": "relevance"},
+ {"name": "highstreet", "query": "Oxford Street", "n": 5, "order": "relevance"}
 ]}
