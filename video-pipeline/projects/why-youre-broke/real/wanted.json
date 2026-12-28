@@ -1,8 +1,0 @@
-{"commons": [
- {"name": "harrods", "query": "Harrods", "n": 3, "order": "relevance"},
- {"name": "mall", "query": "Westfield London shopping centre", "n": 3, "order": "relevance"},
- {"name": "pub", "query": "pub interior England", "n": 3, "order": "relevance"},
- {"name": "tube", "query": "London Underground ticket barriers", "n": 3, "order": "relevance"},
- {"name": "till", "query": "Tesco self checkout", "n": 3, "order": "relevance"},
- {"name": "beach", "query": "Bournemouth beach summer", "n": 3, "order": "relevance"}
-]}
