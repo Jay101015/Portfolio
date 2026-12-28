@@ -1,9 +1,7 @@
 {"commons": [
- {"name": "costa", "query": "Costa Coffee cup", "n": 5, "order": "relevance"},
- {"name": "greggs", "query": "Greggs", "n": 5, "order": "relevance"},
- {"name": "deliveroo", "query": "Deliveroo", "n": 5, "order": "relevance"},
- {"name": "tesco", "query": "Tesco Express", "n": 5, "order": "relevance"},
- {"name": "parcel", "query": "Amazon parcel", "n": 5, "order": "relevance"},
- {"name": "coins", "query": "pound coins", "n": 5, "order": "relevance"},
- {"name": "highstreet", "query": "Oxford Street", "n": 5, "order": "relevance"}
+ {"name": "justeat", "query": "Just Eat", "n": 5, "order": "relevance"},
+ {"name": "chippy", "query": "fish and chips takeaway", "n": 5, "order": "relevance"},
+ {"name": "parcel", "query": "Royal Mail parcel", "n": 5, "order": "relevance"},
+ {"name": "monzo", "query": "Monzo card", "n": 5, "order": "relevance"},
+ {"name": "coins", "query": "pound coins", "n": 5, "order": "relevance"}
 ]}
