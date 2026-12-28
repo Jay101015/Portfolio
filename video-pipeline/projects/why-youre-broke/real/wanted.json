@@ -1,8 +1,8 @@
 {"commons": [
- {"name": "monzo", "query": "Monzo bank card", "n": 4, "order": "relevance"},
- {"name": "coins", "query": "one pound coin", "n": 4, "order": "relevance"},
- {"name": "car", "query": "Range Rover Evoque", "n": 4, "order": "relevance"},
- {"name": "holiday", "query": "Jet2 Boeing", "n": 4, "order": "relevance"},
- {"name": "flats", "query": "new flats London", "n": 4, "order": "relevance"},
- {"name": "justeat", "query": "Just Eat delivery", "n": 4, "order": "relevance"}
+ {"name": "harrods", "query": "Harrods", "n": 3, "order": "relevance"},
+ {"name": "mall", "query": "Westfield London shopping centre", "n": 3, "order": "relevance"},
+ {"name": "pub", "query": "pub interior England", "n": 3, "order": "relevance"},
+ {"name": "tube", "query": "London Underground ticket barriers", "n": 3, "order": "relevance"},
+ {"name": "till", "query": "Tesco self checkout", "n": 3, "order": "relevance"},
+ {"name": "beach", "query": "Bournemouth beach summer", "n": 3, "order": "relevance"}
 ]}
