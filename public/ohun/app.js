@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- state ---------- */
 const KEY = 'ohun:v1';
-const S = Object.assign({ lang: 'yo', done: {}, srs: {}, watch: {}, quiz: [], slow: false, hide: false, pace: 1 },
+const S = Object.assign({ lang: 'yo', done: {}, srs: {}, watch: {}, quiz: [], slow: false, hide: false, pace: 1, pos: {} },
   JSON.parse(localStorage.getItem(KEY) || '{}'));
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 const courses = {};
@@ -28,14 +28,19 @@ player.preload = 'auto';
 let endPlay = null;
 function play(src, rate = 1) {
   stopAudio();
+  if (!src) return Promise.resolve();
   return new Promise(res => {
     endPlay = res;
+    player.loop = false;
     player.src = src;
     player.playbackRate = rate;
     player.onended = player.onerror = () => { endPlay = null; res(); };
     player.play().catch(() => { endPlay = null; res(); });
   });
 }
+const SILENCE = 'audio/silence.mp3';
+/* silent audio during answer pauses keeps the lesson running when the phone screen is locked */
+function hush() { player.loop = true; player.src = SILENCE; player.playbackRate = 1; player.onended = player.onerror = null; player.play().catch(() => {}); }
 function stopAudio() { player.pause(); if (endPlay) { const r = endPlay; endPlay = null; r(); } }
 const durs = {};
 function duration(src) {
@@ -226,7 +231,7 @@ views.home = async () => {
       ${u.lessons.map(l => `<a class="lesson ${isDone(l) ? 'done' : ''}" href="#/lesson/${l.id}">
         <span class="num">${isDone(l) ? '✓' : l.n}</span><span><span class="t">${esc(l.title)}</span><br><span class="mut small">${esc(l.goal)}</span></span></a>`).join('')}`).join('')}
     <p class="mut small" style="margin-top:28px">Progress is saved in this browser only.
-      ${c.lang === 'yo' ? 'Yorùbá audio is a synthetic voice (Meta MMS) trained on native-speaker recordings; it follows the written tone marks but is not a human recording. Check anything important with a native speaker.' : 'Spanish audio uses Piper neural voices (Mexican Spanish).'}</p>`;
+      ${c.lang === 'yo' ? 'Yorùbá audio is synthetic (F5-TTS and Meta MMS voices built from native-speaker recordings); it follows the written tone marks but is not a human recording. Phrases marked △ did not pass the automatic check. Confirm anything important with a native speaker.' : 'Spanish audio uses Piper neural voices (Mexican Spanish).'}</p>`;
 };
 
 views.lesson = async id => {
@@ -247,12 +252,21 @@ views.lesson = async id => {
     <div class="card">${lesson.items.filter(i => i.k === 'N').map(i => phraseRow(i)).join('')}</div>
     <h2>Put it together</h2>
     <div class="card">${lesson.items.filter(i => i.k === 'C').map(i => phraseRow(i)).join('')}</div>`;
-  $('#start').onclick = () => runSession(c, lesson);
+  const at = S.pos[lesson.id];
+  if (at) {
+    $('#start').textContent = '▶ Resume where you left off';
+    $('#start').insertAdjacentHTML('afterend', ' <button class="btn" id="restart">Start over</button>');
+    $('#restart').onclick = () => { delete S.pos[lesson.id]; save(); runSession(c, lesson); };
+  }
+  $('#start').onclick = () => runSession(c, lesson, at);
 };
 
-function runSession(c, lesson) {
+function runSession(c, lesson, from) {
   const steps = buildSession(c, lesson), box = $('#playerBox');
-  let i = 0, paused = false, token = 0, alive = true;
+  let i = Math.min(from || 0, steps.length - 1), paused = false, token = 0, alive = true, lock = null;
+  const wake = async () => { try { if (alive && navigator.wakeLock && document.visibilityState === 'visible') lock = await navigator.wakeLock.request('screen'); } catch (e) {} };
+  const onVis = () => wake();
+  wake(); document.addEventListener('visibilitychange', onVis);
   box.innerHTML = `<div class="stage" id="stage" aria-live="polite"></div>
     <div class="bar"><i id="prog"></i></div>
     <div class="controls">
@@ -293,11 +307,12 @@ function runSession(c, lesson) {
     const tk = ++token;
     while (alive && tk === token && i < steps.length) {
       const s = steps[i];
+      if (s.start && S.pos[lesson.id] !== i) { S.pos[lesson.id] = i; save(); }
       $('#prog').style.width = (100 * i / steps.length) + '%';
       for (let k = 1; k <= 4; k++) { const n = steps[i + k]; if (n && (n.a || n.forA)) warm(n.a || n.forA); }
       if (s.kind === 'narr') { show(s, !!s.it); await play(s.a); }
       else if (s.kind === 'say') { show(s, true); await play(s.a, (s.rate || 1) * (S.slow ? 0.85 : 1)); await sleep((s.gap || 150) * S.pace, tk); }
-      else if (s.kind === 'wait') { show(s, !!s.it); const d = await duration(s.forA); await sleep((d * s.mul + s.add * S.pace) * 1000 * (S.slow ? 1.15 : 1), tk, true); }
+      else if (s.kind === 'wait') { show(s, !!s.it); const d = s.forA ? await duration(s.forA) : 2; if (tk !== token || !alive) return; hush(); await sleep((d * s.mul + s.add * S.pace) * 1000 * (S.slow ? 1.15 : 1), tk, true); if (tk === token && alive) player.pause(); }
       if (tk !== token || !alive) return;
       while (paused && tk === token && alive) await new Promise(r => setTimeout(r, 120));
       if (tk !== token || !alive) return;
@@ -317,7 +332,7 @@ function runSession(c, lesson) {
     paused = !paused; $('#pp').textContent = paused ? '▶' : '⏸'; $('#pp').setAttribute('aria-label', paused ? 'Resume' : 'Pause');
     if (paused) stopAudio(); else { token++; loop(); }
   };
-  const stepSecs = async s => s.kind === 'wait' ? (await duration(s.forA)) * s.mul + s.add * S.pace : (await duration(s.a)) / (s.rate || 1) + (s.kind === 'say' ? (s.gap || 150) * S.pace / 1000 : 0);
+  const stepSecs = async s => s.kind === 'wait' ? (s.forA ? await duration(s.forA) : 2) * s.mul + s.add * S.pace : (s.a ? await duration(s.a) : 0) / (s.rate || 1) + (s.kind === 'say' ? (s.gap || 150) * S.pace / 1000 : 0);
   let seeking = false;
   const seek = async dir => {
     if (seeking) return;
@@ -339,6 +354,8 @@ function runSession(c, lesson) {
   $('#pace').onchange = e => { S.pace = +e.target.value; save(); };
   $('#hide').onchange = e => { S.hide = e.target.checked; save(); };
   function finish() {
+    cleanup();
+    delete S.pos[lesson.id];
     S.done[lesson.id] = Date.now();
     lesson.items.forEach(it => { if (!S.srs[it.id]) S.srs[it.id] = { ivl: 0, ease: 2.5, reps: 0, due: Date.now() }; });
     save();
@@ -349,7 +366,21 @@ function runSession(c, lesson) {
       <div class="row" style="justify-content:center"><a class="btn" href="#/cards">Review cards</a>
       ${nx ? `<a class="btn pri" href="#/lesson/${nx.id}">Next lesson →</a>` : ''}</div>`;
   }
-  stopSession = () => { alive = false; token++; stopAudio(); };
+  const cleanup = () => {
+    document.removeEventListener('visibilitychange', onVis);
+    if (lock) { lock.release().catch(() => {}); lock = null; }
+    if (ms) ['play', 'pause', 'seekforward', 'seekbackward', 'nexttrack', 'previoustrack'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) {} });
+  };
+  const ms = navigator.mediaSession;
+  if (ms) {
+    try { ms.metadata = new MediaMetadata({ title: `Lesson ${lesson.n} · ${lesson.title}`, artist: 'Ohùn · ' + c.name }); } catch (e) {}
+    const on = (a, f) => { try { ms.setActionHandler(a, f); } catch (e) {} };
+    on('play', () => { if (paused) $('#pp').click(); });
+    on('pause', () => { if (!paused) $('#pp').click(); });
+    on('seekforward', () => seek(1)); on('seekbackward', () => seek(-1));
+    on('nexttrack', () => jump(1)); on('previoustrack', () => jump(-1));
+  }
+  stopSession = () => { alive = false; token++; stopAudio(); cleanup(); };
   loop();
 }
 
