@@ -1098,3 +1098,32 @@ Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
   One-sheet look: closed as part of 6.
 - One change for the next video: at 0:15 go straight into the first result on a new picture, and move the
   subscribe ask to the strongest moment in the middle.
+
+## why-youre-broke: a talking-head edit (28 Dec 2026; footage, transcript and the edit's code are private)
+- A presenter to camera, nine phone takes, cut to 6:56. The first job outside the whiteboard format: the composition
+  lives in the git-ignored `remotion/src/private/`, the takes in `remotion/public/projects/`, outputs in
+  `projects/why-youre-broke/private/out/`. Nothing of the footage or its words is in the repository.
+- Jeffrey's brief for this look, in his words: black or white text; no b-roll images, only cartoon or stickman
+  drawings; the four small purchases as a sequence on one white page; any colour is green or pink; "I don't like the
+  zooms in, every time there is an illustration"; a take starts when she talks, not on the breath before; no caption
+  for every point; he likes the reason markers; no yellow; no "thanks for watching"; no "Watch next" section.
+  Reference: small white-edged cut-outs beside the speaker, a notepad corner, a white grid title page.
+- After draft 1: "Everything is fine, just tell it stop the zooming in and get rid of why you're broke ... If
+  anything make the black text sharper", then "make the pink more pastel". So for talking-head cuts: no size changes
+  at all (hard punch-ins count as zooming to him, with or without a graphic), no title over the opening shot, pure
+  black text in a medium weight with a tight white edge, pastel pink.
+- What the reviewers moved between rounds: every cut-out in one hand (stickmen, not a second set of line icons); a
+  device that returns (the Payday bar drains in the hook, comes back in reason 5 and is divided on her words); a
+  figure shown on a dial must be the one she says, from its first frame; a notepad never sits empty; left-column
+  text stops at 36% of the width so it stays off her hair; captions file figures written as figures.
+- Sound: phone takes with an 800 Hz hum were cleaned with a comb of narrow notches before the noise remover, each
+  take levelled to the same loudness, and a very quiet noise bed laid under the one-second title pages (digital
+  silence between takes was audible as a hole). Check the last 300 ms of every take for a lip click before a cut.
+- Render lesson: one of the four browser tabs can stall at start. The render still finishes on the other three
+  unless a time limit fires first; a part that takes longer than `--timeout` fails every time. Use a long timeout
+  for long parts, and never put a short `timeoutInMilliseconds` on a font's delayRender.
+- Not built, asked of Jeffrey: new stickman poses for three bare stretches (at a table with a budget sheet, holding
+  a bill and one coin, the coffee figure with a tick); whether the small "you're broke" under "5 reasons" also goes.
+Review: editor 7, animator 7, retention 5.5, director 6 (round 1)
+Review: editor 8, animator 8.5, retention 7, director 8 (round 2; the fixes made after it were not re-scored)
+
