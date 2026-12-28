@@ -15,8 +15,14 @@ Check the title: no series name or episode number (both "Road to £100K Ep." vid
 viewer-question titles with a number reached 500 to 900). The title is the viewer's question or fear with one
 number; Jeffrey's own figures are the proof inside the video.
 
-Check the first two minutes (on test, not proven): the first real answer (a figure the viewer came for) lands by
-0:45, with one teaser before it, not three, and no "where the number comes from" passage before that answer.
+Check the first two minutes (two full curves, 28 Dec 2026: both videos lost about 40 points in the 15 seconds after
+the hook, while the promises were read out): the sentence after the hook is the first piece of content, on a new
+picture. No "I'll show you", no list of promises and nothing about Jeffrey before 0:30. One teaser, not three, and
+it comes after that first piece. A guess-the-number question gets its answer within 10 seconds. A short "where the
+number comes from" passage is fine (it cost 2.5 points).
+
+Check the ask: one reason to subscribe or comment sits at the best-held moment in the middle of the video, not only
+at the end (two videos, 290 engaged viewers, no subscribers and no comments, with the ask where 15% were left).
 
 Look at every drawing too (a frame from each board scene on one sheet): the people in them must match who the
 video is for (one buyer, not a couple, when the script says so).

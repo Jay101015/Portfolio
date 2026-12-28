@@ -31,8 +31,9 @@ one change at a time where possible, so a result can be read.
 | Nvidia's CEO Is Under Investigation (nvidia-400-billion) | 8:29 | 2026-11-12 | 18 views, 17 engaged (16 days) | 2:57, 34.9%; 41% at 0:51, then flat ~30 to 35% to the end | not pushed at all: the best-held long video and the least seen. 2 Shorts: 32 and 21 views |
 | The Cheapest Way to Retire a Millionaire in the UK (retire-a-millionaire-uk, one sheet) | 7:13 | 2026-11-29 | 538 views, 169 engaged, 3 comments (day 8); 1.2k impressions, 8.0% CTR, 97.7% browse (day 3, Studio) | 53% at 0:30 ("above typical"), 45% at 0:44, ~20% flat from about 2:50 to 6:50 | first one-sheet video: no title card, no recap run, his character on the chart; no Shorts posted yet |
 | 35% Down on Crypto and I Did Nothing (Road to £100K Ep. 2, road-to-100k-ep2, phone on white) | 5:50 | 2026-12-13 | 24 views, 7 engaged, 5 likes (day 8) | 0:50, 14.4% | second personal-series video: like Ep. 1 (23 views in 7 weeks) it was not pushed; 3 Shorts cut, 2 posted 14 Dec |
-| 7,730 People in the UK Did This. Why Haven't You? (isa-millionaires, phone on white) | 7:49 | 2026-12-17 | 446 views, 7 likes, 0 comments (day 4, live); analytics so far cover 62 views, 22 engaged | about 2:00 and 25% over 306 views, 82 engaged (to 19 Dec); 19 Dec alone 2:22, 30.4% | fastest reach of any long video, held like retire-a-millionaire-uk; 99% browse; the day-4 reading of 9.7% was 22 viewers and wrong; 6 Shorts of 8 s not posted yet |
-| Your First £100,000 Takes 11 Years. The Last Takes 17 Months (first-100k, the ladder, generated drawings) | 8:29 | ~2026-12-23 | 640 views (Jeffrey, 24 Dec, about a day in); channel at 14 subscribers, 8,728 views | not read yet (vidIQ at 4 credits until 27 Dec) | fastest start of any long video (isa-millionaires had 446 at day 4); miner-and-gold thumbnail made for it; predicted about 50% at 0:30 and 2:15 average, to check at day 7 |
+| 7,730 People in the UK Did This. Why Haven't You? (isa-millionaires, phone on white) | 7:49 | 2026-12-17 | 447 views, 112 engaged, 7 likes, 0 comments, 0 subscribers (day 11; 446 at day 4, so the push ended there) | 2:00, 25.8%; 49% at 0:28, 40% at 1:00, 25 to 27% from 1:53 to 4:15, 17% at 7:00 (112 viewers) | fastest reach of any long video until first-100k; 99% browse; the three promises (0:14 to 0:28) cost 36 points; the day-4 reading of 9.7% was 22 viewers and wrong; 2 Shorts of 9 s posted 21 Dec (120 and 11 views) |
+| Your First £100,000 Takes 11 Years. The Last Takes 17 Months (first-100k, the ladder, generated drawings) | 8:29 | 2026-12-22 | 737 views, 178 engaged, 5 likes, 0 comments, 0 subscribers (day 6); 640 in about a day; 2.2k impressions, 5.6% CTR, 98% browse (day 2, Studio) | 2:00, 23.6%; 93% at 0:15, 52% at 0:31, 40% at 0:51, 25% at 2:33, 16 to 20% from 4:30 to 8:20 (178 viewers) | most-viewed long video after retire-1-million-uk and the best click-through; miner-and-gold thumbnail; predicted 50% at 0:30 (right) and 2:15 average (15 s high); the day-1 reading of 43% was 16 viewers and low |
+| How to Get Ahead of 99% of People in 2027 (ahead-of-99-percent, the knockout, drawings in code) | 8:25 | 2026-12-26 | 4 views, 3 likes (46 hours) | not in the analytics yet | not shown to anyone so far: first-100k had 640 views at this age. Reach (impressions, CTR) not seen yet |
 | Shorts of 10 Dec (retire-a-millionaire-uk): £35,000 salary? £123 of your pension is free / 10 years late: £329 a month becomes £700 / £329 a month to retire a millionaire | 0:28 / 0:20 / 0:26 | 2026-12-10 | 616 / 532 / 372 (day 4) | 82% / 81% / 72% | 1 subscriber between them; the week's 1,407 Shorts-feed views are these three |
 
 ## Lessons so far
@@ -404,6 +405,14 @@ one change at a time where possible, so a result can be read.
    the first frame: CONFIRMED by views (the opening line itself was never split-tested).
 4. Recordings cleaned in Descript (fillers and long pauses cut, sound left natural) vs not: compare retention in
    the first 60 seconds.
+5. The opening (COURIER.md, "the first two minutes"). 2026-12-28, two full curves (isa-millionaires 112 viewers,
+   first-100k 178): "one teaser, not three" CONFIRMED on both (each lost about 40 points while the promises were
+   read out, 0:14 to 0:31). "No sourcing passage before the answer" REJECTED (the sourcing in isa-millionaires,
+   1:01 to 1:15, cost 2.5 points). "The answer by 0:45" REJECTED as the cause (first-100k gave its answer at 0:05
+   and has the same cliff). New rule on test: the sentence after the hook is the first piece of content.
+6. A new picture (the ladder, generated drawings, four review rounds) vs the phone-on-white look: REJECTED as a
+   retention lever on this evidence. Both averaged 2:00; the phone look held 25.8%, the ladder 23.6%. What the
+   new look and its thumbnail did change is reach (737 against 447) and click-through (5.6%).
 
 ## Retirement round 2 (editor 6.5, animator 6, retention 7.5, director 6.5)
 - A broll scene's `src=` wins over its `search=`: changing the search alone keeps the old clip. To re-find footage,
@@ -1043,3 +1052,49 @@ Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
 - Thumbnail, 26 Dec: he liked the steps idea, but the versions that kept the miner thumbnail's white band and
   "99 STOP HERE. 1 GETS THIS." got "stop trying to copy the thumbnail from the last vid". A hit thumbnail is not a
   template: the next one starts from a new photo and new words. Both rules are now in docs/thumbnails.md.
+
+## Weekly review, 2026-12-28 (vidIQ, 25 credits; 124 of 149 left until 27 January)
+
+- Read: live counts for every video, full retention curves for first-100k (day 6) and isa-millionaires (day 11,
+  its first curve built on more than 22 viewers), the week's traffic sources. Not read: ahead-of-99-percent (46
+  hours old, 4 views, nothing in the analytics yet).
+- first-100k: 737 views, 178 engaged, average view 2:00, 23.6%. Curve: 97% at 0:05, 93% at 0:15, 69% at 0:20, 57%
+  at 0:25, 52% at 0:31, 44% at 0:41, 40% at 0:51, 33% at 1:21, 28% at 2:18, 25% from 2:33 to 3:05, 21 to 23% to
+  4:20, 16 to 20% from 4:30 to 8:20. No subscribers, no comments, 5 likes.
+- isa-millionaires: 447 views (446 at day 4: YouTube stopped showing it after four days), 112 engaged, 2:00, 25.8%.
+  Curve: 92% at 0:05, 85% at 0:14, 73% at 0:19, 62% at 0:23, 49% at 0:28, 40% at 1:00, 37% at 1:10, 31% at 1:38,
+  25% at 1:53, 25 to 27% to 4:15, 21 to 24% to 5:40, 17% at 7:00. No subscribers, no comments, 7 likes.
+- What worked: reach and click-through (the scoreboard has them), and the first 15 seconds of both: 93% and 85%
+  were still there when the opening claim finished. In first-100k the best-held passage against other videos of
+  its length is 5:11 to 5:42 ("say you get to a hundred thousand and then you stop ... it's about five hundred
+  and seventy grand"), and there is a small rise at 7:39, on his own figures.
+- What did not, and where: both videos lose about 40 points in the 15 seconds after the hook. In first-100k that
+  is 0:15 to 0:31: "So the whole game is the first one. And most people quit in the middle of it, which is exactly
+  what I did. I'll show you where I am on that line at the end, and it's not pretty. Right, here's the whole road
+  to a million". In isa-millionaires it is 0:14 to 0:28: "So I went and worked out what those people actually did.
+  It's three things. Two of them you can do on a normal wage. And the third one is the exact thing I got wrong".
+  The same turn in both: the claim is finished, and the voice stops giving and starts promising, about Jeffrey.
+  (The curve shows where, not why; two videos say the same thing.) After that, the ten durations in first-100k
+  (0:25 to 0:51) take it from 57% to 40%, and the two-savers guess in isa-millionaires (1:15 to 1:53) from 37% to
+  25%; the sourcing passage before it (1:01 to 1:15) cost 2.5 points, so it was not the leak.
+- The reviewers' prediction for first-100k: 50% at 0:30 (real 52%) and 2:15 average (real 2:00). The dips they
+  expected at 0:08, 1:00, 2:45, 5:07 and 6:27 are not there; everything after 0:51 is a slow slope. The four
+  rounds to an 8 on the picture bought reach, not watch time: both looks average exactly 2:00.
+- Second time an early read was wrong low: first-100k on day 1 read 43% at 0:30 from 16 viewers; it is 52% from
+  178. Same as isa-millionaires on 21 Dec. The day-1 and day-2 graphs are not worth reading.
+- Nothing converts: 1,184 views and 290 engaged viewers across the two videos, 0 subscribers, 0 comments. Reach
+  is no longer the problem on a pushed video; the ask is. Both videos ask at the very end, where 15% are left.
+- Traffic, 21 to 28 Dec: 875 views. Home and subscriptions feed 726 (169 engaged, 1:56 average), Shorts feed 122
+  (33 engaged), search 10, direct 7, everything else 10. Still no search and no suggested traffic.
+- Shorts of 21 Dec, 9 seconds each: "Same £300 a month" 120 views, "Your first £100k" 11. The 20 to 28 second
+  Shorts of 10 Dec did 372 to 616. Too few to call, but the 9-second ones are not travelling.
+- ahead-of-99-percent: 4 views in 46 hours. first-100k had 640 at that age. It differs from the pushed videos in
+  one way the 24 Dec note predicts: no money figure and no UK in the title. Wanted from Jeffrey: its Reach tab
+  (impressions and click-through) before changing anything.
+- Rule it changes (COURIER.md): the sentence after the hook is the first piece of content, with a new picture; no
+  "I'll show you", no list of promises and nothing about Jeffrey before 0:30; one teaser, placed after that first
+  piece. And one ask to subscribe or comment at the best-held moment in the middle, not only at the end.
+- Tests: 5 (the opening) and 6 (new picture against phone-on-white) added to the list with their results.
+  One-sheet look: closed as part of 6.
+- One change for the next video: at 0:15 go straight into the first result on a new picture, and move the
+  subscribe ask to the strongest moment in the middle.
