@@ -1126,6 +1126,10 @@ Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
   a bill and one coin, the coffee figure with a tick).
 - "Get rid of why you're broke" meant the phrase anywhere on screen: the small "you're broke" label under
   "5 reasons" went too (asked, he said yes). When he removes a line, remove every place it is written.
+- After draft 3 he cut the "£5 a day = £? a year" teaser at 0:20 and its shrugging stickman, whose turned-out
+  pockets read as a second pair of arms ("the stick man with 4 arms"). Lines at a stickman's hips or shoulders
+  read as limbs: a figure has two arms and two legs and nothing else attached to the body. The reviewers had praised
+  that teaser; he did not want it. From 0:14 to 0:25 the picture is now her alone.
 Review: editor 7, animator 7, retention 5.5, director 6 (round 1)
 Review: editor 8, animator 8.5, retention 7, director 8 (round 2; the fixes made after it were not re-scored)
 
