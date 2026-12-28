@@ -1,1 +1,8 @@
-{"commons": []}
+{"commons": [
+ {"name": "monzo", "query": "Monzo bank card", "n": 4, "order": "relevance"},
+ {"name": "coins", "query": "one pound coin", "n": 4, "order": "relevance"},
+ {"name": "car", "query": "Range Rover Evoque", "n": 4, "order": "relevance"},
+ {"name": "holiday", "query": "Jet2 Boeing", "n": 4, "order": "relevance"},
+ {"name": "flats", "query": "new flats London", "n": 4, "order": "relevance"},
+ {"name": "justeat", "query": "Just Eat delivery", "n": 4, "order": "relevance"}
+]}
