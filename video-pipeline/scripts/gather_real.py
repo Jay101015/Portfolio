@@ -37,8 +37,12 @@ def commons(query, n, relevance=False):
         "action": "query", "format": "json", "generator": "search", "gsrsearch": query + " filetype:bitmap|video", "gsrnamespace": 6, "gsrlimit": 40,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
     out = []
-    data = get_json(api)
-    if "error" in data:  # the API can refuse inside a 200 answer
+    for wait in (0, 25, 50, 90):  # "search is too busy" comes inside a 200 answer: wait and ask again
+        time.sleep(wait)
+        data = get_json(api)
+        if "error" not in data:
+            break
+    if "error" in data:
         raise RuntimeError(str(data["error"])[:160])
     for p in (data.get("query", {}).get("pages", {}) or {}).values():
         ii = (p.get("imageinfo") or [{}])[0]
