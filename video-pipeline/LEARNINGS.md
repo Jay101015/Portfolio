@@ -1123,7 +1123,9 @@ Review: editor 8, animator 8, retention 7.5, director 8 (round 2)
   unless a time limit fires first; a part that takes longer than `--timeout` fails every time. Use a long timeout
   for long parts, and never put a short `timeoutInMilliseconds` on a font's delayRender.
 - Not built, asked of Jeffrey: new stickman poses for three bare stretches (at a table with a budget sheet, holding
-  a bill and one coin, the coffee figure with a tick); whether the small "you're broke" under "5 reasons" also goes.
+  a bill and one coin, the coffee figure with a tick).
+- "Get rid of why you're broke" meant the phrase anywhere on screen: the small "you're broke" label under
+  "5 reasons" went too (asked, he said yes). When he removes a line, remove every place it is written.
 Review: editor 7, animator 7, retention 5.5, director 6 (round 1)
 Review: editor 8, animator 8.5, retention 7, director 8 (round 2; the fixes made after it were not re-scored)
 
