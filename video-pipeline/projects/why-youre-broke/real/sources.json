@@ -65,17 +65,6 @@
   "w": 1728,
   "h": 1731
  },
- "coins-04.mpg": {
-  "title": "File:\u062d\u0627\u0641\u0629 \u0639\u0645\u0644\u0629 \u0627\u0644\u0648\u0627\u062d\u062f \u062c\u0646\u064a\u0647 \u0627\u0633\u062a\u0631\u0644\u064a\u0646\u064a1985.edge of a one-pound coin.mpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D8%AD%D8%A7%D9%81%D8%A9_%D8%B9%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF_%D8%AC%D9%86%D9%8A%D9%87_%D8%A7%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A1985.edge_of_a_one-pound_coin.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%A7%D9%81%D8%A9_%D8%B9%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF_%D8%AC%D9%86%D9%8A%D9%87_%D8%A7%D8%B3%D8%AA%D8%B1%D9%84%D9%8A%D9%86%D9%8A1985.edge_of_a_one-pound_coin.mpg",
-  "mime": "video/mpeg",
-  "licence": "CC0",
-  "author": "LihUlv",
-  "date": "Wednesday, \u200eJanuary \u200e29, \u200e2025, \u200f\u200e2:46:5",
-  "w": 1920,
-  "h": 1080
- },
  "car-01.jpg": {
   "title": "File:Land Rover Range Rover Evoque Convertible 2016 - side.jpg",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Land_Rover_Range_Rover_Evoque_Convertible_2016_-_side.jpg/1920px-Land_Rover_Range_Rover_Evoque_Convertible_2016_-_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -251,5 +240,104 @@
   "date": "Taken on\u00a013 March 2026, 18:21:45",
   "w": 3600,
   "h": 2400
+ },
+ "harrods-01.jpg": {
+  "title": "File:London, Harrods -- 2016 -- 4605.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/London%2C_Harrods_--_2016_--_4605.jpg/1920px-London%2C_Harrods_--_2016_--_4605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:London,_Harrods_--_2016_--_4605.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Dietmar Rabich",
+  "date": "Taken on\u00a08 October 2016, 12:18",
+  "w": 3261,
+  "h": 4076
+ },
+ "harrods-02.jpg": {
+  "title": "File:Harrods 2009.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Harrods_2009.jpg/1920px-Harrods_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Harrods_2009.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY 2.0",
+  "author": "Herry Lawford",
+  "date": "2009-12-26 11:23:48",
+  "w": 3072,
+  "h": 1728
+ },
+ "harrods-03.jpg": {
+  "title": "File:Harrods (London).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Harrods_%28London%29.jpg/1920px-Harrods_%28London%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Harrods_(London).jpg",
+  "mime": "image/jpeg",
+  "licence": "Public domain",
+  "author": "user: Sokkk y",
+  "date": "2007-04-18",
+  "w": 3072,
+  "h": 2304
+ },
+ "tube-01.jpg": {
+  "title": "File:London , Westminster - Westminster Underground Ticket Barrier - geograph.org.uk - 1739882.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/London_%2C_Westminster_-_Westminster_Underground_Ticket_Barrier_-_geograph.org.uk_-_1739882.jpg/1920px-London_%2C_Westminster_-_Westminster_Underground_Ticket_Barrier_-_geograph.org.uk_-_1739882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Westminster_Underground_Ticket_Barrier_-_geograph.org.uk_-_1739882.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Lewis Clarke",
+  "date": "2010-03-04",
+  "w": 2048,
+  "h": 1536
+ },
+ "tube-02.jpg": {
+  "title": "File:London Underground ticket gate with open cover.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/London_Underground_ticket_gate_with_open_cover.jpg/1920px-London_Underground_ticket_gate_with_open_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Underground_ticket_gate_with_open_cover.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Chris McKenna (Thryduulf (talk))",
+  "date": "2009-07-06",
+  "w": 2736,
+  "h": 3648
+ },
+ "tube-03.jpg": {
+  "title": "File:Ticket barriers at White City tube station 2021.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ticket_barriers_at_White_City_tube_station_2021.jpg/1920px-Ticket_barriers_at_White_City_tube_station_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ticket_barriers_at_White_City_tube_station_2021.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC0",
+  "author": "TheFrog001",
+  "date": "2021-05-26 16:38:00",
+  "w": 4032,
+  "h": 3024
+ },
+ "beach-01.jpg": {
+  "title": "File:Late summer sun at Bournemouth - geograph.org.uk - 6649571.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Late_summer_sun_at_Bournemouth_-_geograph.org.uk_-_6649571.jpg/1920px-Late_summer_sun_at_Bournemouth_-_geograph.org.uk_-_6649571.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Late_summer_sun_at_Bournemouth_-_geograph.org.uk_-_6649571.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Neil Owen",
+  "date": "2020-09-21",
+  "w": 3296,
+  "h": 2472
+ },
+ "beach-02.jpg": {
+  "title": "File:Beach boys summer time 2009.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Beach_boys_summer_time_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_boys_summer_time_2009.jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Tim44uk from  Dorset, United Kingdom",
+  "date": "2009-05-29 12:27",
+  "w": 1236,
+  "h": 1338
+ },
+ "beach-03.jpg": {
+  "title": "File:Bournemouth from Above (33343058566).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bournemouth_from_Above_%2833343058566%29.jpg/1920px-Bournemouth_from_Above_%2833343058566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Bournemouth_from_Above_(33343058566).jpg",
+  "mime": "image/jpeg",
+  "licence": "CC BY 2.0",
+  "author": "JackPeasePhotography",
+  "date": "2015-09-06 16:24",
+  "w": 6016,
+  "h": 4000
  }
 }
