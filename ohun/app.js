@@ -9,8 +9,35 @@ const DAY = 864e5;
 /* ---------- state ---------- */
 const KEY = 'ohun:v1';
 const S = Object.assign({ lang: 'yo', done: {}, srs: {}, watch: {}, quiz: [], slow: false, hide: false, pace: 1, pos: {} },
-  JSON.parse(localStorage.getItem(KEY) || '{}'));
-const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+  (() => { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } })());
+/* a small cookie copy of finished lessons survives some cases where the browser clears site storage */
+const CK = 'ohun_done';
+(() => {
+  try {
+    const m = document.cookie.match(new RegExp('(?:^|; )' + CK + '=([^;]*)'));
+    if (m) decodeURIComponent(m[1]).split(',').filter(Boolean).forEach(id => { if (!S.done[id]) S.done[id] = Date.now(); });
+  } catch (e) {}
+})();
+let storeOK = true;
+const save = () => {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); storeOK = localStorage.getItem(KEY) !== null; } catch (e) { storeOK = false; }
+  try { document.cookie = CK + '=' + encodeURIComponent(Object.keys(S.done).join(',')) + '; max-age=31536000; path=/; SameSite=Lax'; } catch (e) {}
+};
+save();
+const keepStorage = () => { try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {} };
+const markDone = lesson => {
+  if (!S.done[lesson.id]) S.done[lesson.id] = Date.now();
+  lesson.items.forEach(it => { if (!S.srs[it.id]) S.srs[it.id] = { ivl: 0, ease: 2.5, reps: 0, due: Date.now() }; });
+  save();
+};
+const progressCode = () => btoa(unescape(encodeURIComponent(JSON.stringify({ lang: S.lang, done: S.done, srs: S.srs, watch: S.watch, quiz: S.quiz, pos: S.pos }))));
+const loadProgressCode = code => {
+  const o = JSON.parse(decodeURIComponent(escape(atob(code.trim()))));
+  if (!o || typeof o.done !== 'object') throw new Error('bad code');
+  ['done', 'srs', 'watch', 'pos'].forEach(k => Object.assign(S[k], o[k] || {}));
+  if (Array.isArray(o.quiz) && o.quiz.length > S.quiz.length) S.quiz = o.quiz;
+  save();
+};
 const courses = {};
 let clips = null;
 const LANGS = { yo: 'Yorùbá', es: 'Español' };
@@ -230,8 +257,21 @@ views.home = async () => {
     ${c.units.map((u, i) => `<h2>Unit ${i + 1} · ${esc(u.title)}</h2><p class="mut small">${esc(u.desc)}</p>
       ${u.lessons.map(l => `<a class="lesson ${isDone(l) ? 'done' : ''}" href="#/lesson/${l.id}">
         <span class="num">${isDone(l) ? '✓' : l.n}</span><span><span class="t">${esc(l.title)}</span><br><span class="mut small">${esc(l.goal)}</span></span></a>`).join('')}`).join('')}
-    <p class="mut small" style="margin-top:28px">Progress is saved in this browser only.
+    <h2>Your progress</h2>
+    ${storeOK ? '' : '<p class="note">This browser is not letting the app save (private browsing or blocked storage). Open the app in a normal Safari or Chrome tab, or progress will be lost when you close it.</p>'}
+    <p class="mut small">Progress is saved automatically on this device, in this browser. The home-screen app and the browser keep separate copies, so pick one. To move progress to another browser or phone, copy the code here and paste it there.</p>
+    <div class="row"><button class="btn" id="pcopy">Copy progress code</button> <button class="btn" id="ppaste">Enter progress code</button></div>
+    <p class="mut small" style="margin-top:28px">
       ${c.lang === 'yo' ? 'Yorùbá audio is synthetic (F5-TTS and Meta MMS voices built from native-speaker recordings); it follows the written tone marks but is not a human recording. Phrases marked △ did not pass the automatic check. Confirm anything important with a native speaker.' : 'Spanish audio uses Piper neural voices (Mexican Spanish).'}</p>`;
+  $('#pcopy').onclick = async e => {
+    const code = progressCode();
+    try { await navigator.clipboard.writeText(code); e.target.textContent = 'Copied ✓'; } catch (err) { prompt('Copy this code:', code); }
+  };
+  $('#ppaste').onclick = () => {
+    const code = prompt('Paste your progress code:');
+    if (!code) return;
+    try { loadProgressCode(code); views.home(); } catch (err) { alert('That code could not be read.'); }
+  };
 };
 
 views.lesson = async id => {
@@ -246,6 +286,7 @@ views.lesson = async id => {
         <div class="en">You'll hear a conversation, then be asked to speak. Answer out loud in the pauses.</div>
         <button class="btn pri" id="start">▶ Start lesson</button></div>
     </div>
+    <p><button class="btn" id="mark"></button></p>
     <h2>Conversation</h2>
     <div class="card">${lesson.dialogue.map(d => phraseRow(d, { plain: true })).join('')}</div>
     <h2>Phrases in this lesson</h2>${toneLegend()}
@@ -258,7 +299,10 @@ views.lesson = async id => {
     $('#start').insertAdjacentHTML('afterend', ' <button class="btn" id="restart">Start over</button>');
     $('#restart').onclick = () => { delete S.pos[lesson.id]; save(); runSession(c, lesson); };
   }
-  $('#start').onclick = () => runSession(c, lesson, at);
+  $('#start').onclick = () => { keepStorage(); runSession(c, lesson, at); };
+  const mark = $('#mark'), label = () => { mark.textContent = isDone(lesson) ? '✓ Done · mark as not done' : 'Mark this lesson as done'; };
+  label();
+  mark.onclick = () => { if (isDone(lesson)) { delete S.done[lesson.id]; save(); } else markDone(lesson); label(); };
 };
 
 function runSession(c, lesson, from) {
@@ -308,6 +352,7 @@ function runSession(c, lesson, from) {
     while (alive && tk === token && i < steps.length) {
       const s = steps[i];
       if (s.start && S.pos[lesson.id] !== i) { S.pos[lesson.id] = i; save(); }
+      if (i === steps.length - 1) { delete S.pos[lesson.id]; markDone(lesson); }
       $('#prog').style.width = (100 * i / steps.length) + '%';
       for (let k = 1; k <= 4; k++) { const n = steps[i + k]; if (n && (n.a || n.forA)) warm(n.a || n.forA); }
       if (s.kind === 'narr') { show(s, !!s.it); await play(s.a); }
