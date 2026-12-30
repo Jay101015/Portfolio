@@ -31,4 +31,4 @@ Ask/Tell/Say/Answer is spoken with no lead-in. `note:` is shown on screen only.
   back with `facebook/mms-1b-all`; `audio_qa.json` records the engine and error score per clip, and `build.py`
   marks phrases scoring above 0.45 as `unsure` (the app shows a warning on them). The F5 pass was run from a
   scratch script and is not part of `synth.py`.
-- Spanish: Piper `es_MX-ald-medium` and `es_MX-claude-high`. English narrator: Piper `en_US-lessac-medium`.
+- Spanish: Piper `es_MX-claude-high` (narrator, phrases, speaker A) and `es_ES-davefx-medium` (speaker B). `es_MX-ald-medium` was dropped: its clips transcribed back with about five times the error of `claude-high`. English narrator: Piper `en_US-lessac-medium`.

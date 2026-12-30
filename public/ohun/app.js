@@ -262,7 +262,7 @@ views.home = async () => {
     <p class="mut small">Progress is saved automatically on this device, in this browser. The home-screen app and the browser keep separate copies, so pick one. To move progress to another browser or phone, copy the code here and paste it there.</p>
     <div class="row"><button class="btn" id="pcopy">Copy progress code</button> <button class="btn" id="ppaste">Enter progress code</button></div>
     <p class="mut small" style="margin-top:28px">
-      ${c.lang === 'yo' ? 'Yorùbá audio is synthetic (F5-TTS and Meta MMS voices built from native-speaker recordings); it follows the written tone marks but is not a human recording. Phrases marked △ did not pass the automatic check. Confirm anything important with a native speaker.' : 'Spanish audio uses Piper neural voices (Mexican Spanish).'}</p>`;
+      ${c.lang === 'yo' ? 'Yorùbá audio is synthetic (F5-TTS and Meta MMS voices built from native-speaker recordings); it follows the written tone marks but is not a human recording. Phrases marked △ did not pass the automatic check. Confirm anything important with a native speaker.' : 'Spanish audio uses Piper neural voices: Mexican Spanish for the narrator and speaker A, Castilian Spanish for speaker B.'}</p>`;
   $('#pcopy').onclick = async e => {
     const code = progressCode();
     try { await navigator.clipboard.writeText(code); e.target.textContent = 'Copied ✓'; } catch (err) { prompt('Copy this code:', code); }

@@ -14,7 +14,7 @@ import numpy as np, soundfile as sf
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PUB = os.path.join(ROOT, "..", "..", "public", "ohun")
 PIPER_DIR = os.environ.get("PIPER_DIR", "piper")
-PIPER = {"es-a": "es/es_MX/ald/medium/es_MX-ald-medium.onnx", "es-b": "es/es_MX/claude/high/es_MX-claude-high.onnx",
+PIPER = {"es-a": "es/es_MX/claude/high/es_MX-claude-high.onnx", "es-b": "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
          "en": "en/en_US/lessac/medium/en_US-lessac-medium.onnx"}
 todo = json.load(open(os.path.join(ROOT, "clips.todo.json"), encoding="utf-8"))
 only = sys.argv[1:]
