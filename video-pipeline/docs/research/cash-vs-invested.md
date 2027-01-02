@@ -13,7 +13,7 @@ Re-pull before the voice is made if December 2026 has been published (MSCI's fac
 - **Cash, the average account:** Bank of England quoted household rate, instant access including bonus (series
   IUMB6VJ), each month's rate applied for that month. 0.15% in December 2016; low 0.06% (December 2020); high 2.82%
   (January 2024); 2.08% in November 2026.
-- **Cash, the sharp saver:** Bank Rate, monthly average (series IUMBEDR), applied the same way. Low 0.10% (from March
+- **Cash, the sharp saver:** Bank Rate, the end-of-month rate (series IUMBEDR), applied the same way. Low 0.10% (from March
   2020), high 5.25% (from August 2023), 4.00% in November 2026. Not a best-buy series: the top easy-access accounts
   paid more than Bank Rate in 2017 to 2021 and about the same after. A rough best-buy run comes to about £130,000,
   still under the £141,806 needed to keep up with prices.
@@ -46,3 +46,25 @@ Re-pull before the voice is made if December 2026 has been published (MSCI's fac
 In December 2016 money the cash pot ends at £78,475, the Bank Rate pot at £86,993 and the invested pot at £210,624.
 At 7.81% a year for ten years £100,000 becomes about £212,000. £100,000 put in on 31 January 2001 was about £53,340
 on 12 March 2003. The period is nine years and eleven months; the script says so ("the latest I've got numbers for").
+
+## Script check, 2 January 2027
+
+Four independent readers (figures recomputed from the raw files, channel rules, retention, voice) and a second
+reader on every finding. All the sums reproduced to the pound. What changed in the words:
+
+- The end point is said as "the end of November twenty twenty-six... a month short of the full ten years", and the
+  pot as "just under two hundred and ninety-nine thousand" (£298,677; the draft had rounded it down to 298,600).
+- After the fund charge the script now says the figure is before platform charges and that tax is left out of both pots.
+- The sharp saver "earned the Bank of England's own base rate the whole way": about double the average account's
+  interest (£23,361 against £11,282). The average account beat Bank Rate in seven months (March to June 2020,
+  September to November 2021), so "more than the average account ever paid" was wrong and is gone. A best-buy
+  chaser (about £130,000 by the estimate above) is answered in one line: still short of the £141,806 needed.
+- The pot's own growth is about 11.5% a year (11.67% over its 119 months); 11.95% is the factsheet's figure from
+  30 November 2016 and includes a month the pot was not invested.
+- "The best two years cash has had since the financial crisis" (Bank Rate was higher in 2007 and 2008), not "in a
+  generation". The index is "mostly American" (72.85% United States on the factsheet).
+- "A few times... I'm going to stop at three of them": there were other dips (spring 2025) that the year-end
+  figures do not show.
+- Claims about Jeffrey: "sold at the bottom" was not something he has said (he said he panicked and sold "out of
+  emotion" and still left in profit); "it's set up" is now "I'm setting it up", as in the script approved on 26 Dec.
+
