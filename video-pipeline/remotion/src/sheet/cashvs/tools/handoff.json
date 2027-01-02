@@ -10,6 +10,7 @@
    "investedProgress": 1,
    "stamps": 0,
    "card": false,
+   "disc": "vs",
    "twoShotScale": 1.85
   },
   "closes": {
@@ -21,6 +22,7 @@
    "investedProgress": 1,
    "stamps": 0,
    "card": true,
+   "disc": null,
    "twoShotScale": 1
   }
  },
@@ -28,13 +30,14 @@
   "section": "S2",
   "opens": {
    "frame": 1000,
-   "year": 2017,
-   "cash": 100000,
+   "year": 2026,
+   "cash": 111282,
    "cashProgress": 1,
-   "invested": 100000,
+   "invested": 298677,
    "investedProgress": 1,
    "stamps": 0,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1.85
   },
   "closes": {
@@ -45,7 +48,8 @@
    "invested": 111800,
    "investedProgress": 1,
    "stamps": 0,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1.85
   }
  },
@@ -59,7 +63,8 @@
    "invested": 111800,
    "investedProgress": 1,
    "stamps": 0,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1.85
   },
   "closes": {
@@ -71,6 +76,7 @@
    "investedProgress": 1,
    "stamps": 1,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.792
   }
  },
@@ -85,6 +91,7 @@
    "investedProgress": 1,
    "stamps": 1,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.792
   },
   "closes": {
@@ -96,6 +103,7 @@
    "investedProgress": 1,
    "stamps": 2,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.662
   }
  },
@@ -110,6 +118,7 @@
    "investedProgress": 1,
    "stamps": 2,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.662
   },
   "closes": {
@@ -121,6 +130,7 @@
    "investedProgress": 1,
    "stamps": 3,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.442
   }
  },
@@ -135,6 +145,7 @@
    "investedProgress": 1,
    "stamps": 3,
    "card": true,
+   "disc": null,
    "twoShotScale": 1.442
   },
   "closes": {
@@ -145,7 +156,8 @@
    "invested": 292806,
    "investedProgress": 1,
    "stamps": 3,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1
   }
  },
@@ -159,7 +171,8 @@
    "invested": 292806,
    "investedProgress": 1,
    "stamps": 3,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1
   },
   "closes": {
@@ -170,7 +183,8 @@
    "invested": 292806,
    "investedProgress": 1,
    "stamps": 3,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1
   }
  },
@@ -184,19 +198,21 @@
    "invested": 292806,
    "investedProgress": 1,
    "stamps": 3,
-   "card": true,
+   "card": false,
+   "disc": null,
    "twoShotScale": 1
   },
   "closes": {
    "frame": 15863,
-   "year": 2026,
-   "cash": 111282,
+   "year": 0,
+   "cash": 100000,
    "cashProgress": 1,
-   "invested": 292806,
+   "invested": 100000,
    "investedProgress": 1,
    "stamps": 3,
-   "card": true,
-   "twoShotScale": 1
+   "card": false,
+   "disc": "or",
+   "twoShotScale": 1.85
   }
  }
 ]

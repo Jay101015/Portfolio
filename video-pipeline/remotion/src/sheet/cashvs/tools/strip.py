@@ -1,8 +1,10 @@
-import argparse, json, os, subprocess, sys, tempfile
+import argparse, fcntl, json, os, subprocess, sys, tempfile, time
 from PIL import Image, ImageDraw, ImageFont
 
 # A contact sheet of any composition, straight from a bundle (no video needed): each picked frame is rendered as a
-# still at half size, three at a time in one browser, with its frame number printed on it. Run with: python3 -I tools/strip.py ...
+# still at half size, two at a time in one browser, with its frame number printed on it. Run with: python3 -I tools/strip.py ...
+# Like a render it first takes one of the machine's two slots (see tools/render.sh) and waits if both are taken.
+# BUNDLE is a folder printed by tools/render.sh ("tools/render.sh bundle" makes one without rendering).
 #   strip.py BUNDLE CashVsKit out.jpg --every 10                  every 10th frame of the whole composition
 #   strip.py BUNDLE CashVs out.jpg --every 15 --first 2291 --last 3413    every 15th frame of one section
 #   strip.py BUNDLE CashVs out.jpg --frames 2740 2741 2742 2743   consecutive frames round a landing
@@ -14,7 +16,7 @@ ap.add_argument('--every', type=int); ap.add_argument('--first', type=int, defau
 ap.add_argument('--frames', type=int, nargs='*'); ap.add_argument('--scenes', type=int, nargs='*')
 ap.add_argument('--world', action='store_true', help='label each tile with the world state on that frame')
 ap.add_argument('--cols', type=int, default=6); ap.add_argument('--tile', type=int, default=480, help='tile width in the sheet')
-ap.add_argument('--scale', type=float, default=0.5); ap.add_argument('--jobs', type=int, default=3)
+ap.add_argument('--scale', type=float, default=0.5); ap.add_argument('--jobs', type=int, default=2)
 ap.add_argument('--crop', type=int, nargs=4, metavar=('X', 'Y', 'W', 'H'), help='show only this part of each frame (in full-size pixels): for a close look at a roll or a landing')
 a = ap.parse_args()
 here = os.path.dirname(os.path.abspath(__file__))
@@ -45,6 +47,23 @@ if a.world:
     for line in state(frames).strip().splitlines():
         s = json.loads(line)
         notes[s['frame']] = notes.get(s['frame'], '') + f"{s['year']}  cash {s['cash']:,}  invested {s['invested']:,}  stamps {s['stamps']}"
+
+# one of the two machine-wide slots, and a shared lock on the bundle so that "render.sh clean" leaves it alone
+build = os.environ.get('CASHVS_BUILD') or (open(os.path.join(here, '.build-dir')).readline().strip() if os.path.exists(os.path.join(here, '.build-dir')) else os.path.join(tempfile.gettempdir(), 'cashvs-build'))
+os.makedirs(os.path.join(build, 'slots'), exist_ok=True)
+slot = None; told = False
+while slot is None:
+    for n in (1, 2):
+        fh = open(os.path.join(build, 'slots', f'slot{n}'), 'w')
+        try:
+            fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB); slot = fh; break
+        except OSError:
+            fh.close()
+    if slot is None:
+        if not told: print('waiting for a render slot (two jobs are running) ...', file=sys.stderr); told = True
+        time.sleep(3)
+if os.path.isdir(a.bundle):
+    held = open(a.bundle.rstrip('/') + '.lock', 'w'); fcntl.flock(held, fcntl.LOCK_SH)
 
 tmp = tempfile.mkdtemp(dir=os.path.dirname(os.path.abspath(a.out)) or '.')
 # one browser for the whole sheet (tools/stills.mjs), a.jobs stills at a time

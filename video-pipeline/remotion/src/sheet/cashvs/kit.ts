@@ -144,18 +144,41 @@ export const CASHX = 500, INVX = 1210, MIDX = (CASHX + INVX) / 2, BASE = 900, TA
 /** bundles fall in from here (world y): above the top of the widest frame */
 export const SKY = -230;
 
-// The signs (the counter, the stamp card, the tent cards) are laid out by the camera's scale, so their type stays
+// The signs in the world (the counter, the tent cards) are laid out by the camera's scale, so their type stays
 // readable as the two-shot pulls back: at CLOSE (the closest the two-shot ever is) they are their own size, at
-// WIDE (the end of the video) the counter is twice that and the card 1.55 times, so nothing on them is under 42 px.
+// WIDE (the end of the video) the counter is twice that and the tent cards 1.5 times, so nothing on them is under
+// 44 px. (The stamp card is not in the world: it is pinned at a fixed place on the screen, see CARD_PLACE.)
 export const CLOSE = 1.85, WIDE = 1;
 /** 0 at the closest two-shot (and anything closer), 1 at the widest (and anything wider) */
 export const wideness = (s: number) => cl((CLOSE - s) / (CLOSE - WIDE));
 /** the tent cards: their scale about the foot, and the world y of the foot */
 export const tentK = (s: number) => 1 + 0.5 * wideness(s);
 export const tentY = (s: number) => 968 + 34 * wideness(s);
-/** the counter: its scale (its own units are twice world size) and the world point of the nail it hangs from */
-export const counterK = (s: number) => 0.5 + 0.5 * wideness(s);
-export const nailAt = (s: number) => ({x: MIDX, y: lerp(400, 246, wideness(s))});
-/** the stamp card: its scale and the world point of its centre */
-export const cardK = (s: number) => 1 + 0.55 * wideness(s);
-export const cardAt = (s: number) => ({x: MIDX, y: lerp(690, 677, wideness(s))});
+/** the counter: its scale (its own units are twice world size) and the world point of the nail it hangs from.
+ *  Its scale is the inverse of the camera's between the closest and the widest pair, so the plate is the SAME
+ *  size on the screen at every pair size (352 x 142 px, digits 81 px): a sign that got bigger while the camera
+ *  pulled back would read as a push-in. Closer than the closest pair (the COUNTER insert) it scales with the
+ *  world. In the wide it hangs lower, between the towers, clear of the stamp card's corner of the screen. */
+export const counterK = (s: number) => (0.5 * CLOSE) / Math.min(CLOSE, Math.max(WIDE, s));
+export const nailAt = (s: number) => ({x: MIDX, y: lerp(400, 300, wideness(s))});
+
+// THE PAIR SHOT. The two-shot keeps the world point PIVOT at the same place on the screen while it pulls back, so
+// the towers grow out of one spot. From the 2024 size outward (scale 1.2 and wider) the pair also slides to the
+// left, so that the invested tower's right-hand edge stays at screen x PAIR_RIGHT and the column to the right of
+// it is free for the invested figure: see pairZones() in shots.ts.
+export const PIVOT = {x: 731, y: 900};
+export const PAIR_RIGHT = 1208;
+const SHIFT_FROM = 1.36, SHIFT_FULL = 1.2;
+const fullShift = (s: number) => PIVOT.x + (INVX + BW / 2 - PIVOT.x) * s - PAIR_RIGHT;
+/** how far left of its close position (screen px) the pair sits when the two-shot RESTS at scale s */
+export const pairShift = (s: number) => (s >= SHIFT_FROM ? 0 : s <= SHIFT_FULL ? fullShift(s) : lerp(0, fullShift(SHIFT_FULL), (SHIFT_FROM - s) / (SHIFT_FROM - SHIFT_FULL)));
+/** the two-shot's camera at scale s (shift: see pairShift; leave it out for a shot at rest) */
+export const pairCam = (s: number, shift = pairShift(s)): Cam => camFix(s, PIVOT.x, PIVOT.y, PIVOT.x - shift, PIVOT.y);
+
+/** Where the disc stands between the tent cards at a camera scale (world units): its centre and its radius. It is
+ *  64 px across the radius on screen at every scale, so its word is 47 px. World places the world's own disc
+ *  here; a disc of your own goes here too: <Disc {...discAt(cam.s)} face="=" f={f} at={t} /> in the `world` layer. */
+export const discAt = (s: number) => {
+  const r = 64 / s;
+  return {x: MIDX, y: tentY(s) - 6 * tentK(s) - r, r};
+};

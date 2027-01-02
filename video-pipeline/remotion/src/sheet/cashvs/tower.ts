@@ -50,6 +50,8 @@ export type Shed = {
   seed: number;
   /** a fee (true) is tinted red as it goes; a market fall keeps its own colour */
   fee?: boolean;
+  /** it lifts straight off the top and goes UP out of the frame (the rewind), instead of off the back */
+  lift?: boolean;
 };
 export type Placed = {
   k: number;
@@ -114,6 +116,8 @@ export type Layout = {
 const alive = (p: Piece, t: number) => (p.hover !== undefined ? t >= (p.from ?? -1e9) : p.land <= t) && t < (p.gone ?? 1e12);
 /** a shed bundle is behind the table within this many frames of leaving, however tall the tower */
 export const SHED_LIFE = 22;
+/** a bundle that lifts off (the rewind) is above any frame within this many frames */
+export const LIFT_LIFE = 18;
 /** the flight of one shed piece: frames in the air, sideways speed, upward kick, gravity, total turn (degrees) */
 export const shedFlight = (s: Shed) => {
   // it has to drop from where it sat to below the far edge of the table (its own half length below it)
@@ -254,6 +258,15 @@ export const layoutTower = (pieces: Piece[], f: number, seed: number, opts: {idl
   sheds.forEach((s, k) => {
     const t = f - s.at;
     if (t < 0) return;
+    if (s.lift) {
+      // the rewind: it peels up off the stack (a short hang as it unsticks), then goes, faster and faster, with
+      // a little sideways drift and tilt, and is out of the top of the closest frame inside LIFT_LIFE frames
+      if (t > LIFT_LIFE) return;
+      const up = 2.2 * t + 0.5 * 5.6 * t * t;
+      const v = 2.2 + 5.6 * t;
+      flying.push({k, x: rs(seed, s.slot) * 3.4 + s.dir * rs(s.seed, 4) * 2.2 * t, y: -s.y0 * BH - up - (s.frac * BH) / 2, frac: s.frac, rot: rs(s.seed, 6) * 1.4 * t, seed: seed * 31 + s.slot + 977, fee: false, t, depth: 1, blur: v > 34 ? 2 : v > 15 ? 1 : 0});
+      return;
+    }
     const {T, vx, vy, g, turn} = shedFlight(s);
     if (t > T) return;
     let x = rs(seed, s.slot) * 3.4 + vx * t + (s.dir * 64 * t) / (t + 2.5);
@@ -333,7 +346,7 @@ export const fitHeight = (plan: TowerPlan, since: number, f: number): number => 
 
 /** Add a change of the tower to `pounds` to a plan. `at` = the frame the first piece lands (or leaves); `end` (for a
  *  long rain) = the frame the last piece lands. Returns the frame the change is complete. seed keeps it repeatable. */
-export const changeTo = (plan: TowerPlan, pounds: number, at: number, opts: {end?: number; seed?: number; dir?: number; fee?: boolean; gap?: number} = {}): number => {
+export const changeTo = (plan: TowerPlan, pounds: number, at: number, opts: {end?: number; seed?: number; dir?: number; fee?: boolean; gap?: number; lift?: boolean} = {}): number => {
   const {seed = 1, dir = 1, fee = false} = opts;
   const now = topOf(plan, at - 1e-3);
   // everything before `at` must be finished: take the tower as it will stand once all earlier pieces have landed
@@ -402,7 +415,7 @@ export const changeTo = (plan: TowerPlan, pounds: number, at: number, opts: {end
     y -= p.frac;
     p.gone = t;
     if (take < p.frac - EPS) plan.pieces.push({slot: p.slot, frac: p.frac - take, land: t, inPlace: true});
-    plan.sheds.push({slot: p.slot, frac: take, at: t, y0: y + (p.frac - take), dir, seed: seed * 53 + plan.sheds.length, fee});
+    plan.sheds.push({slot: p.slot, frac: take, at: t, y0: y + (p.frac - take), dir, seed: seed * 53 + plan.sheds.length, fee, lift: opts.lift});
     change.steps.push({at: t, frac: take});
     change.done = t;
     left -= take;

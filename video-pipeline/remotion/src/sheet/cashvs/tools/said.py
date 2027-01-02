@@ -4,7 +4,8 @@ import glob, json, os, re, sys
 # It finds every piece of text that carries a figure (a digit, a pound sign or a per cent sign) in the TSX sources
 # and checks each figure against the words the voice says IN THAT SECTION'S OWN SCENES. It exits non-zero if a
 # figure is not said there, or is printed with a minus sign (a loss is red and carries the voice's own word:
-# "gone", "down", "falls"; it never carries a minus sign).
+# "gone", "down", "falls"; it never carries a minus sign, unless the voice itself says "minus" there and the line
+# ends with a comment quoting it:   // said: minus three grand).
 #   python3 -I tools/said.py                    every section file (sections/S1.tsx to S8.tsx)
 #   python3 -I tools/said.py sections/S3.tsx    one file (a file that is not a section is checked against the
 #                                               whole script)
@@ -91,7 +92,7 @@ for path in files:
         for s, attr in found:
             if not keep(s, attr): continue
             n += 1
-            if MINUS.search(s):
+            if MINUS.search(s) and not (allow and 'minus' in norm(allow.group(1)).split()):
                 bad += 1; print(f'FAIL  {rel}:{i}: "{s}" is printed with a minus sign: print it red with the word the voice uses instead'); continue
             if '${' in s:
                 loose += 1; print(f'look  {rel}:{i}: "{s}" is built at run time: check it against the script by eye'); continue

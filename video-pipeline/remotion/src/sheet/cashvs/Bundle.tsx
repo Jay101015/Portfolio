@@ -1,5 +1,5 @@
 import React from 'react';
-import {BD, BH, BINS, BW, NAVY, RED, STOCK, WHITE, cl, glyphD, mix, rs, tint} from './kit';
+import {BD, BH, BINS, BOARD, BW, NAVY, RED, STOCK, WHITE, cl, glyphD, mix, rs, tint} from './kit';
 import {GR} from './Paper';
 import type {Flying, Placed} from './tower';
 
@@ -18,10 +18,14 @@ export const topPts = (h: number, inset = 0, back = 0) => {
   return `${-x0},${y0} ${x0},${y0} ${x1},${y1} ${-x1},${y1}`;
 };
 
+/** how far the TISSUE stock is mixed towards the board: what is left is about 35% of the real bundle's strength */
+export const TISSUE = 0.56;
 /** <Bundle x={0} y={0} band={BLUE} /> one bundle; frac for a thinner one; top={false} when another lies on it.
- *  depth (0 to 1) foreshortens the top note: 1 = as it lies in a tower, 0 = seen edge on (only the slab). */
-export const Bundle: React.FC<{x: number; y: number; frac?: number; band: string; rot?: number; sx?: number; sy?: number; seed?: number; cast?: number; top?: boolean; flut?: number; blur?: 0 | 1 | 2; wash?: number; depth?: number}> = React.memo(
-  ({x, y, frac = 1, band, rot = 0, sx = 1, sy = 1, seed = 0, cast = 1, top = true, flut = 0, blur = 0, wash = 0, depth = 1}) => {
+ *  depth (0 to 1) foreshortens the top note: 1 = as it lies in a tower, 0 = seen edge on (only the slab).
+ *  tissue = the pale stock that means "what if" or "not yet": the same wad cut from tissue paper (about 35% of the
+ *  strength, no pound roundel, a lighter shadow). Real money is never tissue. <Bundle x={0} y={0} band={GREEN} tissue /> */
+export const Bundle: React.FC<{x: number; y: number; frac?: number; band: string; rot?: number; sx?: number; sy?: number; seed?: number; cast?: number; top?: boolean; flut?: number; blur?: 0 | 1 | 2; wash?: number; depth?: number; tissue?: boolean}> = React.memo(
+  ({x, y, frac = 1, band, rot = 0, sx = 1, sy = 1, seed = 0, cast = 1, top = true, flut = 0, blur = 0, wash = 0, depth = 1, tissue = false}) => {
     const h = BH * frac;
     const st = STOCK(band);
     const k = (BW - 2 * BINS) / BW;
@@ -29,24 +33,30 @@ export const Bundle: React.FC<{x: number; y: number; frac?: number; band: string
     const sh = h / n;
     const tabOut = 2.6 + flut;
     // wash = how far the paper has turned to the red of a fee (0 to 1): only ever used on what a charge takes
-    const c = (col: string) => (wash > 0 ? mix(col, tint(RED, 0.55), wash) : col);
-    const bandC = wash > 0 ? mix(band, RED, wash) : band;
+    const pale = (col: string) => (tissue ? mix(col, BOARD, TISSUE) : col);
+    const c = (col: string) => pale(wash > 0 ? mix(col, tint(RED, 0.55), wash) : col);
+    const bandC = pale(wash > 0 ? mix(band, RED, wash) : band);
+    const ink = tissue ? 0.4 : 1;
     return (
       <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${rot.toFixed(3)}) scale(${sx.toFixed(4)} ${sy.toFixed(4)})`} filter={blur ? `url(#b-mb${blur})` : undefined}>
         {/* the short soft shadow this wad throws on whatever is under it: down and to the right */}
-        {cast > 0 ? <rect x={-BW / 2 + 5} y={-0.5} width={BW - 1} height={7.5} fill="url(#b-cast)" opacity={cast} /> : null}
+        {cast > 0 ? <rect x={-BW / 2 + 5} y={-0.5} width={BW - 1} height={7.5} fill="url(#b-cast)" opacity={cast * (tissue ? 0.45 : 1)} /> : null}
         {top && depth > 0.02 ? (
           <g transform={depth < 1 ? `translate(0 ${(-h).toFixed(2)}) scale(1 ${depth.toFixed(3)}) translate(0 ${h.toFixed(2)})` : undefined}>
             <polygon points={topPts(h)} fill={c(st.top)} />
             <polygon points={topPts(h, 5)} fill={c(st.panel)} />
             {/* the print: a roundel with a pound sign on the left, a small roundel and two rules on the right */}
-            <ellipse cx={-62} cy={-h - BD / 2} rx={19} ry={11} fill={c(st.roundel)} />
-            <path d={glyphD('£')} transform={`translate(${-62 - 5.6} ${-h - BD / 2 + 5.9}) scale(${25 / 2048} ${(25 / 2048) * 0.64})`} fill={WHITE} />
+            {tissue ? null : (
+              <>
+                <ellipse cx={-62} cy={-h - BD / 2} rx={19} ry={11} fill={c(st.roundel)} />
+                <path d={glyphD('£')} transform={`translate(${-62 - 5.6} ${-h - BD / 2 + 5.9}) scale(${25 / 2048} ${(25 / 2048) * 0.64})`} fill={WHITE} />
+              </>
+            )}
             <ellipse cx={72} cy={-h - BD / 2 - 1} rx={7.5} ry={4.6} fill={c(st.roundel)} opacity={0.75} />
             <rect x={38} y={-h - BD / 2 - 6} width={22} height={2.6} rx={1.3} fill={c(st.roundel)} opacity={0.8} />
             <rect x={38} y={-h - BD / 2 + 1} width={15} height={2.6} rx={1.3} fill={c(st.roundel)} opacity={0.8} />
             {/* the band crosses the top note, and throws its shadow to the right */}
-            <polygon points={`${BAND / 2},${-h} ${BAND / 2 + 4.5},${-h} ${(BAND / 2) * k + 4.5},${-h - BD} ${(BAND / 2) * k},${-h - BD}`} fill={NAVY} opacity={0.16} />
+            <polygon points={`${BAND / 2},${-h} ${BAND / 2 + 4.5},${-h} ${(BAND / 2) * k + 4.5},${-h - BD} ${(BAND / 2) * k},${-h - BD}`} fill={NAVY} opacity={0.16 * ink} />
             <polygon points={`${-BAND / 2},${-h} ${BAND / 2},${-h} ${(BAND / 2) * k},${-h - BD} ${(-BAND / 2) * k},${-h - BD}`} fill={tint(bandC, 0.22)} />
             <polygon points={`${BAND / 2 - 18},${-h} ${BAND / 2 + tabOut},${-h} ${(BAND / 2 + tabOut) * k},${-h - BD} ${(BAND / 2 - 12) * k},${-h - BD}`} fill={tint(bandC, 0.36)} />
             <polygon points={topPts(h)} {...GR} opacity={0.16} />
@@ -59,18 +69,18 @@ export const Bundle: React.FC<{x: number; y: number; frac?: number; band: string
           return (
             <React.Fragment key={i}>
               <rect x={-w / 2 + o} y={-h + i * sh} width={w} height={sh + Math.min(0.35, h * 0.5)} fill={c(last && n > 1 ? st.edge : i % 2 ? st.alt : st.face)} />
-              {i > 0 ? <rect x={-w / 2 + o} y={-h + i * sh - 0.45} width={w} height={0.9} fill={NAVY} opacity={0.13} /> : null}
+              {i > 0 ? <rect x={-w / 2 + o} y={-h + i * sh - 0.45} width={w} height={0.9} fill={NAVY} opacity={0.13 * ink} /> : null}
             </React.Fragment>
           );
         })}
         {/* the band sits a sheet higher than the notes: its shadow, the band, its two printed rules, the folded end */}
-        <rect x={BAND / 2} y={-h} width={5} height={h} fill="url(#b-castx)" />
+        <rect x={BAND / 2} y={-h} width={5} height={h} fill="url(#b-castx)" opacity={ink} />
         <rect x={-BAND / 2} y={-h} width={BAND} height={h} fill={bandC} />
         {frac > 0.3 ? (
           <>
             <rect x={-BAND / 2 + 5} y={-h} width={1.8} height={h} fill={WHITE} opacity={0.34} />
-            <polygon points={`${BAND / 2 - 19.5},${-h} ${BAND / 2 - 18},${-h} ${BAND / 2 - 12},0 ${BAND / 2 - 13.5},0`} fill={NAVY} opacity={0.26} />
-            <polygon points={`${BAND / 2 - 18},${-h} ${BAND / 2 + tabOut},${-h} ${BAND / 2 + tabOut - flut * 0.6},0 ${BAND / 2 - 12},0`} fill={wash > 0 ? mix(st.tab, RED, wash) : st.tab} />
+            <polygon points={`${BAND / 2 - 19.5},${-h} ${BAND / 2 - 18},${-h} ${BAND / 2 - 12},0 ${BAND / 2 - 13.5},0`} fill={NAVY} opacity={0.26 * ink} />
+            <polygon points={`${BAND / 2 - 18},${-h} ${BAND / 2 + tabOut},${-h} ${BAND / 2 + tabOut - flut * 0.6},0 ${BAND / 2 - 12},0`} fill={pale(wash > 0 ? mix(st.tab, RED, wash) : st.tab)} />
           </>
         ) : null}
         <rect x={-BW / 2} y={-h} width={BW} height={Math.min(1.1, h * 0.3)} fill={WHITE} opacity={0.75} />
@@ -103,8 +113,10 @@ export const Hollow: React.FC<{x: number; y: number; frac?: number; top?: boolea
 /** The tower, from a layout (tower.ts). which = 'rest' draws what has landed (and the shadow of what is about to),
  *  'air' draws only what is still falling, so a shot can put the falling bundles in front of things the tower
  *  stands behind. x, y = the middle of its foot.
- *  <Tower x={CASHX} y={BASE} band={BLUE} placed={layout.placed} f={frame} /> */
-export const Tower: React.FC<{x: number; y: number; band: string; placed: Placed[]; which?: 'all' | 'rest' | 'air'; f?: number}> = ({x, y, band, placed, which = 'all', f = 0}) => (
+ *  <Tower x={CASHX} y={BASE} band={BLUE} placed={layout.placed} f={frame} />
+ *  A what-if stack in the pale tissue stock, standing at rest (see tissueStack() in Objects.tsx for one that is set
+ *  down): <Tower x={x} y={BASE} band={GREEN} placed={layoutTower(standing(41124), f, 3).placed} tissue /> */
+export const Tower: React.FC<{x: number; y: number; band: string; placed: Placed[]; which?: 'all' | 'rest' | 'air'; f?: number; tissue?: boolean}> = ({x, y, band, placed, which = 'all', f = 0, tissue = false}) => (
   <g transform={`translate(${x} ${y})`}>
     {placed.map((b, i) => {
       if (b.air && which === 'rest') {
@@ -112,13 +124,13 @@ export const Tower: React.FC<{x: number; y: number; band: string; placed: Placed
         if (b.eta > 3.5 || b.frac < 0.3) return null;
         const a = cl(1 - b.eta / 3.5);
         const w = BW * (0.5 + 0.42 * a);
-        return <polygon key={b.k} points={`${b.restX - w / 2},${b.restY - 2} ${b.restX + w / 2},${b.restY - 2} ${b.restX + (w / 2) * 0.86},${b.restY - BD + 4} ${b.restX - (w / 2) * 0.86},${b.restY - BD + 4}`} fill={NAVY} opacity={0.3 * a} />;
+        return <polygon key={b.k} points={`${b.restX - w / 2},${b.restY - 2} ${b.restX + w / 2},${b.restY - 2} ${b.restX + (w / 2) * 0.86},${b.restY - BD + 4} ${b.restX - (w / 2) * 0.86},${b.restY - BD + 4}`} fill={NAVY} opacity={(tissue ? 0.12 : 0.3) * a} />;
       }
       if (!b.air && which === 'air') return null;
       const isTop = !b.covered;
       // the loose end of the top bundle's band lifts and drops a little, all the time
       const flut = isTop && !b.air ? 0.9 + 0.9 * Math.sin(f / 5.3 + i) : 0;
-      return <Bundle key={b.k} x={b.x} y={b.y} frac={b.frac} band={band} rot={b.rot} sx={b.sx} sy={b.sy} seed={b.seed} cast={b.cast} top={isTop || b.air} flut={flut} blur={b.blur} />;
+      return <Bundle key={b.k} x={b.x} y={b.y} frac={b.frac} band={band} rot={b.rot} sx={b.sx} sy={b.sy} seed={b.seed} cast={b.cast} top={isTop || b.air} flut={flut} blur={b.blur} tissue={tissue} />;
     })}
   </g>
 );

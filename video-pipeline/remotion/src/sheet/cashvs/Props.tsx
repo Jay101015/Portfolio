@@ -39,24 +39,6 @@ export const TentCard: React.FC<{x: number; y: number; w?: number; h?: number; t
   );
 };
 
-// ------------------------------------------------------------------------------------------------------- vs disc
-/** Three discs of paper: yellow, navy, and a short word. <VsDisc x={855} y={768} /> */
-export const VsDisc: React.FC<{x: number; y: number; r?: number; rot?: number; text?: string}> = ({x, y, r = 36, rot = 0, text = 'vs'}) => (
-  <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${rot.toFixed(3)})`}>
-    <g style={{filter: lift(3, 0.36)}}>
-      <circle r={r} fill={HI} />
-      <circle r={r} {...GR} opacity={0.2} />
-    </g>
-    <g style={{filter: lift(1.4, 0.4)}}>
-      <circle r={r - 8} fill={NAVY} />
-      <circle r={r - 8} {...GRL} opacity={0.1} />
-    </g>
-    <Txt x={0} y={r * 0.22} size={r * 0.74} fill={BOARD} anchor="middle">
-      {text}
-    </Txt>
-  </g>
-);
-
 // ------------------------------------------------------------------------------------------------ a standing card
 /** A big card that stands on the table: it flips up from lying flat (up 0 to 1), leans back a little, shows the
  *  back leg of its fold and throws its shadow on the table. (x, y) = the middle of its foot. Children are drawn in
@@ -91,9 +73,13 @@ export const StandCard: React.FC<{x: number; y: number; w: number; h: number; up
  *  frame), len = the string's length at rest, at = the frame it drops in, a0 = the angle it is let go at (degrees).
  *  Children are drawn in the tag's own space: origin at the eyelet, the tag runs from x -w/2 to w/2 and y -36 to h-36.
  *  <PriceTag x={1690} y={-30} len={170} f={f} at={F('prices went up')}><Txt x={0} y={88} size={64} face="cb" anchor="middle">prices</Txt></PriceTag> */
-export const PriceTag: React.FC<{x: number; y: number; len?: number; f: number; at: number; a0?: number; w?: number; h?: number; period?: number; paper?: string; children?: React.ReactNode}> = ({x, y, len = 170, f, at, a0 = -10, w = 322, h = 334, period = 33, paper = PAPER, children}) => {
+export const PriceTag: React.FC<{x: number; y: number; len?: number; f: number; at: number; out?: number; a0?: number; w?: number; h?: number; period?: number; paper?: string; children?: React.ReactNode}> = ({x, y, len = 170, f, at, out, a0 = -10, w = 322, h = 334, period = 33, paper = PAPER, children}) => {
   const t = f - at;
   if (t < 0) return null;
+  // it leaves the way it came: drawn up on its string and out of the top of the frame (14 frames)
+  const away = out === undefined ? 0 : ei(seg(f, out, out + 14));
+  if (away >= 1) return null;
+  const up = away * (Math.max(0, y) + len + h + 60);
   // the string swings; the tag on its end follows a beat later and a little further
   const th = pendulum(t, a0, period), ph = pendulum(t - 1.6, a0, period) * 1.1;
   const L = len * back(seg(t, 0, 11), 1.1) - 2 * len * (1 - eo(seg(t, 0, 9)));
@@ -101,7 +87,7 @@ export const PriceTag: React.FC<{x: number; y: number; len?: number; f: number; 
   const a = w / 2, sh = 48;
   const pts = `${-a + sh - 6},-36 ${-a * 0.25},-37.5 ${a - sh + 6},-35 ${a},12 ${a + 1.5},${h * 0.45} ${a},${h - 38} ${a * 0.12},${h - 36.5} ${-a},${h - 38} ${-a - 1.5},${h * 0.42} ${-a},13`;
   return (
-    <g>
+    <g transform={up ? `translate(0 ${(-up).toFixed(2)})` : undefined}>
       <line x1={x} y1={y} x2={hx} y2={hy} stroke={tint(NAVY, 0.45)} strokeWidth={4} strokeLinecap="round" />
       <g transform={`translate(${hx.toFixed(2)} ${hy.toFixed(2)}) rotate(${(-ph).toFixed(3)})`}>
         <g style={{filter: lift(5.5, 0.32)}}>
@@ -155,7 +141,10 @@ export const GlassRim: React.FC<{x: number; y: number; r: number; handle?: numbe
     {/* the rim: each ring a sheet lying on the one below, with the short shadow it throws down and to the right */}
     <path d={ring(r + 26, r)} fill={NAVY} fillRule="evenodd" />
     <path d={ring(r + 20.5, r + 4)} fill={NAVY} fillRule="evenodd" opacity={0.5} transform="translate(1 1.8)" />
-    <path d={ring(r + 20, r + 5)} fill={mix(NAVY, BLUE, 0.3)} fillRule="evenodd" />
+    <path d={ring(r + 20, r + 5)} fill={mix(NAVY, BLUE, 0.46)} fillRule="evenodd" />
+    {/* a second tinted sheet on the rim: a narrower, paler blue band lying on the first, with its own short shadow */}
+    <path d={ring(r + 16.5, r + 9)} fill={NAVY} fillRule="evenodd" opacity={0.35} transform="translate(0.8 1.4)" />
+    <path d={ring(r + 16, r + 9.5)} fill={mix(NAVY, BLUE, 0.68)} fillRule="evenodd" />
     <path d={ring(r + 9, r)} fill={NAVY} fillRule="evenodd" opacity={0.45} transform="translate(0.8 1.5)" />
     <path d={ring(r + 8, r)} fill={tint(SLATE, 0.5)} fillRule="evenodd" />
     {/* lit from the upper left, in shade to the lower right */}
@@ -306,7 +295,10 @@ export const Phone: React.FC<{x: number; y: number; w?: number; h?: number; rot?
         {/* the lit upper-left edge of the face, then the bezel and the well the screen sits in */}
         {body(0, 0, mix(NAVY, SLATE, 0.5), 'lit', 0)}
         {body(1.6, 1.8, NAVY, 'face2', 0.4)}
-        {body(0, 0, mix(NAVY, BLUE, 0.16), 'bezel', 5)}
+        {/* a second, tinted sheet: the blue-navy bezel, with the short shadow it throws on the face and its lit edge */}
+        {body(1, 1.6, mix(NAVY, SLATE, 0.05), 'bezelShade', 3.4, 0.9)}
+        {body(0, 0, mix(NAVY, BLUE, 0.4), 'bezel', 4)}
+        {body(1.2, 1.4, mix(NAVY, BLUE, 0.26), 'bezel2', 5.2)}
         {body(0.8, 1.2, NAVY, 'well', 10.5)}
         {body(0, 0, 'url(#b-grl)', 'grain', 0, 0.1)}
         {/* the side button: two sheets */}
@@ -381,70 +373,110 @@ export const Stamp: React.FC<{x: number; y: number; r?: number; t: number; seed?
   );
 };
 
-export const STAMP_CARD = {w: 252, h: 206};
-/** The three-slot stamp card: a cream card taped to the wall, "CASH LOOKED SMART", three punched slots. Each slot
- *  takes a Stamp when its frame comes, and its year is printed by the hit (it is there on the impact frame).
- *  (x, y) = its centre; at = the frame it appears (it flips down from its tape); stamps = the frame each stamp
- *  lands (null = not yet); years = a handwritten year under each landed stamp.
- *  World draws the world's own card from worldAt(); draw another in screen space for a close shot of it:
- *  <StampCard x={960} y={540} k={3} f={f} at={w.card.at} stamps={w.card.stamps} /> */
-export const StampCard: React.FC<{x: number; y: number; k?: number; f: number; at?: number | null; stamps: (number | null)[]; years?: (string | null)[]; seed?: number}> = ({x, y, k = 1, f, at = -1e9, stamps, years = ['2018', '2020', '2022'], seed = 17}) => {
+/** the card's own size (its heading is 28 of its units, its handwritten years 30) and the x of its three slots */
+export const STAMP_CARD = {w: 344, h: 168};
+export const STAMP_SLOTS = [-104, 0, 104];
+/** Where World pins the card on the SCREEN in every pair shot: its top left corner and its scale. 550 x 269 px,
+ *  the heading 45 px, the years 48 px, each slot 96 px across. It is cash's scorecard: it sits over the cash tower. */
+export const CARD_PLACE = {x: 48, y: 36, k: 1.6};
+/** the screen point of a point of the world's card given in the card's own units from its centre (for a section's
+ *  guest on the card: a swipe under the heading, a ring round a stamp): cardPoint(STAMP_SLOTS[1], 0) = slot 2 */
+export const cardPoint = (ux: number, uy: number) => ({x: CARD_PLACE.x + (STAMP_CARD.w / 2 + ux) * CARD_PLACE.k, y: CARD_PLACE.y + (STAMP_CARD.h / 2 + uy) * CARD_PLACE.k});
+/** the card has dropped in, swung and been pinned this many frames after `at` */
+export const CARD_IN = 24;
+/** The three-slot stamp card: a cream card that hangs on two strings, "CASH LOOKED SMART", three punched slots. Each
+ *  slot takes a Stamp when its frame comes, and its year is written by the hit (it is there on the impact frame).
+ *  (x, y) = its centre; k = its scale. at = the frame it drops in (on its strings from above, swings twice, and a
+ *  pin is pressed into its top edge); off = the frame it is taken down (the pin goes, one string lets go, it swings
+ *  down on the other and falls; gone 30 frames later); stamps = the frame each stamp lands (null = not yet).
+ *  drop / fall = how far (own units) it comes down from and falls to: the defaults clear a 1080 frame at any k.
+ *  World draws the world's own card from worldAt(), pinned top left. Draw another for the CARD insert:
+ *  <StampCard x={960} y={520} k={2.6} f={f} at={CUT - 40} stamps={w.card.stamps} /> */
+export const StampCard: React.FC<{x: number; y: number; k?: number; f: number; at?: number | null; off?: number | null; stamps: (number | null)[]; years?: (string | null)[]; seed?: number; drop?: number; fall?: number}> = ({x, y, k = 1, f, at = -1e9, off = null, stamps, years = ['2018', '2020', '2022'], seed = 17, drop, fall}) => {
   if (at === null || f < at) return null;
   const {w, h} = STAMP_CARD;
-  const t = f - at;
-  // it hangs from its two strips of tape: it flips down about its top edge and swings once
-  const up = t < 9 ? Math.max(0.03, back(seg(t, 0, 7), 1.5)) : 1;
-  // every stamp that lands knocks the card on its tape
-  const knock = stamps.reduce((a: number, s) => (s === null || f < s ? a : a + 1.5 * kick(f - s, 10, 0.24)), 0);
-  const rot = -1.2 + 4 * kick(t - 6, 12, 0.22) + knock + 0.35 * Math.sin((2 * Math.PI * f) / 91);
+  const t = f - at, u = off === null ? -1 : f - off;
+  if (u >= 30) return null;
+  const dropFrom = drop ?? 1200 / k, fallTo = fall ?? 1250 / k;
+  // it comes down on its strings with a little overshoot, then swings twice (nearly a sideways shift: the
+  // strings are long) before the pin holds it
+  const dy = -dropFrom * (1 - back(seg(t, 0, 11), 1.15));
+  const sway = t < 60 ? 15 * Math.exp(-Math.max(0, t - 9) / 6.5) * Math.cos((2 * Math.PI * (t - 9)) / 15) * seg(t, 2, 9) : 0;
+  // every stamp that lands knocks the card on its pin
+  const knock = stamps.reduce((a: number, st) => (st === null || f < st ? a : a + 1.5 * kick(f - st, 10, 0.24)), 0);
+  const rot = -0.8 + 2.4 * kick(t - 9, 15, 0.13) + knock + 0.3 * Math.sin((2 * Math.PI * f) / 91);
   const pts = cut(-w / 2, -h / 2, w, h, seed, 2);
-  const slots = [-78, 0, 78];
-  const SY = 34;
-  const tape = (tx: number, r: number, sd: number) => (
-    <g transform={`translate(${tx} ${-h / 2 + 1}) rotate(${r})`} style={{filter: lift(1.2, 0.3)}}>
-      <polygon points={cut(-26, -10, 52, 20, sd, 1.2)} fill={HI} />
-      <polygon points={cut(-26, -10, 52, 20, sd, 1.2)} {...GR} opacity={0.16} />
-    </g>
-  );
-  return (
-    <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${k.toFixed(4)}) rotate(${rot.toFixed(3)} 0 ${-h / 2})`}>
-      <g transform={up === 1 ? undefined : `translate(0 ${-h / 2}) scale(1 ${up.toFixed(4)}) translate(0 ${h / 2})`}>
-        <g style={{filter: lift(3.4, 0.34)}}>
-          <polygon points={pts} fill={PAPER} />
-          <polygon points={pts} {...GR} opacity={0.2} />
-        </g>
-        <Txt x={0} y={-h / 2 + 50} size={28} anchor="middle" ls={0.9}>
-          CASH LOOKED
-        </Txt>
-        <Txt x={0} y={-h / 2 + 83} size={28} anchor="middle" ls={0.9}>
-          SMART
-        </Txt>
-        {slots.map((sx, i) => {
-          const st = stamps[i];
-          const yr = years[i];
-          // the year is printed by the hit: there on the impact frame, squashed for that one frame
-          const q = st === null ? 0 : f - st;
-          const sq = q < 1 ? 0.72 : q < 2 ? 1.1 : 1;
-          return (
-            <g key={i}>
-              {/* the slot: a hole punched in the card, the shadow of its upper left edge falling into it */}
-              <circle cx={sx} cy={SY} r={29} fill={tint(SLATE, 0.72)} />
-              <path d={`M ${sx - 29} ${SY} A 29 29 0 0 1 ${sx + 20.5} ${SY - 20.5} A 33 33 0 0 0 ${sx - 24} ${SY + 14} Z`} fill={NAVY} opacity={0.2} />
-              <path d={`M ${sx - 20.5} ${SY + 20.5} A 29 29 0 0 0 ${sx + 29} ${SY} A 31 31 0 0 1 ${sx - 19} ${SY + 22} Z`} fill={WHITE} opacity={0.7} />
-              {st !== null && yr && f >= st ? (
-                <g transform={`translate(0 ${SY + 59}) scale(1 ${sq}) translate(0 ${-(SY + 59)})`}>
-                  <Txt x={sx} y={SY + 59} size={27} face="cb" anchor="middle">
-                    {yr}
-                  </Txt>
-                </g>
-              ) : null}
-            </g>
-          );
-        })}
+  const hole = {l: {x: -w / 2 + 30, y: -h / 2 + 11}, r: {x: w / 2 - 30, y: -h / 2 + 11}};
+  // taken down: the right-hand string lets go on frame 2, the card swings down about the left-hand hole, and on
+  // frame 15 that string lets go too
+  const hinge = u >= 2 ? 78 * (1 - Math.exp(-(u - 2) / 4.2) * Math.cos((2 * Math.PI * (u - 2)) / 21)) + Math.max(0, u - 15) * 2.4 : 0;
+  const drop2 = u > 15 ? (fallTo * (u - 15) * (u - 15)) / 196 : 0;
+  const string = (hx: number, hy: number, free: number) => {
+    // free = frames since this string let go (negative while it holds): the loose end whips up out of the frame
+    const y1 = free < 0 ? hy : hy - 170 * free - 16 * free * free;
+    return y1 < -dropFrom - 200 ? null : <line x1={hx + (free > 0 ? 5 * Math.sin(free * 1.3) : 0)} y1={y1} x2={hx} y2={-h / 2 - dropFrom - 260} stroke={tint(SLATE, 0.15)} strokeWidth={2.6} strokeLinecap="round" />;
+  };
+  const pinT = t - (CARD_IN - 5);
+  const pin = (() => {
+    if (pinT < -4 || u >= 7) return null;
+    // the pin comes in from the upper right on a short arc and is pressed home; taken out, it goes back the same way
+    const q = u >= 0 ? 1 - u / 7 : pinT < 0 ? 1 + pinT / 4 : 1;
+    const sc = pinT >= 0 && u < 0 ? 1 + 0.25 * Math.exp(-pinT / 1.5) * Math.cos((Math.PI * pinT) / 2.2) : lerp(1.5, 1, q);
+    return (
+      <g transform={`translate(${(70 * (1 - q)).toFixed(2)} ${(-h / 2 + 9 - 120 * (1 - q * q)).toFixed(2)}) scale(${sc.toFixed(4)})`} style={{filter: lift(2.2 + 6 * (1 - q), 0.4)}}>
+        <circle r={7.2} fill={NAVY} />
+        <circle cx={-1.8} cy={-1.8} r={2.7} fill={mix(NAVY, SLATE, 0.5)} />
       </g>
-      {tape(-w / 2 + 40, -9, seed + 3)}
-      {tape(w / 2 - 44, 7, seed + 5)}
-      {slots.map((sx, i) => (stamps[i] === null ? null : <Stamp key={i} x={sx} y={SY} r={31} t={f - (stamps[i] as number)} seed={seed + i} />))}
+    );
+  })();
+  return (
+    <g transform={`translate(${(x + sway * k).toFixed(2)} ${y.toFixed(2)}) scale(${k.toFixed(4)})`}>
+      <g transform={`translate(0 ${(dy + drop2).toFixed(2)}) rotate(${rot.toFixed(3)} 0 ${-h / 2 + 9})`}>
+        <g style={{filter: lift(1, 0.26)}}>
+          {string(hole.l.x, hole.l.y, u - 15)}
+          {string(hole.r.x, hole.r.y, u - 2)}
+        </g>
+        <g transform={hinge ? `rotate(${hinge.toFixed(3)} ${hole.l.x} ${hole.l.y})` : undefined}>
+          <g style={{filter: lift(3.4, 0.34)}}>
+            <polygon points={pts} fill={PAPER} />
+            <polygon points={pts} {...GR} opacity={0.2} />
+          </g>
+          {/* a second sheet: the paler panel the slots are punched in, with its own short shadow */}
+          <g style={{filter: lift(0.8, 0.22)}}>
+            <polygon points={cut(-w / 2 + 12, -34, w - 24, 68, seed + 9, 1.2)} fill={tint(HI, 0.93)} />
+          </g>
+          {/* the two punched holes the strings go through */}
+          <circle cx={hole.l.x} cy={hole.l.y} r={4.2} fill={mix(PAPER, NAVY, 0.5)} />
+          <circle cx={hole.r.x} cy={hole.r.y} r={4.2} fill={mix(PAPER, NAVY, 0.5)} />
+          <Txt x={0} y={-h / 2 + 43} size={28} anchor="middle" ls={0.9}>
+            CASH LOOKED SMART
+          </Txt>
+          {STAMP_SLOTS.map((sx, i) => {
+            const st = stamps[i];
+            const yr = years[i];
+            // the year is written by the hit: there on the impact frame, squashed for that one frame
+            const q = st === null ? 0 : f - st;
+            const sq = q < 1 ? 0.72 : q < 2 ? 1.1 : 1;
+            return (
+              <g key={i}>
+                {/* the slot: a hole punched in the card, the shadow of its upper left edge falling into it */}
+                <circle cx={sx} cy={0} r={29} fill={tint(SLATE, 0.72)} />
+                <path d={`M ${sx - 29} 0 A 29 29 0 0 1 ${sx + 20.5} -20.5 A 33 33 0 0 0 ${sx - 24} 14 Z`} fill={NAVY} opacity={0.2} />
+                <path d={`M ${sx - 20.5} 20.5 A 29 29 0 0 0 ${sx + 29} 0 A 31 31 0 0 1 ${sx - 19} 22 Z`} fill={WHITE} opacity={0.7} />
+                {st !== null && yr && f >= st ? (
+                  <g transform={`translate(0 64) scale(1 ${sq}) translate(0 -64)`}>
+                    <Txt x={sx} y={64} size={30} face="cb" anchor="middle">
+                      {yr}
+                    </Txt>
+                  </g>
+                ) : null}
+              </g>
+            );
+          })}
+          {STAMP_SLOTS.map((sx, i) => (stamps[i] === null ? null : <Stamp key={i} x={sx} y={0} r={31} t={f - (stamps[i] as number)} seed={seed + i} />))}
+        </g>
+        {pin}
+      </g>
     </g>
   );
 };
