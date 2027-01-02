@@ -45,7 +45,7 @@ import type {Show} from './World';
 //                   a slow pull back from 1.266 that never quite stops. The phone is a screen guest at PHONE.
 //   COUNTER         4.0   the counter alone on the wall, 760 x 308 px, digits 176 px
 //   CARD, DIAL, CAVEAT, COUNT, DISCS, TAG   2.0   bare wall, nothing of the world in frame: your one object,
-//                   large, in the `screen` layer. (CARD: <StampCard x={960} y={520} k={2.6} .../>; DIAL: r 350.)
+//                   large, in the `screen` layer. (CARD: <StampCard x={960} y={540} k={2.6} .../>; DIAL: r 350.)
 //   TAPE            1.0   the WIDE pair pushed back (far 0.34) behind your tape
 
 export type ShotName =

@@ -339,8 +339,8 @@ Bundles and videos go to the folder in the environment variable `CASHVS_BUILD`
 `tools/glyphs.py` and `tools/scenes.py` regenerate `glyphs.ts` and `script.ts`; `check.sh handoff --update`
 rewrites `tools/handoff.json` (the kit's owner only).
 
-Measured speed: full size, start-up and the 4 s bundle included, the 956-frame tour renders at 7.9 frames a second
-with 3 tabs. `npx tsc --noEmit -p .` is clean for this folder.
+Measured speed: full size, start-up and the 4 s bundle included, the 956-frame tour renders at 7 to 8 frames a second
+with 3 tabs (45 frames take about 14 s when two jobs share the machine). `npx tsc --noEmit -p .` is clean for this folder.
 
 ## The rules
 
