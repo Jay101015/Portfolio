@@ -1,6 +1,6 @@
 # £100,000 in Cash vs £100,000 Invested: 10 Years Later
 
-The words only, for reading. Section names in bold are not spoken. The line in [brackets] is one for Jeffrey to confirm or cut.
+The words only, for reading. Section names in bold are not spoken.
 
 **The result**
 
@@ -43,7 +43,7 @@ Then twenty nineteen, and all of that's forgotten. The invested pot goes up near
 
 And then it's twenty twenty. You know what happened. In about three months the invested pot drops roughly sixteen percent. That's more than twenty grand gone, while you're stuck at home and every headline is about the crash.
 
-That's the second time cash looks smart. Because you don't know it's three months. At the time it just looks like the start. And honestly, that one would have got me. I've panicked and sold before. I turned three grand into eleven in crypto, watched it fall, and sold at four and a half, out of pure emotion.
+That's the second time cash looks smart. Because you don't know it's three months. At the time it just looks like the start. And honestly, that one would have got me.
 
 So be honest. A hundred and thirty-three grand, down to about a hundred and twelve, before Easter. Do you sell? Tell me in the comments, because I really want to know how many of us would have.
 
@@ -123,9 +123,7 @@ And a lot of people have this the wrong way round. The regulator, the FCA, asked
 
 I'm not a financial adviser, I'm a normal person, so this is just what I do with mine.
 
-My emergency fund's in cash and I don't touch it. [And the money for my house deposit is in cash too, because I want it in the next few years, not in ten.] What I invest goes into the S&P five hundred and a basket of AI stocks, and I try not to look at it.
-
-And I say try, because like I said, I've panicked and sold before. That's exactly why I'm setting it up so I don't have to decide anything when it's red.
+My emergency fund's in cash and I don't touch it. And the money for my house deposit is in cash too, because I want it in the next few years, not in ten. What I invest goes into the S&P five hundred and a basket of AI stocks, and I try not to look at it.
 
 
 **Tonight**
