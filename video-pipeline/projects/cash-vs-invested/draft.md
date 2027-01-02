@@ -13,9 +13,9 @@ And it's the hundred and eleven that gets me. Because prices went up nearly fort
 
 So let's run it properly. First of January, twenty seventeen. Two people, a hundred thousand pounds each.
 
-The first one leaves it in a normal instant access savings account. Not a bad one, not a great one. Every month I've given them the average rate the Bank of England recorded for that kind of account.
+The first one leaves it in a normal instant access savings account, on the average rate the Bank of England recorded each month.
 
-The second one puts it in a global index. About twelve hundred and fifty big companies from all over the developed world, priced in pounds, with the dividends left in. And then neither of them touches it. No topping up, no taking out.
+The second one puts it in a global index. About twelve hundred and fifty big companies, in pounds, with the dividends left in. And then neither of them touches it.
 
 
 **2017**
@@ -41,7 +41,7 @@ Twenty nineteen, that's forgotten. The invested pot goes up nearly twenty-three 
 
 **2020**
 
-And then it's twenty twenty. You know what happened. In about three months the invested pot drops roughly sixteen percent. That's more than twenty grand. Gone, while you're stuck at home watching the news call it the worst crash since the Great Depression.
+And then it's twenty twenty. You know what happened. In about three months the invested pot drops roughly sixteen percent. That's more than twenty grand. Gone, while you're stuck at home and every headline is about the crash.
 
 That's the second time cash looks smart. And honestly, that one would have got me. Because you don't know it's three months. At the time it just looks like the start.
 
@@ -76,7 +76,7 @@ Then the story flips. Twenty twenty-three, interest rates go to five and a quart
 
 Except the average instant access account never got close to that. It peaked at about two point eight percent. So by the end of twenty twenty-four, the best two years cash has had in a generation, the cash pot's at a hundred and six thousand, six hundred.
 
-In those same two years the invested pot went from a hundred and sixty-nine thousand to two hundred and thirty-nine. In twenty twenty-four alone it added forty-one grand. That's nearly four times what the cash pot made in the entire ten years.
+In those same two years the invested pot went from a hundred and sixty-nine thousand to two hundred and thirty-nine. In twenty twenty-four alone it added forty-one grand. That's more than three times what the cash pot made in the entire ten years.
 
 
 **November 2026**
@@ -92,7 +92,7 @@ The cash pot finished on a hundred and eleven thousand, two hundred and eighty-t
 
 Now you might be thinking, that's not fair, nobody smart leaves it in an average account. Fine. Say the saver was sharp. Kept moving it, and earned the Bank of England's own base rate the whole way. That's a lot more than the average account ever paid.
 
-They finish on about a hundred and twenty-three thousand. And just to buy what a hundred grand bought in twenty seventeen, you now need about a hundred and forty-two. So even the sharp saver ended up roughly eighteen grand behind where they started. They did the work and still went backwards.
+They finish on about a hundred and twenty-three thousand. And that buys what about eighty-seven grand bought in twenty seventeen. So even the sharp saver ended up roughly thirteen grand behind where they started. They did the work and still went backwards.
 
 
 **The honest bit**

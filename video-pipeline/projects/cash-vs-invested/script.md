@@ -25,10 +25,10 @@ And it's the hundred and eleven that gets me. Because prices went up nearly fort
 So let's run it properly. First of January, twenty seventeen. Two people, a hundred thousand pounds each.
 
 [text board="1 January 2017" art=off]
-The first one leaves it in a normal instant access savings account. Not a bad one, not a great one. Every month I've given them the average rate the Bank of England recorded for that kind of account.
+The first one leaves it in a normal instant access savings account, on the average rate the Bank of England recorded each month.
 
 [text board="1 January 2017" art=off]
-The second one puts it in a global index. About twelve hundred and fifty big companies from all over the developed world, priced in pounds, with the dividends left in. And then neither of them touches it. No topping up, no taking out.
+The second one puts it in a global index. About twelve hundred and fifty big companies, in pounds, with the dividends left in. And then neither of them touches it.
 
 [text board="2017" art=off]
 Year one. The invested pot goes up nearly twelve percent. A hundred and eleven thousand, eight hundred.
@@ -49,7 +49,7 @@ The cash pot made two hundred and twenty-eight pounds. Which is nothing. But it'
 Twenty nineteen, that's forgotten. The invested pot goes up nearly twenty-three percent in one year. A hundred and thirty-three thousand. The cash pot is at a hundred thousand, eight hundred.
 
 [text board="2020" art=off]
-And then it's twenty twenty. You know what happened. In about three months the invested pot drops roughly sixteen percent. That's more than twenty grand. Gone, while you're stuck at home watching the news call it the worst crash since the Great Depression.
+And then it's twenty twenty. You know what happened. In about three months the invested pot drops roughly sixteen percent. That's more than twenty grand. Gone, while you're stuck at home and every headline is about the crash.
 
 [text board="2020" art=off]
 That's the second time cash looks smart. And honestly, that one would have got me. Because you don't know it's three months. At the time it just looks like the start.
@@ -88,7 +88,7 @@ Then the story flips. Twenty twenty-three, interest rates go to five and a quart
 Except the average instant access account never got close to that. It peaked at about two point eight percent. So by the end of twenty twenty-four, the best two years cash has had in a generation, the cash pot's at a hundred and six thousand, six hundred.
 
 [text board="2023 and 2024" art=off]
-In those same two years the invested pot went from a hundred and sixty-nine thousand to two hundred and thirty-nine. In twenty twenty-four alone it added forty-one grand. That's nearly four times what the cash pot made in the entire ten years.
+In those same two years the invested pot went from a hundred and sixty-nine thousand to two hundred and thirty-nine. In twenty twenty-four alone it added forty-one grand. That's more than three times what the cash pot made in the entire ten years.
 
 [text board="November 2026" art=off]
 And it kept going. Two hundred and sixty-nine thousand at the end of twenty twenty-five. And at the end of this November, which is the latest I've got numbers for, two hundred and ninety-eight thousand, six hundred.
@@ -103,7 +103,7 @@ The cash pot finished on a hundred and eleven thousand, two hundred and eighty-t
 Now you might be thinking, that's not fair, nobody smart leaves it in an average account. Fine. Say the saver was sharp. Kept moving it, and earned the Bank of England's own base rate the whole way. That's a lot more than the average account ever paid.
 
 [text board="The sharp saver" art=off]
-They finish on about a hundred and twenty-three thousand. And just to buy what a hundred grand bought in twenty seventeen, you now need about a hundred and forty-two. So even the sharp saver ended up roughly eighteen grand behind where they started. They did the work and still went backwards.
+They finish on about a hundred and twenty-three thousand. And that buys what about eighty-seven grand bought in twenty seventeen. So even the sharp saver ended up roughly thirteen grand behind where they started. They did the work and still went backwards.
 
 [text board="The honest bit" art=off]
 Right. I've just shown you the best advert for investing you'll ever see. And I'd be lying to you if I stopped here, because it's not the whole truth. There's three things.
