@@ -1,0 +1,202 @@
+[
+ {
+  "section": "S1",
+  "opens": {
+   "frame": 0,
+   "year": 2017,
+   "cash": 100000,
+   "cashProgress": 1,
+   "invested": 100000,
+   "investedProgress": 1,
+   "stamps": 0,
+   "card": false,
+   "twoShotScale": 1.85
+  },
+  "closes": {
+   "frame": 999,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 298677,
+   "investedProgress": 1,
+   "stamps": 0,
+   "card": true,
+   "twoShotScale": 1
+  }
+ },
+ {
+  "section": "S2",
+  "opens": {
+   "frame": 1000,
+   "year": 2017,
+   "cash": 100000,
+   "cashProgress": 1,
+   "invested": 100000,
+   "investedProgress": 1,
+   "stamps": 0,
+   "card": true,
+   "twoShotScale": 1.85
+  },
+  "closes": {
+   "frame": 2290,
+   "year": 2017,
+   "cash": 100148,
+   "cashProgress": 1,
+   "invested": 111800,
+   "investedProgress": 1,
+   "stamps": 0,
+   "card": true,
+   "twoShotScale": 1.85
+  }
+ },
+ {
+  "section": "S3",
+  "opens": {
+   "frame": 2291,
+   "year": 2017,
+   "cash": 100148,
+   "cashProgress": 1,
+   "invested": 111800,
+   "investedProgress": 1,
+   "stamps": 0,
+   "card": true,
+   "twoShotScale": 1.85
+  },
+  "closes": {
+   "frame": 3413,
+   "year": 2019,
+   "cash": 100801,
+   "cashProgress": 1,
+   "invested": 133052,
+   "investedProgress": 1,
+   "stamps": 1,
+   "card": true,
+   "twoShotScale": 1.792
+  }
+ },
+ {
+  "section": "S4",
+  "opens": {
+   "frame": 3414,
+   "year": 2019,
+   "cash": 100801,
+   "cashProgress": 1,
+   "invested": 133052,
+   "investedProgress": 1,
+   "stamps": 1,
+   "card": true,
+   "twoShotScale": 1.792
+  },
+  "closes": {
+   "frame": 4912,
+   "year": 2020,
+   "cash": 100996,
+   "cashProgress": 1,
+   "invested": 149444,
+   "investedProgress": 1,
+   "stamps": 2,
+   "card": true,
+   "twoShotScale": 1.662
+  }
+ },
+ {
+  "section": "S5",
+  "opens": {
+   "frame": 4913,
+   "year": 2020,
+   "cash": 100996,
+   "cashProgress": 1,
+   "invested": 149444,
+   "investedProgress": 1,
+   "stamps": 2,
+   "card": true,
+   "twoShotScale": 1.662
+  },
+  "closes": {
+   "frame": 6768,
+   "year": 2022,
+   "cash": 101570,
+   "cashProgress": 1,
+   "invested": 169340,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1.442
+  }
+ },
+ {
+  "section": "S6",
+  "opens": {
+   "frame": 6769,
+   "year": 2022,
+   "cash": 101570,
+   "cashProgress": 1,
+   "invested": 169340,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1.442
+  },
+  "closes": {
+   "frame": 9541,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 292806,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1
+  }
+ },
+ {
+  "section": "S7",
+  "opens": {
+   "frame": 9542,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 292806,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1
+  },
+  "closes": {
+   "frame": 12968,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 292806,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1
+  }
+ },
+ {
+  "section": "S8",
+  "opens": {
+   "frame": 12969,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 292806,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1
+  },
+  "closes": {
+   "frame": 15863,
+   "year": 2026,
+   "cash": 111282,
+   "cashProgress": 1,
+   "invested": 292806,
+   "investedProgress": 1,
+   "stamps": 3,
+   "card": true,
+   "twoShotScale": 1
+  }
+ }
+]
